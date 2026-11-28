@@ -1,0 +1,18 @@
+{
+  "quote": "B-1",
+  "customer": "base",
+  "accept_before_tick": 0,
+  "buy_qty": 2,
+  "all_in_price": 102.1,
+  "min_take": 2,
+  "max_take": 2,
+  "partial_allowed": false,
+  "receipt_on_exercise": {
+    "ticket": "B-1",
+    "tick": 0,
+    "qty": 2,
+    "paid": "102.1",
+    "external_mid": "100"
+  },
+  "once_per_quote": true
+}

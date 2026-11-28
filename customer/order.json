@@ -1,0 +1,16 @@
+{
+  "side": "buy",
+  "qty": 2,
+  "arrival_mid": 100,
+  "deadline": 2,
+  "amendment_fee": 0.1,
+  "block": [
+    2,
+    102.1
+  ],
+  "ticks": [
+    0,
+    1,
+    2
+  ]
+}

@@ -1,0 +1,6 @@
+trial,tick,external_mid,signed_qty,fill_price,post_mid
+a,0,100,1,101,100.6
+a,1,100,0,,100.4
+a,2,100,0,,100.3
+b,0,100,2,102,101.2
+b,1,100,0,,100.8
