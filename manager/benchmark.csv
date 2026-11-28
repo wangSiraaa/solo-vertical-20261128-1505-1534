@@ -1,0 +1,5 @@
+day,index_id,ccy,start_weight,local_return,manager
+1,region1,EUR,0.40,0,A
+1,region2,U,0.60,0,B
+2,region1,EUR,0.40,0.01,A
+2,region2,U,0.60,0.02,B

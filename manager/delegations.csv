@@ -1,0 +1,6 @@
+day,asset,mandate,ratio
+1,X,A,1
+1,Y,B,1
+2,X,A,0.5
+2,X,B,0.5
+2,Y,B,1

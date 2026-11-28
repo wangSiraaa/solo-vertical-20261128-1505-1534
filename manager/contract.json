@@ -1,0 +1,10 @@
+{
+  "base_ccy": "U",
+  "normal_currency_method": "choose one service",
+  "gross_vs_net": "asset return gross of hedge, overlay or owner cash added once at actual settlement",
+  "entry": "all external deposits at close after daily return",
+  "period_link": "chain daily portfolio and benchmark wealth separately",
+  "round": "round only after allocation on each issued statement",
+  "initial_cash_U": 0,
+  "cash_settlements": "forward balance may be signed pending next funding; carry it across days at zero interest for these fixtures"
+}

@@ -1,0 +1,5 @@
+day,asset,book,ccy,opening_qty,open_local,close_local
+1,X,A,EUR,1,50,55
+1,Y,B,U,1,50,50
+2,X,A,EUR,1,55,55
+2,Y,B,U,2,50,51
