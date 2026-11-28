@@ -1,0 +1,43 @@
+{
+  "tile": "K",
+  "owner": "A",
+  "self_price": 20,
+  "rent_rate_per_block": "1/20",
+  "deposit": 5,
+  "height": 0,
+  "events": [
+    [
+      2,
+      0,
+      "A",
+      "reprice",
+      30
+    ],
+    [
+      2,
+      1,
+      "B",
+      "buy",
+      20
+    ],
+    [
+      3,
+      0,
+      "C",
+      "buy",
+      30
+    ],
+    [
+      4,
+      0,
+      "C",
+      "topup",
+      5
+    ]
+  ],
+  "buyer_coins": {
+    "B": 50,
+    "C": 60
+  },
+  "new_buyer_deposit": 5
+}
