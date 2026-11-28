@@ -1,0 +1,5 @@
+{"event":"K-in","pair":"K","received_day":1,"hour":14,"security":"A","quantity":1}
+{"event":"M-in","pair":"M","received_day":1,"hour":15,"security":"A","quantity":1}
+{"event":"K-out","pair":"K","issued_day":2,"hour":9,"security":"B","quantity":2}
+{"event":"M-out1","pair":"M","issued_day":3,"hour":9,"security":"B","quantity":1}
+{"event":"M-out2","pair":"M","issued_day":4,"hour":9,"security":"B","quantity":1}

@@ -1,0 +1,11 @@
+{
+  "payment_currency": "U",
+  "only_registered_shares": "shares issued before close of record day and still held at close",
+  "unconverted_A_event": {
+    "record_day": 2,
+    "dividend_per_share": 0,
+    "security": "A"
+  },
+  "local_market_fees": "trade fee specified in registrar once per pair on final settlement",
+  "inventory_carry_cost_per_B_overnight": 0.05
+}
