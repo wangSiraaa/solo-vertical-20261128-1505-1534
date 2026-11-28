@@ -1,0 +1,10 @@
+{
+  "K_bounds": [
+    0.08,
+    2.5
+  ],
+  "target_tol": 0.0001,
+  "notional_foreign": 80,
+  "premium_currency": "domestic",
+  "exercise_if_spot_above_K": true
+}

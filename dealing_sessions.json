@@ -1,0 +1,60 @@
+{
+  "session0": {
+    "visible_until": "10:00",
+    "approved_terms": [
+      {
+        "id": "base",
+        "T": 1,
+        "target": 0.25,
+        "F": 1,
+        "sigma": 0.3
+      }
+    ],
+    "free_foreign_capacity": {
+      "low": 80,
+      "high": 80
+    },
+    "offline_selection_deadline": "18:00"
+  },
+  "session1": {
+    "opens": "next day 09:00",
+    "approved_terms": [
+      {
+        "id": "base",
+        "T": 1,
+        "target": 0.25,
+        "F": 1.04,
+        "sigma": 0.24
+      },
+      {
+        "id": "fresh",
+        "T": 0.7,
+        "target": 0.25,
+        "F": 1.01,
+        "sigma": 0.28
+      }
+    ],
+    "free_foreign_capacity": {
+      "low": 80,
+      "high": 80
+    }
+  },
+  "normal_common": {
+    "hour": "09:55",
+    "branch": "high",
+    "term": "base",
+    "notional": 80
+  },
+  "offline_ticket": {
+    "issue": "09:45",
+    "choose": "14:00",
+    "choice": "high",
+    "settle": "next day 09:15"
+  },
+  "live_newterm": {
+    "hour": "next day 09:30",
+    "term": "fresh",
+    "branch": "high",
+    "notional": 80
+  }
+}

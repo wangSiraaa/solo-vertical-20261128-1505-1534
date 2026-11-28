@@ -1,0 +1,3 @@
+id,F,T,sigma,foreign_df,domestic_df,convention,side,target
+L,1,1,0.30,1,1,pa_forward_call,low,0.25
+H,1,1,0.30,1,1,pa_forward_call,high,0.25

@@ -1,0 +1,1 @@
+Each CSV row: ticket,branch,K,foreign_qty,domestic_premium,expiry_tick. Cash signs are from the holder. An exercised call buys foreign units and pays K per unit. Sellbacks consume real bid depth in price order.
