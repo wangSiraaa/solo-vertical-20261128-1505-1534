@@ -1,0 +1,28 @@
+{
+  "full_client": {
+    "charge_per_record": 1,
+    "saved_last_generation": true,
+    "room_for_records": 5
+  },
+  "delta_client": {
+    "base_generation": "A/3",
+    "max_new_records": 2,
+    "arrivals": [
+      [
+        "A/3",
+        "pledge",
+        "r2",
+        "K"
+      ],
+      [
+        "A/3",
+        "release",
+        "r1",
+        "L"
+      ]
+    ],
+    "full_snapshot_records": 5,
+    "allow_fetch_base": false
+  },
+  "record_unit": "one independent key/version/value entry"
+}

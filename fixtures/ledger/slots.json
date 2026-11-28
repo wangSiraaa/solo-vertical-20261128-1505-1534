@@ -1,0 +1,38 @@
+{
+  "objects": [
+    {
+      "key": "A",
+      "gen": 3,
+      "units": 2,
+      "deposit": 4,
+      "state": {
+        "racks": [
+          "r1",
+          "r2"
+        ],
+        "pledge": {
+          "r1": "L"
+        }
+      }
+    },
+    {
+      "key": "B",
+      "gen": 1,
+      "units": 1,
+      "deposit": 12,
+      "state": {
+        "racks": [
+          "r3"
+        ],
+        "pledge": {}
+      }
+    }
+  ],
+  "price_per_unit": 1,
+  "periods": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

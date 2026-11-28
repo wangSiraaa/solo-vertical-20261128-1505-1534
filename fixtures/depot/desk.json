@@ -1,0 +1,22 @@
+{
+  "returns": [
+    {
+      "client": "L",
+      "rack": "r1",
+      "day": 7
+    }
+  ],
+  "orders": [
+    {
+      "client": "M",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "client": "N",
+      "start": 7,
+      "end": 9
+    }
+  ],
+  "checkout_before_return": false
+}

@@ -1,0 +1,23 @@
+{
+  "frozen_generations": [
+    {
+      "key": "A",
+      "gen": 2,
+      "ended": 0,
+      "racks": [
+        "obsolete"
+      ]
+    },
+    {
+      "key": "A",
+      "gen": 3,
+      "racks": [
+        "r1",
+        "r2"
+      ],
+      "pledge": {
+        "r1": "L"
+      }
+    }
+  ]
+}
