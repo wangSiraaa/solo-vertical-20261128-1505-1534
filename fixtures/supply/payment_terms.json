@@ -1,0 +1,24 @@
+{
+  "field_cashier": {
+    "only_redeemed_ids_online": true,
+    "holder": "D",
+    "period": 0,
+    "has_entitlement_receipt": true,
+    "network_seal_budget": 4
+  },
+  "single_claim": {
+    "request_address": "D",
+    "read_segments": [
+      0,
+      1
+    ],
+    "prepaid_recipient_records": 1,
+    "historical_routes_online": true,
+    "other_claims": [
+      {
+        "address": "A",
+        "through": 3
+      }
+    ]
+  }
+}

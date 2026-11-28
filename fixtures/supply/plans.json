@@ -1,0 +1,21 @@
+{
+  "buyer": "D",
+  "kits": {
+    "north": {
+      "shaft": 1,
+      "pin": 1
+    },
+    "south": {
+      "shaft": 1,
+      "cap": 1
+    }
+  },
+  "due": {
+    "north": 5,
+    "south": 6
+  },
+  "priority": [
+    "north",
+    "south"
+  ]
+}
