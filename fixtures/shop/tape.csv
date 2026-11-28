@@ -1,0 +1,5 @@
+day,kind,id,ref,gross_cents
+7,sale,s1,,300
+8,sale,s2,,700
+8,refund,r1,s1,100
+9,sale,s3,,420

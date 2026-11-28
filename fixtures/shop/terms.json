@@ -1,0 +1,14 @@
+{
+  "day_ends": [
+    7,
+    8,
+    9
+  ],
+  "prebooked": {
+    "s3": {
+      "rate_bps": 150,
+      "cap": 10
+    }
+  },
+  "method": "per-order rounded down in cents; partial refund releases difference between fee before and after remaining gross"
+}
