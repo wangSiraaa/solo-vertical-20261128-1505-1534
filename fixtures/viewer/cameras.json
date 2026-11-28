@@ -1,0 +1,27 @@
+{
+  "east": {
+    "rotate_quarters": 1,
+    "hidden": [
+      [
+        2,
+        1
+      ]
+    ],
+    "frames": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "west": {
+    "rotate_quarters": 0,
+    "hidden": [],
+    "frames": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

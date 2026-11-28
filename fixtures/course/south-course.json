@@ -1,0 +1,37 @@
+{
+  "grid": [
+    ".....",
+    ".....",
+    "....."
+  ],
+  "start": {
+    "A": [
+      0,
+      1
+    ],
+    "B": [
+      4,
+      1
+    ]
+  },
+  "buoys": [
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "wind": {
+    "1,1": [
+      0,
+      1
+    ]
+  },
+  "turn_cost": 1,
+  "initial_energy": 6,
+  "tie": "both share one point equally",
+  "height_deadline": 5
+}
