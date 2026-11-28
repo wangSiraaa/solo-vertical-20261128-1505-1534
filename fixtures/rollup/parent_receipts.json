@@ -1,0 +1,67 @@
+{
+  "order": [
+    "p",
+    "q",
+    "r"
+  ],
+  "parents": {
+    "root": {
+      "state": [
+        8,
+        0,
+        0
+      ]
+    },
+    "side-confirmed": {
+      "shares_with": "X",
+      "through_step": 1,
+      "after_shared_step": [
+        5,
+        3,
+        0
+      ],
+      "separate_confirmed_instruction": [
+        "send",
+        "p",
+        "r",
+        1
+      ],
+      "state": [
+        4,
+        3,
+        1
+      ]
+    }
+  },
+  "claims": {
+    "X": {
+      "parent": "root",
+      "tape": "tape.json"
+    },
+    "Y": {
+      "parent": "root",
+      "tape": "tape.json"
+    },
+    "Z": {
+      "parent": "side-confirmed",
+      "program": [
+        [
+          "send",
+          "p",
+          "r",
+          2
+        ]
+      ],
+      "reported": [
+        [
+          2,
+          3,
+          3
+        ]
+      ],
+      "valid_fees": [
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "basis": {
+    "accounts": 3,
+    "steps": 4,
+    "balance_cell_fee": 1,
+    "commitment_fee": 1,
+    "midpoints": [
+      2,
+      4
+    ]
+  },
+  "immediate": {
+    "storage_credit": 12,
+    "original_tape_online_at_appeal": false,
+    "question": "who owned the two transferred units immediately after step 2?"
+  },
+  "economy": {
+    "storage_credit": 2,
+    "original_tape_online_at_appeal": true,
+    "query_budget": 3,
+    "max_steps_replay_after_lookup": 2
+  },
+  "common_order": {
+    "storage_credit": 12,
+    "tape_online": true
+  }
+}
