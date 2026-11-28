@@ -1,0 +1,5 @@
+seq,entity,debt,srank,event,auction_recovery
+1,A,a1,senior,default,
+2,A,a1,senior,auction,0.50
+3,B,b1,junior,default,
+4,B,b1,junior,auction,0.75

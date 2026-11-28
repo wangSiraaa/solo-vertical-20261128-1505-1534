@@ -1,0 +1,4 @@
+voucher,debt,holder,deliverable_face,recovery_bid,day
+V1,a1,DealerQ,25,0.50,1
+V2,a1,DealerR,15,0.50,1
+V3,b1,DealerQ,20,0.75,3
