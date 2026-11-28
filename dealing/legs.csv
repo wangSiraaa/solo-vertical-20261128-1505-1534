@@ -1,0 +1,4 @@
+leg,point_value,max_abs_lots,fee
+A,25,4,0.01
+B,25,4,0.01
+IDX,100,2,0.03

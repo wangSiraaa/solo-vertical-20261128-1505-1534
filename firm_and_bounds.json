@@ -1,0 +1,41 @@
+{
+  "base": {
+    "expiry": "M1",
+    "assets": [
+      "A",
+      "B"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "max_width": 0.0001
+  },
+  "firm": {
+    "collateral": 5,
+    "size": 1,
+    "new_unquoted_basket": [
+      "A",
+      "C"
+    ],
+    "locked_equal_correlation": 0,
+    "individual_variances": {
+      "A": 0.04,
+      "C": 0.04
+    },
+    "expires_after_publication": 3
+  },
+  "range": {
+    "all_individual_variances": 0.04,
+    "two_asset_weights": [
+      0.5,
+      0.5
+    ],
+    "quoted_variance": {
+      "AB": 0.038,
+      "BC": 0.02,
+      "AC": 0.02
+    },
+    "max_width": 0.0001
+  }
+}

@@ -1,0 +1,4 @@
+expiry,basket,assets,weights,var_bid,var_ask
+M1,A,A,1,0.04,0.04
+M1,B,B,1,0.09,0.09
+M1,IDX,A+B,0.5+0.5,0.0325,0.0325
