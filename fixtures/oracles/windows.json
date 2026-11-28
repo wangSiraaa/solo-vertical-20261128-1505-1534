@@ -1,0 +1,19 @@
+{
+  "windows": [
+    [
+      0,
+      8
+    ],
+    [
+      2,
+      10
+    ]
+  ],
+  "max_hold": 4,
+  "fallback_deviation": "1/4",
+  "interval": "left inclusive right exclusive",
+  "epoch_gap": [
+    8,
+    10
+  ]
+}

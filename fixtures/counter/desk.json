@@ -1,0 +1,25 @@
+{
+  "reserve_quote": 50,
+  "tiers": [
+    {
+      "base_capacity": 3,
+      "discount": "0"
+    },
+    {
+      "base_capacity": 4,
+      "discount": "1/2"
+    }
+  ],
+  "orders": [
+    {
+      "id": "K",
+      "base": 3,
+      "min_quote": 8
+    },
+    {
+      "id": "L",
+      "base": 3,
+      "min_quote": 7
+    }
+  ]
+}
