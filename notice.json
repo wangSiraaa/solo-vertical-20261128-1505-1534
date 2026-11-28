@@ -1,0 +1,18 @@
+{
+  "tonnes_per_contract": 10,
+  "minimum_weighted_grade": 11,
+  "settlement_per_tonne": 98,
+  "premium_per_grade_above_11": 2,
+  "reservation_fee_per_lot": 3,
+  "purchase_unit_kg": 1000,
+  "notices": [
+    {
+      "id": "J1",
+      "contracts": 1
+    },
+    {
+      "id": "J2",
+      "contracts": 1
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+ticket,lot,available_kg,gate
+g1,A,5000,west
+g2,B,6000,west
+g3,C,6000,east
+g4,D,5000,east
