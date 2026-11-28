@@ -1,0 +1,26 @@
+{
+  "locked": {
+    "order": "L",
+    "wanted_receipt_blocks": [
+      4,
+      5
+    ],
+    "proof_needed_at": 2
+  },
+  "amendable": {
+    "order": "L",
+    "at_end_of_block": 3,
+    "cancel_rate": 1,
+    "release_blocks": [
+      4,
+      5,
+      6
+    ],
+    "returned_in": "A",
+    "new_single_block_order": {
+      "at": 4,
+      "amount": 2
+    }
+  },
+  "common_order": "N"
+}

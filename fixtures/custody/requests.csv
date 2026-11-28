@@ -1,0 +1,4 @@
+block,action,order,from_owner,to_owner,fraction,min_lot
+3,transfer,L,old,new,1/2,1
+5,claim,L,new,new,1,1
+6,reinvest,L,old,old,1,2

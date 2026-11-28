@@ -1,0 +1,14 @@
+{
+  "open_block": 7,
+  "seller": "new",
+  "source": {
+    "pool_order": "L",
+    "holder": "new",
+    "claim_block": 5,
+    "asset": "B"
+  },
+  "price_A_per_B": 2,
+  "initial_seller_A": 0,
+  "credit_unfilled_B_to": "new",
+  "return_unspent_A_to_buyer": true
+}
