@@ -1,0 +1,53 @@
+{
+  "alternate_day": {
+    "base_beacons": {
+      "omit": [
+        [
+          3,
+          "H2"
+        ],
+        [
+          4,
+          "H3"
+        ]
+      ]
+    },
+    "movable": {
+      "station": "H3",
+      "from_slot": 2,
+      "new_zone": "E",
+      "new_channel": 2,
+      "witness": "J4",
+      "attested_after_reassign": [
+        [
+          3,
+          "H3",
+          "E",
+          2,
+          "C",
+          "J4"
+        ]
+      ]
+    },
+    "ride": [
+      "W",
+      "W",
+      "E"
+    ],
+    "packet": "4344",
+    "available_pre_repair": [
+      [
+        1,
+        "H1",
+        "4142"
+      ]
+    ],
+    "received_after_repair": [
+      [
+        3,
+        "H3",
+        "4344"
+      ]
+    ]
+  }
+}

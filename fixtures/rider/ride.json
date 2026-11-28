@@ -1,0 +1,30 @@
+{
+  "zones": [
+    "W",
+    "W",
+    "E",
+    "E"
+  ],
+  "channels": [
+    1,
+    2
+  ],
+  "desired_hex": "414243444546",
+  "receive": [
+    {
+      "slot": 1,
+      "station": "H1",
+      "hex": "4142"
+    },
+    {
+      "slot": 2,
+      "station": "H1",
+      "hex": "4344"
+    },
+    {
+      "slot": 3,
+      "station": "H2",
+      "hex": "4546"
+    }
+  ]
+}

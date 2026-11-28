@@ -1,0 +1,6 @@
+{
+  "reward_per_valid_station_slot": 2,
+  "capacity_bytes_per_slot": 2,
+  "retune_silent_slots": 1,
+  "coordination_budget": 1
+}
