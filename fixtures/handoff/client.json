@@ -1,0 +1,14 @@
+{
+  "order": "T1",
+  "acceptable": [
+    "m1"
+  ],
+  "max_lots": 2,
+  "cash_paid_by": "old",
+  "discount_per_lot": 1,
+  "min_remaining_cash": 2,
+  "deadline": [
+    10,
+    4
+  ]
+}

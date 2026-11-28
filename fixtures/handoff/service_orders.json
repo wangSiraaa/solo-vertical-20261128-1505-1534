@@ -1,0 +1,24 @@
+{
+  "payee": "B",
+  "outside_invoice": {
+    "supplier": "SW",
+    "at": [
+      10,
+      3
+    ],
+    "amount": 3
+  },
+  "direct": {
+    "settlement_fee_per_live_account": 1,
+    "protocol_fee_budget_per_round": 4,
+    "may_spend_only_posted_funding": true
+  },
+  "lazy": {
+    "budget_for_new_settlement_entries": 1,
+    "first_request": [
+      11,
+      3
+    ],
+    "outside_payment_before_first_request": false
+  }
+}
