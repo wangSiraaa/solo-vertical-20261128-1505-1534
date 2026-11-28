@@ -1,0 +1,5 @@
+day,spot,bid_depth,ask_depth,tradable
+0,20,5,5,1
+1,8,1,0,0
+2,14,5,5,1
+3,24,5,5,1

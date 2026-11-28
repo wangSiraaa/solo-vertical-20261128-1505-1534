@@ -1,0 +1,14 @@
+{
+  "cash_rate": 0,
+  "round_lot": 1,
+  "puts": [
+    {
+      "strike": 10,
+      "expiration": 2,
+      "premium": 1,
+      "multiplier": 1,
+      "available": 3
+    }
+  ],
+  "gap_guarantee_capacity": 4
+}

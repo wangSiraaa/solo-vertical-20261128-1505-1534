@@ -1,0 +1,14 @@
+{
+  "contract": "on normal scheduled exit at spot above 20, holder gets at least initial_wealth + 0.5*(exit spot-20) per initial entitlement as well as floor; subsidy only for documented gap events, not ordinary upside",
+  "initial_entitlements": {
+    "A": 1,
+    "B": 1
+  },
+  "normal_reference_spot": 24,
+  "normal_reference_minimum_A": 102,
+  "early_exit_policy": "premature put may only be sold at documented live bid",
+  "put_bids": {
+    "day_1": 0.25,
+    "day_2": 0
+  }
+}

@@ -1,0 +1,3 @@
+id,initial_wealth,guarantee,scheduled_exit,early_exit_fraction
+A,100,90,2,0.95
+B,100,92,3,0.90
