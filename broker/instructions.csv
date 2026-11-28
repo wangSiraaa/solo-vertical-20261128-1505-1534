@@ -1,0 +1,3 @@
+account,parent,min_lots,max_lots,priority
+red,X,1,1,1
+blue,X,1,2,2

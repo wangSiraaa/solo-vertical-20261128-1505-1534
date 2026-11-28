@@ -1,0 +1,4 @@
+{"seq": 1, "id": "X", "broker": "ours", "side": "B", "price": 10, "lots": 2}
+{"seq": 2, "id": "Y", "broker": "other", "side": "B", "price": 9, "lots": 2}
+{"seq": 3, "id": "Z", "broker": "s1", "side": "S", "price": 8, "lots": 2}
+{"seq": 4, "id": "W", "broker": "s2", "side": "S", "price": 9, "lots": 2}
