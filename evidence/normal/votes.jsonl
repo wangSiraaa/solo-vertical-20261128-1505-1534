@@ -1,0 +1,11 @@
+{"checkpoint": "C1", "round": 1, "member_id": "alice", "gen_on_ballot": 1, "claimed_weight": 20, "status": "counted", "weight_used": 20, "reject_reason": ""}
+{"checkpoint": "C1", "round": 1, "member_id": "carol", "gen_on_ballot": 1, "claimed_weight": 25, "status": "counted", "weight_used": 25, "reject_reason": ""}
+{"checkpoint": "C1p", "round": 1, "member_id": "bob", "gen_on_ballot": 1, "claimed_weight": 15, "status": "counted", "weight_used": 15, "reject_reason": ""}
+{"checkpoint": "C2", "round": 2, "member_id": "alice", "gen_on_ballot": 1, "claimed_weight": 30, "status": "counted", "weight_used": 30, "reject_reason": ""}
+{"checkpoint": "C2", "round": 2, "member_id": "bob", "gen_on_ballot": 2, "claimed_weight": 15, "status": "counted", "weight_used": 15, "reject_reason": ""}
+{"checkpoint": "C2", "round": 2, "member_id": "dave", "gen_on_ballot": 1, "claimed_weight": 12, "status": "counted", "weight_used": 12, "reject_reason": ""}
+{"checkpoint": "C2p", "round": 2, "member_id": "carol", "gen_on_ballot": 1, "claimed_weight": 25, "status": "counted", "weight_used": 25, "reject_reason": ""}
+{"checkpoint": "C2", "round": 2, "member_id": "bob", "gen_on_ballot": 1, "claimed_weight": 15, "status": "rejected", "weight_used": 0, "reject_reason": "票面代数 1 已过期，当前为第 2 代"}
+{"checkpoint": "C2", "round": 2, "member_id": "carol", "gen_on_ballot": 9, "claimed_weight": 25, "status": "rejected", "weight_used": 0, "reject_reason": "票面代数 9 已过期，当前为第 1 代"}
+{"checkpoint": "C3", "round": 3, "member_id": "carol", "gen_on_ballot": 1, "claimed_weight": 25, "status": "rejected", "weight_used": 0, "reject_reason": "投票人不在 r3 有效名单中（已退出/未生效）"}
+{"checkpoint": "C3", "round": 3, "member_id": "erin", "gen_on_ballot": 1, "claimed_weight": 10, "status": "rejected", "weight_used": 0, "reject_reason": "投票人不在 r3 有效名单中（已退出/未生效）"}

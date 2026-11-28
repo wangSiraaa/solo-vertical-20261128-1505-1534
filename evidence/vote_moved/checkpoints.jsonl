@@ -1,0 +1,6 @@
+{"cp_id": "C0", "round_no": 1, "height": 1, "parent_id": null}
+{"cp_id": "C1", "round_no": 1, "height": 6, "parent_id": "C0"}
+{"cp_id": "C2", "round_no": 2, "height": 12, "parent_id": "C1"}
+{"cp_id": "C2p", "round_no": 2, "height": 12, "parent_id": "C1p"}
+{"cp_id": "C1p", "round_no": 1, "height": 6, "parent_id": "C0"}
+{"cp_id": "C3", "round_no": 3, "height": 18, "parent_id": "C2"}

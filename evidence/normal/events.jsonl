@@ -1,0 +1,64 @@
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S01", "detail": "REG alice 目标轮 r1"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S02", "detail": "REG bob 目标轮 r1"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S03", "detail": "REG carol 目标轮 r1"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S04", "detail": "REG dave 目标轮 r2"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S05", "detail": "ROTATE bob 目标轮 r2"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S06", "detail": "DELTA alice 目标轮 r2"}
+{"source": "packer", "kind": "submit", "height": 0, "sid": "G1-S07", "detail": "EXIT carol 目标轮 r3"}
+{"source": "packer", "kind": "dict_land", "height": 1, "sid": "G1-S01", "detail": "字典项 D01 落块"}
+{"source": "packer", "kind": "dict_land", "height": 1, "sid": "G1-S02", "detail": "字典项 D02 落块"}
+{"source": "packer", "kind": "dict_land", "height": 1, "sid": "G1-S03", "detail": "字典项 D03 落块"}
+{"source": "packer", "kind": "index_land", "height": 1, "sid": "G1-S01", "detail": "成员索引落块，REG 于 r1 生效"}
+{"source": "packer", "kind": "index_land", "height": 1, "sid": "G1-S02", "detail": "成员索引落块，REG 于 r1 生效"}
+{"source": "packer", "kind": "index_land", "height": 1, "sid": "G1-S03", "detail": "成员索引落块，REG 于 r1 生效"}
+{"source": "packer", "kind": "empty_block", "height": 2, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 3, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 4, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 5, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 6, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "dict_land", "height": 7, "sid": "G1-S04", "detail": "字典项 D04 落块"}
+{"source": "packer", "kind": "dict_land", "height": 7, "sid": "G1-S05", "detail": "字典项 D05 落块"}
+{"source": "packer", "kind": "dict_land", "height": 7, "sid": "G1-S06", "detail": "字典项 D06 落块"}
+{"source": "packer", "kind": "index_land", "height": 7, "sid": "G1-S04", "detail": "成员索引落块，REG 于 r2 生效"}
+{"source": "packer", "kind": "index_land", "height": 7, "sid": "G1-S05", "detail": "成员索引落块，ROTATE 于 r2 生效"}
+{"source": "packer", "kind": "index_land", "height": 7, "sid": "G1-S06", "detail": "成员索引落块，DELTA 于 r2 生效"}
+{"source": "packer", "kind": "empty_block", "height": 8, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 9, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 10, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 11, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 12, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "dict_land", "height": 13, "sid": "G1-S07", "detail": "字典项 D07 落块"}
+{"source": "packer", "kind": "index_land", "height": 13, "sid": "G1-S07", "detail": "成员索引落块，EXIT 于 r3 生效"}
+{"source": "packer", "kind": "empty_block", "height": 14, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 15, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 16, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 17, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "packer", "kind": "empty_block", "height": 18, "sid": "", "detail": "无表项可放（容量不足或无可打包改动）"}
+{"source": "node", "kind": "dict", "height": 1, "detail": "收到字典项 D01（REG alice）"}
+{"source": "node", "kind": "dict", "height": 1, "detail": "收到字典项 D02（REG bob）"}
+{"source": "node", "kind": "dict", "height": 1, "detail": "收到字典项 D03（REG carol）"}
+{"source": "node", "kind": "index", "height": 1, "detail": "成员索引落块排队：REG alice -> r1"}
+{"source": "node", "kind": "index", "height": 1, "detail": "成员索引落块排队：REG bob -> r1"}
+{"source": "node", "kind": "index", "height": 1, "detail": "成员索引落块排队：REG carol -> r1"}
+{"source": "node", "kind": "round_close", "height": 6, "detail": "r1 收块结束，恢复名单指纹：alice:20:1|bob:15:1|carol:25:1"}
+{"source": "node", "kind": "dict", "height": 7, "detail": "收到字典项 D04（REG dave）"}
+{"source": "node", "kind": "dict", "height": 7, "detail": "收到字典项 D05（ROTATE bob）"}
+{"source": "node", "kind": "dict", "height": 7, "detail": "收到字典项 D06（DELTA alice）"}
+{"source": "node", "kind": "index", "height": 7, "detail": "成员索引落块排队：REG dave -> r2"}
+{"source": "node", "kind": "index", "height": 7, "detail": "成员索引落块排队：ROTATE bob -> r2"}
+{"source": "node", "kind": "index", "height": 7, "detail": "成员索引落块排队：DELTA alice -> r2"}
+{"source": "node", "kind": "round_close", "height": 12, "detail": "r2 收块结束，恢复名单指纹：alice:30:1|bob:15:2|carol:25:1|dave:12:1"}
+{"source": "node", "kind": "dict", "height": 13, "detail": "收到字典项 D07（EXIT carol）"}
+{"source": "node", "kind": "index", "height": 13, "detail": "成员索引落块排队：EXIT carol -> r3"}
+{"source": "node", "kind": "round_close", "height": 18, "detail": "r3 收块结束，恢复名单指纹：alice:30:1|bob:15:2|dave:12:1"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r1 alice 代1 权重 20 -> C1"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r1 carol 代1 权重 25 -> C1"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r1 bob 代1 权重 15 -> C1p"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r2 alice 代1 权重 30 -> C2"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r2 bob 代2 权重 15 -> C2"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r2 dave 代1 权重 12 -> C2"}
+{"source": "booth", "kind": "vote", "detail": "[计入] r2 carol 代1 权重 25 -> C2p"}
+{"source": "booth", "kind": "vote", "detail": "[拒收] r2 bob 代1 -> C2：票面代数 1 已过期，当前为第 2 代"}
+{"source": "booth", "kind": "vote", "detail": "[拒收] r2 carol 代9 -> C2：票面代数 9 已过期，当前为第 1 代"}
+{"source": "booth", "kind": "vote", "detail": "[拒收] r3 carol 代1 -> C3：投票人不在 r3 有效名单中（已退出/未生效）"}
+{"source": "booth", "kind": "vote", "detail": "[拒收] r3 erin 代1 -> C3：投票人不在 r3 有效名单中（已退出/未生效）"}
