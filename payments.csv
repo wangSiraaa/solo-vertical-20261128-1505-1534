@@ -1,0 +1,3 @@
+id,payer,recipient,source,dest,qty_source,priority,denomination
+P1,x,r,A,C,6,1,1
+P2,y,s,A,C,10,2,5

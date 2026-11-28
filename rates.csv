@@ -1,0 +1,7 @@
+tick,pair,side,counter_per_base,base_capacity,min_base
+1,A/B,bid,2,30,1
+1,A/B,ask,2.2,30,1
+1,B/C,bid,3,12,1
+1,B/C,bid,2,40,1
+1,B/C,ask,3.5,40,1
+1,A/C,bid,4,10,1

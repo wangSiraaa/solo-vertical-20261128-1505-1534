@@ -1,0 +1,25 @@
+{
+  "opening_orders": {
+    "P2": {
+      "payer": "y",
+      "payee": "s",
+      "currency": "C",
+      "desired_amount": 40
+    }
+  },
+  "new_claims": {
+    "S-1": {
+      "ref": "P2",
+      "payer": "y",
+      "payee": "s",
+      "denomination": 5
+    },
+    "X-claim": {
+      "ref": "P2",
+      "payer": "x",
+      "payee": "s",
+      "denomination": 5
+    }
+  },
+  "refund_requirement": "pay outstanding original obligation from its own payer balance, as many full face units as possible"
+}

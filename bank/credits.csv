@@ -1,0 +1,4 @@
+event,payer,currency,amount
+credit-1,x,A,6
+credit-2,y,A,10
+refund-1,y,B,1
