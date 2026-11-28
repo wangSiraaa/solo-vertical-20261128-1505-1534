@@ -1,0 +1,14 @@
+{
+  "long_lots": 2,
+  "capped_allocation": {
+    "N": 9,
+    "E": 6,
+    "S": 3
+  },
+  "residual_order": [
+    "N",
+    "E",
+    "S"
+  ],
+  "micro_max_two": true
+}

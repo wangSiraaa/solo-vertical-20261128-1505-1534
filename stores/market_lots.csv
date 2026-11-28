@@ -1,0 +1,4 @@
+contract,station_set,strike,point_value,price_per_lot,max_lots
+STRIP,A+B,0.5,10,2,2
+MA,A,0.5,5,2,2
+MB,B,0.5,5,1,1

@@ -1,0 +1,9 @@
+{
+  "next_season_opening_cash": 0,
+  "signed_carry": "only the balance left after meeting actual store bills up to their original caps may be spent on the next-season premium",
+  "service_selects_one_existing_portfolio": [
+    "strip",
+    "micro"
+  ],
+  "next_season_prices_source": "market_lots.csv"
+}

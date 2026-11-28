@@ -1,0 +1,22 @@
+{
+  "base_celsius": 18,
+  "weights": {
+    "A": 0.5,
+    "B": 0.5
+  },
+  "fallback": {
+    "B": [
+      "C",
+      1
+    ]
+  },
+  "index_strike": 0.5,
+  "point_value": 10,
+  "strip_offer": [
+    2,
+    2
+  ],
+  "seasonal_aggregate": "sum of per-day values",
+  "fallback_rule": "for a missing observation replace its mean by backup daily mean plus the listed offset, floor HDD only after this substitution",
+  "payoff": "point value times (season sum minus strike) times held lots, paid at maturity; old upfront premiums already paid"
+}

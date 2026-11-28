@@ -1,0 +1,7 @@
+store,day,heat_used,price
+N,1,5,4
+E,1,2,4
+S,1,0,5
+N,2,6,4
+E,2,3,4
+S,2,1,5

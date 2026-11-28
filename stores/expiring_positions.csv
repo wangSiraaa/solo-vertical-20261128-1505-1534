@@ -1,0 +1,4 @@
+service,ticket,contract,lots,upfront_already_paid
+strip,S0,STRIP,2,4
+micro,A0,MA,1,2
+micro,B0,MB,1,1

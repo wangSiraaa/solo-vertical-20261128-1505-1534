@@ -1,0 +1,4 @@
+scenario,A_hdd,B_hdd,N_cost,E_cost,S_cost
+cold_north,4,1,30,14,9
+cold_east,1,4,12,28,7
+mild,1,0,8,6,4
