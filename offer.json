@@ -1,0 +1,14 @@
+{
+  "record": "T0",
+  "close": "T2",
+  "equity_pool": 5,
+  "small_beneficial_holding_strictly_below": 4,
+  "stock_per_tendered": 1,
+  "cash_alternative_per_share": 20,
+  "fractional_cash_price": 19.5,
+  "percentage_or_lot_priority": [
+    "L",
+    "H",
+    "M"
+  ]
+}
