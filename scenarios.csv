@@ -1,0 +1,5 @@
+scenario,p,book_A_pnl,book_B_pnl
+crash,0.10,-8,-2
+shockA,0.15,-6,2
+shockB,0.15,1,-5
+flat,0.60,0,0

@@ -1,0 +1,9 @@
+{
+  "tail_probability": 0.25,
+  "joint_limit": 9,
+  "budget": {
+    "A": 5,
+    "B": 4
+  },
+  "transfer_one_unit_cost": 0.15
+}

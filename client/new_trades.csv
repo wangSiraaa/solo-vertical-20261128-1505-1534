@@ -1,0 +1,9 @@
+trade,book,scenario,pnl
+U,A,crash,0
+U,A,shockA,-2
+U,A,shockB,0
+U,A,flat,0
+V,B,crash,0
+V,B,shockA,0
+V,B,shockB,-2
+V,B,flat,0
