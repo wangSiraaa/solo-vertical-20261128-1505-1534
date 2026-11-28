@@ -1,0 +1,60 @@
+{
+  "market": "directed transport, no loop flow model",
+  "zones": {
+    "A": {
+      "demand": 3,
+      "supply": [
+        [
+          20,
+          20
+        ]
+      ]
+    },
+    "B": {
+      "demand": 3,
+      "supply": [
+        [
+          38,
+          20
+        ]
+      ]
+    },
+    "C": {
+      "demand": 7,
+      "supply": [
+        [
+          65,
+          20
+        ]
+      ]
+    }
+  },
+  "line_capacity": {
+    "normal": {
+      "A-B": 4,
+      "B-C": 3
+    },
+    "repair": {
+      "A-B": 2,
+      "B-C": 2
+    }
+  },
+  "rights": [
+    {
+      "from": "A",
+      "to": "C",
+      "qty": 2
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "qty": 2
+    },
+    {
+      "from": "C",
+      "to": "B",
+      "qty": 1,
+      "kind": "obligation"
+    }
+  ]
+}

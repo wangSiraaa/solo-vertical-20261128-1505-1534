@@ -1,0 +1,5 @@
+day,zone,demand,gen_at_generator,price
+base,A,4,7,20
+base,B,9,6,50
+repair,A,4,6,20
+repair,B,9,7,50

@@ -1,0 +1,4 @@
+id,from,to,MW,kind,class,holder
+R1,A,B,2,obligation,1,H
+R2,B,A,1,obligation,1,J
+R3,A,B,2,option,2,K

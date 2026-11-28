@@ -1,0 +1,7 @@
+{
+  "normal_cash_only": true,
+  "round": 2,
+  "eligible_netting": [
+    "obligation"
+  ]
+}

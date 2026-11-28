@@ -1,0 +1,16 @@
+{
+  "zones": [
+    "A",
+    "B"
+  ],
+  "states": {
+    "normal": {
+      "A-B": 3
+    },
+    "repair": {
+      "A-B": 2
+    }
+  },
+  "base_state": "normal",
+  "loss": 0
+}
