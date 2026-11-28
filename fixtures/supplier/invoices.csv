@@ -1,0 +1,3 @@
+id,lot,currency,ordered,received,unit_cost,pull_limit
+I1,K,USDx,3,2,2,3
+I2,W,USDx,2,2,3,4

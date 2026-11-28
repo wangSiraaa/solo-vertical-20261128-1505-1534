@@ -1,0 +1,21 @@
+{
+  "scope_example": {
+    "new_allow": 11,
+    "currency": "USDx",
+    "payer": "repair",
+    "sale_amount": 2
+  },
+  "two_replacements": {
+    "updated_both_scopes": {
+      "A": [
+        9,
+        12
+      ],
+      "B": [
+        11,
+        12
+      ]
+    },
+    "out_of_range_allow": 14
+  }
+}

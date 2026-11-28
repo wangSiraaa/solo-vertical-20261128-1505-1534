@@ -1,0 +1,74 @@
+{
+  "batch": "PO8",
+  "at": 2,
+  "ops": [
+    [
+      "allow",
+      "repair",
+      "USDx",
+      12
+    ],
+    [
+      "pay",
+      "ship",
+      "USDx",
+      2
+    ]
+  ],
+  "confirmations": [
+    [
+      2,
+      "A",
+      "PO8",
+      "v1"
+    ],
+    [
+      3,
+      "B",
+      "PO8",
+      "v1"
+    ]
+  ],
+  "retry": "PO8",
+  "alternatives": [
+    [
+      "allow",
+      "repair",
+      "EURx",
+      12
+    ]
+  ],
+  "scoped_confirmations": [
+    {
+      "member": "A",
+      "policy": "v1",
+      "payee": "repair",
+      "currency": "USDx",
+      "allow": [
+        10,
+        12
+      ],
+      "also_pay": [
+        "ship",
+        "USDx",
+        2
+      ]
+    },
+    {
+      "member": "B",
+      "policy": "v1",
+      "payee": "repair",
+      "currency": "USDx",
+      "allow": [
+        12,
+        12
+      ],
+      "also_pay": [
+        "ship",
+        "USDx",
+        2
+      ]
+    }
+  ],
+  "ordinary_execute_height": 4
+}
