@@ -1,0 +1,29 @@
+{
+  "HS": {
+    "notional_per_lot": 5000,
+    "cashflows": [
+      [
+        "short",
+        14
+      ]
+    ]
+  },
+  "HL": {
+    "notional_per_lot": 5000,
+    "cashflows": [
+      [
+        "short",
+        2
+      ],
+      [
+        "long",
+        28
+      ]
+    ]
+  },
+  "fixed_coupon": 0.015,
+  "discount": 1,
+  "parallel_bump_in_bucket": 0.0001,
+  "position_sign": "positive lots receive compounded floating pay fixed",
+  "risk_limit_per_bucket": 0.02
+}

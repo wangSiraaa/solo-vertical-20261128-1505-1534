@@ -1,0 +1,23 @@
+{
+  "principal": 10000,
+  "basis": 360,
+  "coupon_fixed_leg_rate": 0.015,
+  "periods": [
+    {
+      "observation": "D1",
+      "days": 1,
+      "bucket": "short"
+    },
+    {
+      "observation": "D2",
+      "days": 3,
+      "bucket": "short"
+    },
+    {
+      "observation": "D5",
+      "days": 7,
+      "bucket": "long"
+    }
+  ],
+  "fixing_final_lag": 2
+}

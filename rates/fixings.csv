@@ -1,0 +1,4 @@
+observed,published,rate,status
+D1,1,0.01,valid
+D2,2,0.02,valid
+D2,5,0.021,valid
