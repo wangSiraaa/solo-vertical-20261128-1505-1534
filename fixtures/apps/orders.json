@@ -1,0 +1,37 @@
+{
+  "bookings": [
+    {
+      "id": "one",
+      "paid_at": 2,
+      "requested": 4,
+      "price": 1,
+      "retry_by": 8
+    },
+    {
+      "id": "two",
+      "paid_at": 2,
+      "requested": 5,
+      "price": 1,
+      "retry_by": 8
+    }
+  ],
+  "backup_receipts": [
+    {
+      "booking": "two",
+      "served_at": 5
+    }
+  ],
+  "available_retry_slots": [
+    8
+  ],
+  "retry_presentments": [
+    {
+      "holder": "one",
+      "slot": 8
+    },
+    {
+      "holder": "two",
+      "slot": 8
+    }
+  ]
+}

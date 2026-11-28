@@ -1,0 +1,19 @@
+{
+  "buy_slot": 1,
+  "cover": [
+    2,
+    8
+  ],
+  "min_outage": 2,
+  "deductible_slots": 2,
+  "payout_per_slot": 1,
+  "max_per_outage": 5,
+  "reserve": 4,
+  "provisional_cap": 2,
+  "late_alternative": {
+    "station": "A",
+    "slot": 5,
+    "last_block": 22
+  },
+  "next_block_after_late": 23
+}

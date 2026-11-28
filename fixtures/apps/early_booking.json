@@ -1,0 +1,12 @@
+{
+  "alternative_to": "regular retry_presentments and available_retry_slots",
+  "applicant": "one",
+  "replacement_slot": 7,
+  "decision_at": "start before slot7 station receipts",
+  "last_published_slot": 6,
+  "expiry": "start slot7, no extension",
+  "cost_award_units": 1,
+  "reserve_credit_recovery_cap": 1,
+  "correction_received": "end slot7, append late_alternative from cover.json",
+  "later_independent_award_units": 2
+}

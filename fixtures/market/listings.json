@@ -1,0 +1,25 @@
+{
+  "listings": [
+    {
+      "booking": "one",
+      "seller": "甲摊",
+      "item": "琥珀",
+      "quantity": 1,
+      "ask": 3
+    },
+    {
+      "booking": "two",
+      "seller": "乙摊",
+      "item": "蓝墨",
+      "quantity": 1,
+      "ask": 4
+    }
+  ],
+  "alternate_backup_receipts": [
+    {
+      "booking": "one",
+      "served_at": 4
+    }
+  ],
+  "base_final_ready_before_slot": 8
+}
