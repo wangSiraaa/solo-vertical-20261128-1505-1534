@@ -1,0 +1,40 @@
+{
+  "height": 10,
+  "member_units": {
+    "a": 4,
+    "b": 2,
+    "c": 2
+  },
+  "exit": [
+    "a"
+  ],
+  "coins": 40,
+  "devices": [
+    {
+      "id": "press1",
+      "bundle": "P",
+      "value": 6
+    },
+    {
+      "id": "jig1",
+      "bundle": "P",
+      "value": 2
+    },
+    {
+      "id": "tool2",
+      "bundle": "Q",
+      "value": 4
+    }
+  ],
+  "liabilities": [
+    {
+      "id": "D",
+      "coin_due": 8,
+      "accept_transfer": true
+    }
+  ],
+  "move_requests": {
+    "P": "new",
+    "Q": "old"
+  }
+}

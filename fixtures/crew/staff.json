@@ -1,0 +1,12 @@
+{
+  "day": "d1",
+  "technicians": [
+    {
+      "id": "e1",
+      "from": 9,
+      "to": 13
+    }
+  ],
+  "opening_coins": 4,
+  "component_price_per_task": 1
+}
