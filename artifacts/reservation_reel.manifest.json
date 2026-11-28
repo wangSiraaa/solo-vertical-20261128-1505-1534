@@ -1,0 +1,47 @@
+{
+  "order_id": "ORD-RES",
+  "mode": "reservation",
+  "coverage": [
+    "A1B0",
+    "A1B1"
+  ],
+  "playable": true,
+  "entries": [
+    {
+      "segment": "open",
+      "role": "opening",
+      "clip": "open_A1",
+      "content": "opening/a1",
+      "substituted": false
+    },
+    {
+      "segment": "finale",
+      "role": "main",
+      "clip": "finale_any",
+      "content": "finale/general",
+      "substituted": false
+    },
+    {
+      "segment": "credits",
+      "role": "credits",
+      "clip": "credits_live",
+      "content": "credits/live-on-site",
+      "substituted": false
+    }
+  ],
+  "omissions": [
+    {
+      "segment": "main",
+      "role": "main",
+      "reason": "no clip covers every remaining outcome"
+    }
+  ],
+  "film": {
+    "path": "artifacts/reservation_reel.gif",
+    "frames": 11,
+    "delay_cs": 28,
+    "title": "SHOW MARKET",
+    "subtitle": "A1 \u00b7 reservation, B still open",
+    "final": "A1 (partial)"
+  }
+}

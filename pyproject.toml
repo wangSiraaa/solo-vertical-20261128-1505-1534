@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "showmarket"
+version = "0.1.0"
+description = "A two-binary-condition show-preparation market with conditional tokens and a media delivery pipeline"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+showmarket-demo = "showmarket.demo:main"
+
+[tool.setuptools]
+packages = ["showmarket"]

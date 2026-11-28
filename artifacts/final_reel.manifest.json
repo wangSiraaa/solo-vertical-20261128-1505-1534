@@ -1,0 +1,47 @@
+{
+  "order_id": "ORD-FIN",
+  "mode": "finished",
+  "coverage": [
+    "A1B1"
+  ],
+  "playable": true,
+  "entries": [
+    {
+      "segment": "open",
+      "role": "opening",
+      "clip": "open_A1",
+      "content": "opening/a1",
+      "substituted": false
+    },
+    {
+      "segment": "main",
+      "role": "main",
+      "clip": "main_A1B1",
+      "content": "feature/a1b1",
+      "substituted": false
+    },
+    {
+      "segment": "finale",
+      "role": "main",
+      "clip": "finale_A1B1",
+      "content": "finale/a1b1",
+      "substituted": false
+    },
+    {
+      "segment": "credits",
+      "role": "credits",
+      "clip": "credits_live",
+      "content": "credits/live-on-site",
+      "substituted": false
+    }
+  ],
+  "omissions": [],
+  "film": {
+    "path": "artifacts/final_reel.gif",
+    "frames": 14,
+    "delay_cs": 28,
+    "title": "SHOW MARKET",
+    "subtitle": "A1 B1 \u00b7 terminal outcome",
+    "final": "A1B1"
+  }
+}
