@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+outbox/*
+inbox/*
+!outbox/.gitkeep
+!inbox/.gitkeep
+!outbox/.gitignore
+!inbox/.gitignore
