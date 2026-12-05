@@ -1,0 +1,590 @@
+== 1/5 重新生成确定性夹具（二十张票 + 六个工项 + 导入文件） ==
+
+$ python3 scripts/build_fixtures.py
+fixtures written to /workspace/data
+ballots: 20 | new vote V21 + new acceptance WR-DRN-ALT-01 written
+== 2/5 标准库验收测试（17 项） ==
+
+$ python3 -m unittest discover -s tests -v
+test_approved_quota_lands_per_item_and_headroom_is_locked (test_exercise.FixtureTest.test_approved_quota_lands_per_item_and_headroom_is_locked) ... ok
+test_baseline_tally_and_single_winner (test_exercise.FixtureTest.test_baseline_tally_and_single_winner) ... ok
+test_coalitions_are_disjoint_no_stitching (test_exercise.FixtureTest.test_coalitions_are_disjoint_no_stitching) ... ok
+test_majority_threshold (test_exercise.FixtureTest.test_majority_threshold) ... ok
+test_matching_is_generic_and_not_hardcoded_to_plan_ids (test_exercise.FixtureTest.test_matching_is_generic_and_not_hardcoded_to_plan_ids) ... ok
+test_six_items_and_twenty_ballots (test_exercise.FixtureTest.test_six_items_and_twenty_ballots) ... ok
+test_import_files_are_valid_and_branch_closes (test_exercise.LateBranchTest.test_import_files_are_valid_and_branch_closes) ... ok
+test_every_coalition_vote_is_pivotal (test_exercise.MutationTest.test_every_coalition_vote_is_pivotal) ... ok
+test_withdraw_drn_acceptance_blocks_drn_but_wal_pays (test_exercise.MutationTest.test_withdraw_drn_acceptance_blocks_drn_but_wal_pays) ... ok
+test_withdraw_pivotal_V11_returns_no_authorization (test_exercise.MutationTest.test_withdraw_pivotal_V11_returns_no_authorization) ... ok
+test_cross_item_and_over_quota_blocked (test_exercise.PaymentCabinetTest.test_cross_item_and_over_quota_blocked) ... ok
+test_independent_wal_payment (test_exercise.PaymentCabinetTest.test_independent_wal_payment) ... ok
+test_nlt_pending_acceptance_blocked (test_exercise.PaymentCabinetTest.test_nlt_pending_acceptance_blocked) ... ok
+test_normal_drn_payment_consumes_budget_line (test_exercise.PaymentCabinetTest.test_normal_drn_payment_consumes_budget_line) ... ok
+test_pav_accepted_but_no_authorization (test_exercise.PaymentCabinetTest.test_pav_accepted_but_no_authorization) ... ok
+test_voucher_tamper_evident (test_exercise.PaymentCabinetTest.test_voucher_tamper_evident) ... ok
+test_reopen_store_queries_and_chain (test_exercise.PersistenceQueryTest.test_reopen_store_queries_and_chain) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.097s
+
+OK
+== 3/5 端到端情景演练（53 项判定，写出 out/ 证据） ==
+
+$ python3 -m renovote.cli demo
+==============================================================================
+街坊联合会第四期修缮预算 · 成套授权与付款柜复核演练（虚构记账单位 CU）
+==============================================================================
+[PASS] input_six_work_items
+[PASS] input_twenty_ballots
+[PASS] all_ballot_signatures_valid
+[PASS] majority_threshold_is_11
+[PASS] exactly_one_authorized_package
+[PASS] winner_is_P-LNW_rev1
+[PASS] tally_P-LNW_exactly_11
+[PASS] tally_P-R_5
+[PASS] tally_P-PAV_2
+[PASS] tally_P-CAM_1
+[PASS] tally_P-GRN_1
+[PASS] P-LNW_support_is_V01_to_V11
+[PASS] V11_is_pivotal
+[PASS] approved_quotas_per_item
+[PASS] approved_total_7500_within_cap_10000
+[PASS] cap_headroom_2500_not_assigned
+[PASS] prerequisites_PRE1_PRE2_cap_all_pass
+[PASS] no_stitched_DRN-R+NLT_combo_authorized
+[PASS] R_cohort_disjoint_from_LN_cohort
+[PASS] DRN_record_accepted_within_deadline
+[PASS] DRN_normal_payment:decision_payable
+[PASS] DRN_normal_payment:seal_verifies
+[PASS] DRN_voucher_amount_4200
+[PASS] DRN_consumption_hits_DRN_line
+[PASS] WAL_independent_payment:decision_payable
+[PASS] WAL_independent_payment:seal_verifies
+[PASS] WAL_voucher_amount_1800
+[PASS] WAL_consumption_hits_WAL_line
+[PASS] PAV_accepted_but_no_authorization_blocked
+[PASS] NLT_pending_acceptance_blocked
+[PASS] cross_item_draw_blocked
+[PASS] over_quota_draw_blocked
+[PASS] main_hash_chain_intact
+[PASS] minus_V11_P-LNW_count_10
+[PASS] minus_V11_no_authorization
+[PASS] same_application_after_vote_withdrawal_returns_no_auth
+[PASS] each_of_11_coalition_votes_is_pivotal
+[PASS] drn_payment_blocked_when_acceptance_withdrawn
+[PASS] WAL_still_payable_independently
+[PASS] WAL_independent_voucher_issued_and_sealed
+[PASS] acceptance_scenario_chain_intact
+[PASS] reopen_query_by_proposal_finds_2_vouchers_total_6000
+[PASS] reopen_query_by_receipt_verifies
+[PASS] reopen_query_by_payee_PAYEE-002
+[PASS] query_unknown_receipt_returns_not_found
+[PASS] late_alt_admissible_caps_and_conditions
+[PASS] late_alt_consumes_exactly_V08_V11_conditional_opinions
+[PASS] late_direct_V01_V07_not_transferable
+[PASS] late_new_vote_imported_and_matches
+[PASS] late_new_acceptance_imported
+[PASS] late_amendment_paid_4050_and_sealed
+[PASS] late_chain_intact
+[PASS] late_receipt_query_found
+==============================================================================
+演练完成：53/53 项检查通过；总判定 ALL PASS
+报告：/workspace/out/demo_report.json
+==============================================================================
+== 4/5 全新进程重开查询：按提案号 / 收款号 / 收款方 / 链校验 ==
+
+$ python3 -m renovote.cli query --proposal P-LNW --store out/store_main
+{
+  "query": {
+    "by": "proposal_no",
+    "value": "P-LNW"
+  },
+  "authorizations": [
+    {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "round_id": "LH-2026-Q4",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "revision": "rev-1",
+      "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "status": "authorized",
+      "consent_basis": {
+        "rule": "atomic whole-package strict majority; no cross-ballot item stitching",
+        "valid_ballot_count": 20,
+        "majority_threshold": 11,
+        "support_count": 11,
+        "support_ballot_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ],
+        "pivotal_ballot_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ]
+      },
+      "approved_lines": [
+        {
+          "item_code": "DRN",
+          "role": "drainage",
+          "detail_id": "DRN-L",
+          "detail_name": "排水左线方案（左幅沟槽改造）",
+          "approved_quota": 4200,
+          "unit": "米",
+          "condition_tags": [
+            "PUB-DRN-SPEC-A"
+          ]
+        },
+        {
+          "item_code": "NLT",
+          "role": "night_light",
+          "detail_id": "NLT-STD",
+          "detail_name": "LED 夜灯 30 盏（同批排水配套）",
+          "approved_quota": 1500,
+          "unit": "盏",
+          "condition_tags": []
+        },
+        {
+          "item_code": "WAL",
+          "role": "wall_repair",
+          "detail_id": "WAL-STD",
+          "detail_name": "沿街围墙修缮 50 米",
+          "approved_quota": 1800,
+          "unit": "米",
+          "condition_tags": []
+        }
+      ],
+      "approved_total": 7500,
+      "round_budget_cap": 10000,
+      "cap_headroom_not_assigned": 2500,
+      "budget_discipline": "approved quota is allocated per item line; the round cap headroom and any unspent line balance stay tied to their line and are NOT a reassignable change pot",
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 7500 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ]
+    }
+  ],
+  "vouchers": [
+    {
+      "voucher_no": "RCPT-2026-0001",
+      "receipt_no": "RCPT-2026-0001",
+      "request_id": "PR-001",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "payee_no": "PAYEE-001",
+      "payee_name": "城东排水工程队",
+      "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+      "work_record_id": "WR-DRN-L-01",
+      "item_code": "DRN",
+      "detail_id": "DRN-L",
+      "workload": {
+        "received_qty": 140,
+        "unit": "米",
+        "unit_price": 30,
+        "amount": 4200
+      },
+      "acceptance": {
+        "acceptance_id": "ACC-DRN-L-01",
+        "status": "accepted",
+        "accepted_at": "2026-11-30T10:30:00+08:00",
+        "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+      },
+      "amount": 4200,
+      "unit": "LH-2026-Q4",
+      "currency": "CU",
+      "currency_label": "虚构记账单位",
+      "budget_consumption": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "DRN",
+        "detail_id": "DRN-L",
+        "approved_quota": 4200,
+        "consumed_before": 0,
+        "consumed": 4200,
+        "remaining_after": 0
+      },
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "cabinet_no": "PAY-CAB-2184",
+      "voucher_hash": "0b0154b114e7c8bb2832999cfa2397327d6b0b25cb1854caeb2ff5ccab4516a9",
+      "verify_code": "2afd6515d7aa886798f1"
+    },
+    {
+      "voucher_no": "RCPT-2026-0002",
+      "receipt_no": "RCPT-2026-0002",
+      "request_id": "PR-002",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "payee_no": "PAYEE-002",
+      "payee_name": "老街围墙修缮班",
+      "payee_account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+      "work_record_id": "WR-WAL-01",
+      "item_code": "WAL",
+      "detail_id": "WAL-STD",
+      "workload": {
+        "received_qty": 50,
+        "unit": "米",
+        "unit_price": 36,
+        "amount": 1800
+      },
+      "acceptance": {
+        "acceptance_id": "ACC-WAL-01",
+        "status": "accepted",
+        "accepted_at": "2026-12-01T11:00:00+08:00",
+        "acceptance_deadline": "2026-12-12T23:59:59+08:00"
+      },
+      "amount": 1800,
+      "unit": "LH-2026-Q4",
+      "currency": "CU",
+      "currency_label": "虚构记账单位",
+      "budget_consumption": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "approved_quota": 1800,
+        "consumed_before": 0,
+        "consumed": 1800,
+        "remaining_after": 0
+      },
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "cabinet_no": "PAY-CAB-2184",
+      "voucher_hash": "2c9e0c6a6991d8beadc0dd83e78b0db31b634e7bbaf7d66e40445883873e6eb9",
+      "verify_code": "edb7f7bcec7a0b864060"
+    }
+  ],
+  "consumptions": [
+    {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "proposal_id": "P-LNW",
+      "item_code": "DRN",
+      "detail_id": "DRN-L",
+      "approved_quota": 4200,
+      "consumed_before": 0,
+      "consumed": 4200,
+      "remaining_after": 0
+    },
+    {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "proposal_id": "P-LNW",
+      "item_code": "WAL",
+      "detail_id": "WAL-STD",
+      "approved_quota": 1800,
+      "consumed_before": 0,
+      "consumed": 1800,
+      "remaining_after": 0
+    }
+  ],
+  "total_paid": 6000,
+  "chain_head": "6910703f16e225e58bab8ed4f96a539bd4bc76b789108b672bdf0b49475132de"
+}
+
+$ python3 -m renovote.cli query --receipt RCPT-2026-0001 --store out/store_main
+{
+  "query": {
+    "by": "receipt_no",
+    "value": "RCPT-2026-0001"
+  },
+  "found": true,
+  "voucher": {
+    "voucher_no": "RCPT-2026-0001",
+    "receipt_no": "RCPT-2026-0001",
+    "request_id": "PR-001",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+    "payee_no": "PAYEE-001",
+    "payee_name": "城东排水工程队",
+    "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+    "work_record_id": "WR-DRN-L-01",
+    "item_code": "DRN",
+    "detail_id": "DRN-L",
+    "workload": {
+      "received_qty": 140,
+      "unit": "米",
+      "unit_price": 30,
+      "amount": 4200
+    },
+    "acceptance": {
+      "acceptance_id": "ACC-DRN-L-01",
+      "status": "accepted",
+      "accepted_at": "2026-11-30T10:30:00+08:00",
+      "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+    },
+    "amount": 4200,
+    "unit": "LH-2026-Q4",
+    "currency": "CU",
+    "currency_label": "虚构记账单位",
+    "budget_consumption": {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "proposal_id": "P-LNW",
+      "item_code": "DRN",
+      "detail_id": "DRN-L",
+      "approved_quota": 4200,
+      "consumed_before": 0,
+      "consumed": 4200,
+      "remaining_after": 0
+    },
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "cabinet_no": "PAY-CAB-2184",
+    "voucher_hash": "0b0154b114e7c8bb2832999cfa2397327d6b0b25cb1854caeb2ff5ccab4516a9",
+    "verify_code": "2afd6515d7aa886798f1"
+  },
+  "seal_verification": {
+    "ok": true,
+    "problems": []
+  }
+}
+
+$ python3 -m renovote.cli query --receipt RCPT-2026-0002 --store out/store_main
+{
+  "query": {
+    "by": "receipt_no",
+    "value": "RCPT-2026-0002"
+  },
+  "found": true,
+  "voucher": {
+    "voucher_no": "RCPT-2026-0002",
+    "receipt_no": "RCPT-2026-0002",
+    "request_id": "PR-002",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+    "payee_no": "PAYEE-002",
+    "payee_name": "老街围墙修缮班",
+    "payee_account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+    "work_record_id": "WR-WAL-01",
+    "item_code": "WAL",
+    "detail_id": "WAL-STD",
+    "workload": {
+      "received_qty": 50,
+      "unit": "米",
+      "unit_price": 36,
+      "amount": 1800
+    },
+    "acceptance": {
+      "acceptance_id": "ACC-WAL-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-01T11:00:00+08:00",
+      "acceptance_deadline": "2026-12-12T23:59:59+08:00"
+    },
+    "amount": 1800,
+    "unit": "LH-2026-Q4",
+    "currency": "CU",
+    "currency_label": "虚构记账单位",
+    "budget_consumption": {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "proposal_id": "P-LNW",
+      "item_code": "WAL",
+      "detail_id": "WAL-STD",
+      "approved_quota": 1800,
+      "consumed_before": 0,
+      "consumed": 1800,
+      "remaining_after": 0
+    },
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "cabinet_no": "PAY-CAB-2184",
+    "voucher_hash": "2c9e0c6a6991d8beadc0dd83e78b0db31b634e7bbaf7d66e40445883873e6eb9",
+    "verify_code": "edb7f7bcec7a0b864060"
+  },
+  "seal_verification": {
+    "ok": true,
+    "problems": []
+  }
+}
+
+$ python3 -m renovote.cli query --payee PAYEE-002 --store out/store_main
+{
+  "query": {
+    "by": "payee_no",
+    "value": "PAYEE-002"
+  },
+  "vouchers": [
+    {
+      "voucher_no": "RCPT-2026-0002",
+      "receipt_no": "RCPT-2026-0002",
+      "request_id": "PR-002",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "payee_no": "PAYEE-002",
+      "payee_name": "老街围墙修缮班",
+      "payee_account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+      "work_record_id": "WR-WAL-01",
+      "item_code": "WAL",
+      "detail_id": "WAL-STD",
+      "workload": {
+        "received_qty": 50,
+        "unit": "米",
+        "unit_price": 36,
+        "amount": 1800
+      },
+      "acceptance": {
+        "acceptance_id": "ACC-WAL-01",
+        "status": "accepted",
+        "accepted_at": "2026-12-01T11:00:00+08:00",
+        "acceptance_deadline": "2026-12-12T23:59:59+08:00"
+      },
+      "amount": 1800,
+      "unit": "LH-2026-Q4",
+      "currency": "CU",
+      "currency_label": "虚构记账单位",
+      "budget_consumption": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "approved_quota": 1800,
+        "consumed_before": 0,
+        "consumed": 1800,
+        "remaining_after": 0
+      },
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "cabinet_no": "PAY-CAB-2184",
+      "voucher_hash": "2c9e0c6a6991d8beadc0dd83e78b0db31b634e7bbaf7d66e40445883873e6eb9",
+      "verify_code": "edb7f7bcec7a0b864060"
+    }
+  ],
+  "total_paid": 1800
+}
+
+$ python3 -m renovote.cli verify-chain --store out/store_main
+{
+  "store": "out/store_main",
+  "ok": true,
+  "message": "chain ok",
+  "events": 7
+}
+
+$ python3 -m renovote.cli query --receipt RCPT-LATE-2026-0001 --store out/store_late
+{
+  "query": {
+    "by": "receipt_no",
+    "value": "RCPT-LATE-2026-0001"
+  },
+  "found": true,
+  "voucher": {
+    "voucher_no": "RCPT-LATE-2026-0001",
+    "receipt_no": "RCPT-LATE-2026-0001",
+    "request_id": "PR-ALT-01",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+    "payee_no": "PAYEE-001",
+    "payee_name": "城东排水工程队",
+    "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+    "work_record_id": "WR-DRN-ALT-01",
+    "item_code": "DRN",
+    "detail_id": "DRN-ALT",
+    "workload": {
+      "received_qty": 135,
+      "unit": "米",
+      "unit_price": 30,
+      "amount": 4050
+    },
+    "acceptance": {
+      "acceptance_id": "ACC-DRN-ALT-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-03T11:00:00+08:00",
+      "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+    },
+    "amount": 4050,
+    "unit": "LH-2026-Q4",
+    "currency": "CU",
+    "currency_label": "虚构记账单位",
+    "budget_consumption": {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+      "proposal_id": "P-LNW",
+      "item_code": "DRN",
+      "detail_id": "DRN-ALT",
+      "approved_quota": 4050,
+      "consumed_before": 0,
+      "consumed": 4050,
+      "remaining_after": 0
+    },
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "cabinet_no": "PAY-CAB-2184",
+    "voucher_hash": "373d3765a2c31cc04b2736e4b51addb7738c8217f8d80f775dd31c7682d02243",
+    "verify_code": "08ba0c1546ff29ea6d8e"
+  },
+  "seal_verification": {
+    "ok": true,
+    "problems": []
+  }
+}
+
+$ python3 -m renovote.cli verify-chain --store out/store_late
+{
+  "store": "out/store_late",
+  "ok": true,
+  "message": "chain ok",
+  "events": 6
+}
+== 5/5 直接导入新投票与新验收（CLI 导入路径） ==
+
+$ python3 -m renovote.cli import-vote --file data/import/new_vote.json --store out/store_imports
+{
+  "imported": true,
+  "ballot_id": "V21",
+  "consent_mode": "scope",
+  "store": "out/store_imports",
+  "chain_event_seq": 1
+}
+
+$ python3 -m renovote.cli import-acceptance --file data/import/new_acceptance.json --store out/store_imports
+{
+  "imported": true,
+  "work_record_id": "WR-DRN-ALT-01",
+  "item_code": "DRN",
+  "amount": 4050,
+  "store": "out/store_imports",
+  "chain_event_seq": 2
+}
+
+$ python3 -m renovote.cli verify-chain --store out/store_imports
+{
+  "store": "out/store_imports",
+  "ok": true,
+  "message": "chain ok",
+  "events": 3
+}
+
+全部完成。完整日志：out/demo_output.txt
+关键报告：out/demo_report.json、out/authorization_baseline.json、out/late_branch_report.json

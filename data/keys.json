@@ -1,0 +1,5 @@
+{
+  "ballot_hmac_key": "fictional-ballot-hmac-key-2184-lh-q4",
+  "cabinet_hmac_key": "fictional-cabinet-hmac-key-2184-pay-cab",
+  "note": "虚构演练密钥，随数据公开，仅用于防篡改复核"
+}

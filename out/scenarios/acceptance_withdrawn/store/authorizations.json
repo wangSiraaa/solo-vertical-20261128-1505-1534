@@ -1,0 +1,101 @@
+[
+  {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+    "round_id": "LH-2026-Q4",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "revision": "rev-1",
+    "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "status": "authorized",
+    "consent_basis": {
+      "rule": "atomic whole-package strict majority; no cross-ballot item stitching",
+      "valid_ballot_count": 20,
+      "majority_threshold": 11,
+      "support_count": 11,
+      "support_ballot_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ],
+      "pivotal_ballot_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ]
+    },
+    "approved_lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-L",
+        "detail_name": "排水左线方案（左幅沟槽改造）",
+        "approved_quota": 4200,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A"
+        ]
+      },
+      {
+        "item_code": "NLT",
+        "role": "night_light",
+        "detail_id": "NLT-STD",
+        "detail_name": "LED 夜灯 30 盏（同批排水配套）",
+        "approved_quota": 1500,
+        "unit": "盏",
+        "condition_tags": []
+      },
+      {
+        "item_code": "WAL",
+        "role": "wall_repair",
+        "detail_id": "WAL-STD",
+        "detail_name": "沿街围墙修缮 50 米",
+        "approved_quota": 1800,
+        "unit": "米",
+        "condition_tags": []
+      }
+    ],
+    "approved_total": 7500,
+    "round_budget_cap": 10000,
+    "cap_headroom_not_assigned": 2500,
+    "budget_discipline": "approved quota is allocated per item line; the round cap headroom and any unspent line balance stay tied to their line and are NOT a reassignable change pot",
+    "prerequisite_checks": [
+      {
+        "code": "PRE-1",
+        "ok": "true",
+        "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+      },
+      {
+        "code": "PRE-2",
+        "ok": "true",
+        "detail": "night light may only be applied together with one same-batch drainage line"
+      },
+      {
+        "code": "PRE-4-CAP",
+        "ok": "true",
+        "detail": "package total 7500 <= round budget cap 10000"
+      },
+      {
+        "code": "PRE-4-LINES",
+        "ok": "true",
+        "detail": "every approved line carries an explicit positive quota; bad=[]"
+      }
+    ]
+  }
+]

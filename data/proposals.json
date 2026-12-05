@@ -1,0 +1,134 @@
+[
+  {
+    "proposal_id": "P-LNW",
+    "revision": "rev-1",
+    "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+    "published_at": "2026-11-20T10:00:00+08:00",
+    "lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-L",
+        "detail_name": "排水左线方案（左幅沟槽改造）",
+        "amount_quota": 4200,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A"
+        ]
+      },
+      {
+        "item_code": "NLT",
+        "role": "night_light",
+        "detail_id": "NLT-STD",
+        "detail_name": "LED 夜灯 30 盏（同批排水配套）",
+        "amount_quota": 1500,
+        "unit": "盏",
+        "condition_tags": []
+      },
+      {
+        "item_code": "WAL",
+        "role": "wall_repair",
+        "detail_id": "WAL-STD",
+        "detail_name": "沿街围墙修缮 50 米",
+        "amount_quota": 1800,
+        "unit": "米",
+        "condition_tags": []
+      }
+    ],
+    "total_quota": 7500,
+    "prerequisite_codes": [
+      "PRE-1",
+      "PRE-2",
+      "PRE-3",
+      "PRE-4"
+    ]
+  },
+  {
+    "proposal_id": "P-R",
+    "revision": "rev-1",
+    "title": "右排水单方案（只接受右线）",
+    "published_at": "2026-11-20T10:05:00+08:00",
+    "lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-R",
+        "detail_name": "排水右线方案（右幅沟槽改造）",
+        "amount_quota": 3600,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A"
+        ]
+      }
+    ],
+    "total_quota": 3600,
+    "prerequisite_codes": [
+      "PRE-1",
+      "PRE-3",
+      "PRE-4"
+    ]
+  },
+  {
+    "proposal_id": "P-PAV",
+    "revision": "rev-1",
+    "title": "路面修补单包",
+    "published_at": "2026-11-20T10:10:00+08:00",
+    "lines": [
+      {
+        "item_code": "PAV",
+        "role": "paving",
+        "detail_id": "PAV-STD",
+        "detail_name": "街面破损铺装修补 60 平方米",
+        "amount_quota": 1200,
+        "unit": "平方米",
+        "condition_tags": []
+      }
+    ],
+    "total_quota": 1200,
+    "prerequisite_codes": [
+      "PRE-4"
+    ]
+  },
+  {
+    "proposal_id": "P-CAM",
+    "revision": "rev-1",
+    "title": "监控补强单包",
+    "published_at": "2026-11-20T10:15:00+08:00",
+    "lines": [
+      {
+        "item_code": "CAM",
+        "role": "security_camera",
+        "detail_id": "CAM-STD",
+        "detail_name": "路口监控补强 3 套",
+        "amount_quota": 900,
+        "unit": "套",
+        "condition_tags": []
+      }
+    ],
+    "total_quota": 900,
+    "prerequisite_codes": [
+      "PRE-4"
+    ]
+  },
+  {
+    "proposal_id": "P-GRN",
+    "revision": "rev-1",
+    "title": "绿化补植单包",
+    "published_at": "2026-11-20T10:20:00+08:00",
+    "lines": [
+      {
+        "item_code": "GRN",
+        "role": "greening",
+        "detail_id": "GRN-STD",
+        "detail_name": "沿街绿化补植 70 株",
+        "amount_quota": 700,
+        "unit": "株",
+        "condition_tags": []
+      }
+    ],
+    "total_quota": 700,
+    "prerequisite_codes": [
+      "PRE-4"
+    ]
+  }
+]
