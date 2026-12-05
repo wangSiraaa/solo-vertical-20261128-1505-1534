@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clay-mold-exercise-2186"
+version = "1.0.0"
+description = "Layered clay-mold package audit, alignment, production and pre-kiln scheduling"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["clay_mold"]
