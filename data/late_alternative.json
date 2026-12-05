@@ -1,0 +1,60 @@
+{
+  "import_kind": "late_alternative",
+  "arrived_after_seal": "2026-11-25T18:00:00+08:00",
+  "before_construction": true,
+  "package": {
+    "proposal_id": "P-LNW",
+    "revision": "rev-2",
+    "amends": "P-LNW@rev-1",
+    "title": "左排水替代明细（封票后到达，同提案号修订版）",
+    "arrived_at": "2026-11-26T09:00:00+08:00",
+    "source": "城东排水工程队按公示公开条件提交的替代明细（虚构）",
+    "lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-ALT",
+        "detail_name": "排水替代明细（左线范围内优化走线，同管径等级）",
+        "amount_quota": 4050,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A",
+          "PUB-DRN-SPEC-B"
+        ]
+      },
+      {
+        "item_code": "NLT",
+        "role": "night_light",
+        "detail_id": "NLT-STD",
+        "detail_name": "LED 夜灯 30 盏（不变）",
+        "amount_quota": 1500,
+        "unit": "盏",
+        "condition_tags": []
+      },
+      {
+        "item_code": "WAL",
+        "role": "wall_repair",
+        "detail_id": "WAL-STD",
+        "detail_name": "沿街围墙修缮 50 米（不变）",
+        "amount_quota": 1800,
+        "unit": "米",
+        "condition_tags": []
+      }
+    ],
+    "total_quota": 7350,
+    "cap_comparison": {
+      "drainage_line_original_quota": 4200,
+      "drainage_alt_quota": 4050,
+      "package_original_total": 7500,
+      "package_alt_total": 7350,
+      "round_cap": 10000,
+      "within_all_caps": true
+    },
+    "prerequisite_codes": [
+      "PRE-1",
+      "PRE-2",
+      "PRE-4",
+      "PRE-6"
+    ]
+  }
+}

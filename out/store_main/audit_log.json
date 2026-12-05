@@ -1,0 +1,25 @@
+[
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "main",
+    "request_id": "PR-001",
+    "decision": "PAYABLE",
+    "reason_codes": []
+  },
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "main",
+    "request_id": "PR-002",
+    "decision": "PAYABLE",
+    "reason_codes": []
+  },
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "main",
+    "request_id": "PR-003",
+    "decision": "REJECTED",
+    "reason_codes": [
+      "NO_AUTHORIZATION"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "request_id": "PR-001",
+  "decision": "REJECTED",
+  "reason_codes": [
+    "NO_AUTHORIZATION"
+  ],
+  "reasons": [
+    "no majority-passed package authorization for proposal 'P-LNW': 查回无授权"
+  ],
+  "checks": {
+    "authorization": null
+  },
+  "payable_amount": 0
+}

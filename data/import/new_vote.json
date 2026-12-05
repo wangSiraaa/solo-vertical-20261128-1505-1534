@@ -1,0 +1,42 @@
+{
+  "import_kind": "ballot",
+  "import_event": "post_seal_new_vote_2184",
+  "encoding": "utf-8",
+  "ballot": {
+    "ballot_id": "V21",
+    "group_id": "G01",
+    "group_name": "东街第一住户组（封票后补签）",
+    "signed_at": "2026-11-27T20:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "封票后新投票（可导入）：以通用角色/额度/条件边界确认替代修订版 P-LNW@rev-2，不引用任何写死的方案 ID。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW-REV2-CONFIRM",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A",
+        "PUB-DRN-SPEC-B"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "对封票后到达、不超原上限且满足公示条件的排水替代明细予以补签确认；仍须排水+夜灯+围墙同包成套。"
+    },
+    "post_seal_supplement": true,
+    "supplements_ballot": "V01",
+    "import_event": "post_seal_new_vote_2184",
+    "signature": "cb2f12d6703046ed58fc670853822afe160245eb3d3e49647fd1b550d6d7a1e2"
+  }
+}
