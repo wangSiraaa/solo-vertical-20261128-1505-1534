@@ -1,0 +1,435 @@
+[
+  {
+    "ballot_id": "V01",
+    "group_id": "G01",
+    "group_name": "东街第一住户组",
+    "signed_at": "2026-11-21T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "东街第一住户组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "14c8e43d4018a3a03e9e2b7cdf73ac8a4461b98ed3b3b702291a96e1ed6d47d2"
+  },
+  {
+    "ballot_id": "V02",
+    "group_id": "G02",
+    "group_name": "东街第二住户组",
+    "signed_at": "2026-11-22T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "东街第二住户组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "ba925df3973f7fa1c29bd7ff78650213324939e0bdbcc721e78b87ebaab83c15"
+  },
+  {
+    "ballot_id": "V03",
+    "group_id": "G03",
+    "group_name": "东街第三住户组",
+    "signed_at": "2026-11-23T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "东街第三住户组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "d77296ae1e015ed716e7dba6d1af4a486aca3ffa1102eb213868fc1a8fbad0c9"
+  },
+  {
+    "ballot_id": "V04",
+    "group_id": "G04",
+    "group_name": "中街第一院落组",
+    "signed_at": "2026-11-24T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "中街第一院落组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "d85e841724276e2ef85b0794e542f5ca834c549e2b4baeac916b33931299ad11"
+  },
+  {
+    "ballot_id": "V05",
+    "group_id": "G05",
+    "group_name": "中街第二院落组",
+    "signed_at": "2026-11-25T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "中街第二院落组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "0f205f97e5233c1b476f12ee08d034ae07b083951a834cc49edb406eb6c9dac7"
+  },
+  {
+    "ballot_id": "V06",
+    "group_id": "G06",
+    "group_name": "西街第一住户组",
+    "signed_at": "2026-11-26T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "西街第一住户组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "ad8ba49c034e6ae975e16f91e4904711f111a82f00a89c007017a3857e50a683"
+  },
+  {
+    "ballot_id": "V07",
+    "group_id": "G07",
+    "group_name": "西街第二住户组",
+    "signed_at": "2026-11-27T19:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "西街第二住户组：直签已公布整包 P-LNW（左排水加夜灯，含围墙修缮额度），同意成套通过。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-LNW",
+      "revision": "rev-1"
+    },
+    "signature": "5cbcd9b04b3072d8c7210d5e728cf4c5e5f836f8caa19f4da915a8219a77de2c"
+  },
+  {
+    "ballot_id": "V08",
+    "group_id": "G08",
+    "group_name": "临街餐饮商户组",
+    "signed_at": "2026-11-22T20:30:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "临街餐饮商户组：同意左排水加夜灯的成套方向，并明写保留边界内替代范围（B-COMBO-LNW）。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "同意排水+夜灯+围墙同包成套；排水明细可在公示条件与上述额度边界内替代"
+    },
+    "signature": "a2b8bb336e11c30d5c30800f9c27eea14766493ac18303db66055f3b7880c3e2"
+  },
+  {
+    "ballot_id": "V09",
+    "group_id": "G09",
+    "group_name": "临街零售商户组",
+    "signed_at": "2026-11-23T20:30:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "临街零售商户组：同意左排水加夜灯的成套方向，并明写保留边界内替代范围（B-COMBO-LNW）。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "同意排水+夜灯+围墙同包成套；排水明细可在公示条件与上述额度边界内替代"
+    },
+    "signature": "8368c33854ac61aa907ff532e280dc1053384102a23a1bf06797afb3bbe2769f"
+  },
+  {
+    "ballot_id": "V10",
+    "group_id": "G10",
+    "group_name": "社区议事代表一组",
+    "signed_at": "2026-11-24T20:30:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "社区议事代表一组：同意左排水加夜灯的成套方向，并明写保留边界内替代范围（B-COMBO-LNW）。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "同意排水+夜灯+围墙同包成套；排水明细可在公示条件与上述额度边界内替代"
+    },
+    "signature": "55614022fbc10837148ef573b04bd9ff85cc994f6be292d1f09c02969e6cd64c"
+  },
+  {
+    "ballot_id": "V11",
+    "group_id": "G11",
+    "group_name": "社区议事代表二组（关键第11票）",
+    "signed_at": "2026-11-25T20:30:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "社区议事代表二组（关键第11票）：同意左排水加夜灯的成套方向，并明写保留边界内替代范围（B-COMBO-LNW）。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "同意排水+夜灯+围墙同包成套；排水明细可在公示条件与上述额度边界内替代"
+    },
+    "signature": "d1a9db95d4760b2311192e0da127fb50708082ed6cd0dcfa704ad2daa2c1b3c0"
+  },
+  {
+    "ballot_id": "V12",
+    "group_id": "G12",
+    "group_name": "南巷住户组",
+    "signed_at": "2026-11-21T18:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "南巷住户组：只接受右排水方案 P-R，不接受左线组合。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-R",
+      "revision": "rev-1"
+    },
+    "signature": "528151bd60ba871996a76b7cf76948dc590486479f3688c5741d9b1d8e8d19bc"
+  },
+  {
+    "ballot_id": "V13",
+    "group_id": "G13",
+    "group_name": "南巷商户组",
+    "signed_at": "2026-11-22T18:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "南巷商户组：只接受右排水方案 P-R，不接受左线组合。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-R",
+      "revision": "rev-1"
+    },
+    "signature": "29c104e58b26d8a923c0dea6d4f945555c26d1b42d95cd1b85f28e5e0d6de37b"
+  },
+  {
+    "ballot_id": "V14",
+    "group_id": "G14",
+    "group_name": "右岸院落组",
+    "signed_at": "2026-11-23T18:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "右岸院落组：只接受右排水方案 P-R，不接受左线组合。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-R",
+      "revision": "rev-1"
+    },
+    "signature": "b1fd12c9b7057d30ba648bee649333c30a8d3b5bfbe0891398a2c7e9f642fddf"
+  },
+  {
+    "ballot_id": "V15",
+    "group_id": "G15",
+    "group_name": "排水下游住户组",
+    "signed_at": "2026-11-24T18:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "排水下游住户组：只接受右排水方案 P-R，不接受左线组合。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-R",
+      "revision": "rev-1"
+    },
+    "signature": "12be7da7e0fd85a0c4ab53c8bb3fbc19512ad5c07f99a61157cb0f76029b7660"
+  },
+  {
+    "ballot_id": "V16",
+    "group_id": "G16",
+    "group_name": "街面养护志愿组",
+    "signed_at": "2026-11-23T12:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "街面养护志愿组：赞成路面修补单包 P-PAV。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-PAV",
+      "revision": "rev-1"
+    },
+    "signature": "2b08c114ccfa651797449f98956d14b0bda9f2c9f053f1c20d3aa1009e15ef7c"
+  },
+  {
+    "ballot_id": "V17",
+    "group_id": "G17",
+    "group_name": "安防关切组",
+    "signed_at": "2026-11-23T12:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "安防关切组：赞成监控补强单包 P-CAM。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-CAM",
+      "revision": "rev-1"
+    },
+    "signature": "2738d932f11ced72c196ef502f1cb95b153c664cef56cdeba8ba5755b75a6a47"
+  },
+  {
+    "ballot_id": "V18",
+    "group_id": "G18",
+    "group_name": "绿化志愿组",
+    "signed_at": "2026-11-23T12:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "direct_package",
+    "endorsement": "绿化志愿组：赞成绿化补植单包 P-GRN。",
+    "consent": {
+      "mode": "exact_package",
+      "proposal_id": "P-GRN",
+      "revision": "rev-1"
+    },
+    "signature": "194c6f8935a0e756f6508fab5d614d1505e7355b16bb3b76fe331f90f7e9d623"
+  },
+  {
+    "ballot_id": "V19",
+    "group_id": "G19",
+    "group_name": "右线工程监督组",
+    "signed_at": "2026-11-24T09:30:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "右线工程监督组：只接受右排水，并保留 3600 上限与公示条件内的替代范围。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-R-ONLY",
+      "required_roles": [
+        "drainage"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 3600
+      },
+      "package_cap": 3600,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "只接受右排水；右线明细在 3600 上限与公示条件内可保留替代范围"
+    },
+    "signature": "7ca30eecb1a45ba81e1082393ee886d47f5a3a2cb91091f1b99914114179012f"
+  },
+  {
+    "ballot_id": "V20",
+    "group_id": "G20",
+    "group_name": "铺装质量小组",
+    "signed_at": "2026-11-24T10:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "铺装质量小组：赞成路面修补，允许按实收工作量与公示单价在 1200 额度内结算。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-PAV",
+      "required_roles": [
+        "paving"
+      ],
+      "exclusive_roles": [],
+      "line_caps": {
+        "paving": 1200
+      },
+      "package_cap": 1200,
+      "must_meet_tags": [],
+      "allow_substitution": true,
+      "boundary_text": "路面修补按实收面积结算，单价与总额不超公示额度即可"
+    },
+    "signature": "3c75ced8f47914dcdd3271db815d20ab02878f028335e3881c2daf8127677208"
+  },
+  {
+    "ballot_id": "V21",
+    "group_id": "G01",
+    "group_name": "东街第一住户组（封票后补签）",
+    "signed_at": "2026-11-27T20:00:00+08:00",
+    "seal_round_id": "LH-2026-Q4",
+    "kind": "conditional_scope",
+    "endorsement": "封票后新投票（可导入）：以通用角色/额度/条件边界确认替代修订版 P-LNW@rev-2，不引用任何写死的方案 ID。",
+    "consent": {
+      "mode": "scope",
+      "boundary_id": "B-COMBO-LNW-REV2-CONFIRM",
+      "required_roles": [
+        "drainage",
+        "night_light",
+        "wall_repair"
+      ],
+      "exclusive_roles": [
+        "drainage"
+      ],
+      "line_caps": {
+        "drainage": 4200,
+        "night_light": 1500,
+        "wall_repair": 1800
+      },
+      "package_cap": 7500,
+      "must_meet_tags": [
+        "PUB-DRN-SPEC-A",
+        "PUB-DRN-SPEC-B"
+      ],
+      "allow_substitution": true,
+      "boundary_text": "对封票后到达、不超原上限且满足公示条件的排水替代明细予以补签确认；仍须排水+夜灯+围墙同包成套。"
+    },
+    "post_seal_supplement": true,
+    "supplements_ballot": "V01",
+    "import_event": "post_seal_new_vote_2184",
+    "signature": "cb2f12d6703046ed58fc670853822afe160245eb3d3e49647fd1b550d6d7a1e2"
+  }
+]
