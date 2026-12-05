@@ -1,0 +1,175 @@
+{
+  "receipt_id": "RCV-NEW-CUST-001",
+  "intake_id": "NEW-CUST-001",
+  "customer": "新客户·青窑",
+  "accepted": false,
+  "received_at": "2026-12-04",
+  "checks": [
+    {
+      "code": "INTAKE_GRID_OK",
+      "severity": "info",
+      "message": "格网 6×6，格距 10mm",
+      "details": {}
+    },
+    {
+      "code": "INTAKE_TOOL_OK",
+      "severity": "info",
+      "message": "工具 HEAD-QY-12 满足坯厚 12mm",
+      "details": {
+        "tool": {
+          "id": "HEAD-QY-12",
+          "name": "青窑约定12mm模头",
+          "rated_blank_thickness_mm": 12,
+          "available": true
+        }
+      }
+    },
+    {
+      "code": "INTAKE_MATERIAL_OK",
+      "severity": "info",
+      "message": "坯料可覆盖估算耗料 42400.0mm³",
+      "details": {
+        "material_id": "CLAY-QY-12"
+      }
+    },
+    {
+      "code": "INTAKE_ALIGNMENT_MISMATCH",
+      "severity": "error",
+      "message": "录入的层位置未对齐：期望 [2, 0, 2, 1]，实际 None",
+      "details": {
+        "expected_rect": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "actual_rect": null
+      }
+    }
+  ],
+  "geometry": {
+    "grid": {
+      "cols": 6,
+      "rows": 6,
+      "cell_mm": 10
+    },
+    "base_datum_id": "DATUM-NEW-QINGYAO",
+    "layers": [
+      {
+        "layer_id": "L-QY-BASE",
+        "drawing_id": "D-QY-BASE",
+        "drawing_name": "青窑底坯",
+        "version": "intake",
+        "author": "新客户·青窑",
+        "role": "bottom",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 8.0,
+        "features": [
+          {
+            "id": "QY-BODY",
+            "label": "青窑锁定外缘",
+            "type": "body",
+            "rect": [
+              0,
+              0,
+              6,
+              6
+            ],
+            "material": true,
+            "locked_outer": true
+          },
+          {
+            "id": "QY-FLANGE",
+            "label": "两格宽凸缘",
+            "type": "flange",
+            "rect": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "material": true
+          }
+        ]
+      },
+      {
+        "layer_id": "L-QY-FACE",
+        "drawing_id": "D-QY-FACE",
+        "drawing_name": "青窑面层",
+        "version": "intake",
+        "author": "新客户·青窑",
+        "role": "surface",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 4.0,
+        "features": [
+          {
+            "id": "QY-FIELD",
+            "label": "青窑面层格场",
+            "type": "surface_field",
+            "rect": [
+              0,
+              0,
+              6,
+              6
+            ],
+            "material": true
+          },
+          {
+            "id": "QY-NOTCH",
+            "label": "对准凸缘的缺口",
+            "type": "notch",
+            "rect": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "material": false
+          }
+        ]
+      }
+    ]
+  },
+  "layer_material": [
+    {
+      "layer_id": "L-QY-BASE",
+      "drawing_id": "D-QY-BASE",
+      "occupied_cells": 36,
+      "thickness_mm": 8.0,
+      "volume_mm3": 28800.0
+    },
+    {
+      "layer_id": "L-QY-FACE",
+      "drawing_id": "D-QY-FACE",
+      "occupied_cells": 34,
+      "thickness_mm": 4.0,
+      "volume_mm3": 13600.0
+    }
+  ],
+  "material_usage_mm3": 42400.0,
+  "material_usage_cm3": 42.4,
+  "required_blank_thickness_mm": 12.0,
+  "tool": {
+    "id": "HEAD-QY-12",
+    "name": "青窑约定12mm模头",
+    "rated_blank_thickness_mm": 12,
+    "available": true
+  },
+  "material": {
+    "id": "CLAY-QY-12",
+    "name": "青窑12mm坯料",
+    "thickness_mm": 12,
+    "available_volume_mm3": 100000
+  },
+  "reworkable_regions": [
+    "QY-FLANGE",
+    "QY-NOTCH"
+  ],
+  "entry_point": "clay_mold intake / web intake form"
+}

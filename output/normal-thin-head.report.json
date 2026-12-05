@@ -1,0 +1,319 @@
+{
+  "order_id": "ORD-NORMAL",
+  "customer": "普通单客户",
+  "build_id": "BUILD-NORMAL-LEGAL",
+  "build_name": "普通单·法定对槽面层",
+  "status": "blocked",
+  "checks": [
+    {
+      "code": "FEATURE_ALIGNMENT_OK",
+      "severity": "info",
+      "message": "TOP-NOTCH 已对准 BASE-FLANGE：格子 [(2, 0), (3, 0)]",
+      "details": {
+        "id": "ALN-NORMAL-NOTCH-FLANGE",
+        "ok": true,
+        "surface_layer": "L-TOP",
+        "surface_feature": "TOP-NOTCH",
+        "reference_layer": "L-BASE",
+        "reference_feature": "BASE-FLANGE",
+        "expected_rect": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "actual_rect": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "expected_cells": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "actual_cells": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "code": "LOCKED_OUTER_EDGE_PRESERVED",
+      "severity": "info",
+      "message": "锁定外缘 BASE-BODY 保留在同一物理基准",
+      "details": {
+        "feature_id": "BASE-BODY",
+        "rect": [
+          0,
+          0,
+          8,
+          6
+        ]
+      }
+    },
+    {
+      "code": "OVERLAP_AUTHORIZED",
+      "severity": "info",
+      "message": "叠接区域 OV-NORMAL-FLANGE 已按登记授权处理",
+      "details": {
+        "overlap_id": "OV-NORMAL-FLANGE",
+        "region_rect": [
+          2,
+          0,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "code": "CLAY_MATERIAL_READY",
+      "severity": "info",
+      "message": "坯料 CLAY-COMMON-12 齐备，估算耗料 56800.0mm³（56.80cm³）",
+      "details": {
+        "clay_batch_id": "CLAY-COMMON-12",
+        "usage_mm3": 56800.0
+      }
+    },
+    {
+      "code": "MOLD_HEAD_THICKNESS_BELOW_REQUIRED",
+      "severity": "error",
+      "message": "模头 HEAD-THIN-8 额定坯厚 8mm，低于约定坯厚 12mm；材料仍齐但模头装不成/压不出",
+      "details": {
+        "mold_head_id": "HEAD-THIN-8",
+        "rated_blank_thickness_mm": 8.0,
+        "required_blank_thickness_mm": 12.0
+      }
+    }
+  ],
+  "geometry": {
+    "grid": {
+      "cols": 8,
+      "rows": 6,
+      "cell_mm": 10
+    },
+    "base_datum_id": "DATUM-PHYS-0",
+    "layers": [
+      {
+        "layer_id": "L-BASE",
+        "drawing_id": "D-BASE-NORMAL",
+        "drawing_name": "底坯图样",
+        "version": "N-2026.11-final",
+        "author": "陶模社·底坯组",
+        "role": "bottom",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 8,
+        "override": false,
+        "expected_drawing_id": null,
+        "features": [
+          {
+            "id": "BASE-BODY",
+            "label": "锁定外缘底坯",
+            "type": "body",
+            "rect": [
+              0,
+              0,
+              8,
+              6
+            ],
+            "locked_outer": true,
+            "material": true,
+            "source_block_id": "BASE-BODY",
+            "layer_id": "L-BASE",
+            "drawing_id": "D-BASE-NORMAL",
+            "transform": [
+              0,
+              0
+            ],
+            "revised": false
+          },
+          {
+            "id": "BASE-FLANGE",
+            "label": "两格宽凸缘",
+            "type": "flange",
+            "rect": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "material": true,
+            "source_block_id": "BASE-FLANGE",
+            "layer_id": "L-BASE",
+            "drawing_id": "D-BASE-NORMAL",
+            "transform": [
+              0,
+              0
+            ],
+            "revised": false
+          }
+        ]
+      },
+      {
+        "layer_id": "L-TOP",
+        "drawing_id": "D-TOP-LEGAL",
+        "drawing_name": "面层图样",
+        "version": "TOP-N-origin-2",
+        "author": "林砚（面层作者）",
+        "role": "surface",
+        "transform": [
+          2,
+          0
+        ],
+        "thickness_mm": 4,
+        "override": false,
+        "expected_drawing_id": null,
+        "features": [
+          {
+            "id": "TOP-FIELD",
+            "label": "法定面层格场",
+            "type": "surface_field",
+            "rect": [
+              0,
+              0,
+              8,
+              6
+            ],
+            "material": true,
+            "source_block_id": "TOP-FIELD",
+            "layer_id": "L-TOP",
+            "drawing_id": "D-TOP-LEGAL",
+            "transform": [
+              2,
+              0
+            ],
+            "revised": false
+          },
+          {
+            "id": "TOP-NOTCH",
+            "label": "面层缺口",
+            "type": "notch",
+            "rect": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "material": false,
+            "alignment_role": "notch",
+            "source_block_id": "TOP-NOTCH",
+            "layer_id": "L-TOP",
+            "drawing_id": "D-TOP-LEGAL",
+            "transform": [
+              2,
+              0
+            ],
+            "revised": false
+          }
+        ]
+      }
+    ]
+  },
+  "alignment": [
+    {
+      "id": "ALN-NORMAL-NOTCH-FLANGE",
+      "ok": true,
+      "surface_layer": "L-TOP",
+      "surface_feature": "TOP-NOTCH",
+      "reference_layer": "L-BASE",
+      "reference_feature": "BASE-FLANGE",
+      "expected_rect": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "actual_rect": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "expected_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "actual_cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  ],
+  "layer_material": [
+    {
+      "layer_id": "L-BASE",
+      "drawing_id": "D-BASE-NORMAL",
+      "occupied_cells": 48,
+      "thickness_mm": 8,
+      "volume_mm3": 38400.0
+    },
+    {
+      "layer_id": "L-TOP",
+      "drawing_id": "D-TOP-LEGAL",
+      "occupied_cells": 46,
+      "thickness_mm": 4,
+      "volume_mm3": 18400.0
+    }
+  ],
+  "material_usage_mm3": 56800.0,
+  "material_usage_cm3": 56.8,
+  "clay_batch": {
+    "id": "CLAY-COMMON-12",
+    "name": "通用12mm约定坯料",
+    "thickness_mm": 12,
+    "available_volume_mm3": 300000,
+    "usable": true
+  },
+  "mold_head": {
+    "id": "HEAD-THIN-8",
+    "name": "旧8mm薄模头",
+    "rated_blank_thickness_mm": 8,
+    "compatible_grids": [
+      "8x6",
+      "6x6"
+    ],
+    "available": true
+  },
+  "slot": null,
+  "rework": {
+    "tasks": [],
+    "changed_block_ids": [],
+    "reusable_block_ids": [
+      "BASE-BODY",
+      "BASE-FLANGE",
+      "TOP-FIELD",
+      "TOP-NOTCH"
+    ],
+    "incremental_clay_mm3": 0
+  },
+  "overrides": {
+    "mold_head_id": "HEAD-THIN-8"
+  }
+}
