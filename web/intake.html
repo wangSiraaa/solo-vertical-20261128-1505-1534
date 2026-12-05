@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陶模社 · 新客户层位与工具办理入口</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+         background:#f6f1e8; color:#2b2118; line-height:1.6; }
+  header { background:#3f2410; color:#fff7ed; padding:24px 28px; }
+  header h1 { margin:0 0 6px; font-size:24px; }
+  header p { margin:0; opacity:.88; max-width:980px; }
+  main { max-width:1180px; margin:22px auto; padding:0 18px; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(320px,.75fr); gap:18px; align-items:start; }
+  .card { background:#fffdf8; border:1px solid #e2d3bd; border-radius:16px; padding:20px; box-shadow:0 2px 12px rgba(80,50,20,.08); }
+  h2 { margin:0 0 14px; font-size:18px; border-left:4px solid #b45309; padding-left:10px; }
+  label { display:block; font-size:13px; font-weight:700; color:#6b4423; margin:10px 0 4px; }
+  input, select, textarea { width:100%; padding:9px 10px; border:1px solid #d6c3a7; border-radius:9px;
+         font:inherit; background:#fff; color:#2b2118; }
+  input:focus, textarea:focus { outline:2px solid #f59e0b; border-color:#b45309; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .grid2 { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+  .layer-row { border:1px solid #eadfce; border-radius:12px; padding:12px; margin:12px 0; background:#fbf6ec; }
+  .layer-row h3 { margin:0 0 8px; font-size:14px; color:#92400e; display:flex; justify-content:space-between; }
+  .row-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .row-grid .wide { grid-column:span 2; }
+  .check { display:flex; align-items:center; gap:8px; margin-top:10px; font-weight:600; }
+  .check input { width:auto; }
+  button { cursor:pointer; border:0; border-radius:10px; padding:11px 16px; font-weight:800; font-size:15px; }
+  .primary { background:#b45309; color:#fff; }
+  .primary:hover { background:#92400e; }
+  .secondary { background:#e7d8c2; color:#3f2410; }
+  .danger { background:#fee2e2; color:#991b1b; padding:6px 10px; font-size:12px; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:16px; }
+  pre { background:#2b2118; color:#fdecc8; padding:12px; border-radius:10px; overflow:auto; font-size:12px; max-height:340px; }
+  .result { margin-top:14px; }
+  .check-item { padding:8px 10px; border-radius:9px; margin:7px 0; font-size:13px; border:1px solid transparent; }
+  .check-item.error { background:#fff1f2; border-color:#fecdd3; color:#991b1b; }
+  .check-item.warning { background:#fffbeb; border-color:#fde68a; color:#92400e; }
+  .check-item.info { background:#f0f9ff; border-color:#bae6fd; color:#075985; }
+  .status { font-size:18px; font-weight:900; padding:10px 14px; border-radius:10px; display:inline-block; }
+  .ok { background:#dcfce7; color:#166534; }
+  .bad { background:#fee2e2; color:#991b1b; }
+  a.artifact { display:inline-block; margin-top:10px; color:#92400e; font-weight:800; }
+  .muted { color:#78644f; font-size:12px; }
+  @media (max-width: 980px) { main { grid-template-columns:1fr; } .grid3,.row-grid { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>陶模社 · 新客户办理入口</h1>
+  <p>录入另一组层位置、网格基准、对齐要求和模头/坯料工具。页面会按同一套规则做指纹无关的几何与工序校验；
+     通过后生成可本地打开的格形坯件办理单。由 <code>python -m clay_mold serve</code> 启动时可直接存档；
+     直接双击本文件时会导出 JSON，可用 <code>python -m clay_mold intake --input 文件.json</code> 办理。</p>
+</header>
+
+<main>
+  <form id="intake-form" class="card">
+    <h2>1. 客户与共同基准</h2>
+    <div class="grid2">
+      <div><label>受理号 intake_id</label><input id="intake_id" value="NEW-CUST-002" required></div>
+      <div><label>客户名称</label><input id="customer" value="新客户·松窑" required></div>
+    </div>
+    <div class="grid2">
+      <div><label>底坯基准 ID</label><input id="datum_id" value="DATUM-NEW-SONGYAO"></div>
+      <div><label>提交日期</label><input id="submitted_at" type="date" value="2026-12-04"></div>
+    </div>
+    <div class="grid3">
+      <div><label>网格列数 cols</label><input id="cols" type="number" min="1" value="6" required></div>
+      <div><label>网格行数 rows</label><input id="rows" type="number" min="1" value="6" required></div>
+      <div><label>格距 mm</label><input id="cell_mm" type="number" min="0.1" step="0.1" value="10" required></div>
+    </div>
+    <label>约定坯厚 mm（模头额定值必须不小于它）</label>
+    <input id="required_thickness" type="number" min="0" step="0.1" value="12">
+
+    <h2 style="margin-top:22px">2. 另一组层位置</h2>
+    <p class="muted">坐标使用共同格网、左下原点；rect 格式为 <code>[x, y, 宽, 高]</code>，单位为格。
+       每层会生成一个实心格形块；需要缺口/凸缘等复杂特征时，请在右侧“高级 JSON”中补 features。</p>
+    <div id="layers"></div>
+    <button type="button" class="secondary" id="add-layer">＋ 添加一层</button>
+
+    <h2 style="margin-top:22px">3. 工具与坯料</h2>
+    <div class="grid2">
+      <div><label>模头 ID</label><input id="tool_id" value="HEAD-SONG-12"></div>
+      <div><label>模头额定坯厚 mm</label><input id="tool_rated" type="number" min="0" step="0.1" value="12"></div>
+    </div>
+    <div class="grid2">
+      <div><label>坯料批次 ID</label><input id="clay_id" value="CLAY-SONG-12"></div>
+      <div><label>可用坯料体积 mm³</label><input id="clay_volume" type="number" min="0" value="100000"></div>
+    </div>
+
+    <label>对齐要求 JSON（可选；留空表示只登记层位置）</label>
+    <textarea id="alignment" rows="4">[
+  {"surface_layer":"L-FACE","surface_feature":"FACE-NOTCH","reference_layer":"L-BASE","reference_feature":"BASE-FLANGE","expected_rect":[2,0,2,1]}
+]</textarea>
+
+    <details style="margin-top:12px">
+      <summary class="muted" style="cursor:pointer;font-weight:700">高级：直接编辑完整受理 JSON</summary>
+      <textarea id="advanced-json" rows="10" style="margin-top:8px" placeholder="可粘贴符合 validate_intake 的完整 JSON"></textarea>
+      <button type="button" class="secondary" id="load-advanced" style="margin-top:8px">用高级 JSON 填充表单说明</button>
+    </details>
+
+    <div class="actions">
+      <button class="primary" type="submit">校验并生成办理单</button>
+      <button class="secondary" type="button" id="export-json">仅导出 JSON</button>
+      <button class="secondary" type="button" id="fill-sample">填入示例</button>
+    </div>
+  </form>
+
+  <aside>
+    <section class="card">
+      <h2>提交载荷</h2>
+      <pre id="payload-preview">尚未生成。</pre>
+    </section>
+    <section class="card result" id="result-card" style="margin-top:18px">
+      <h2>校验结果</h2>
+      <p class="muted">提交后这里显示指纹之外的版本、基准、对齐、坯厚、模头和材料结论。</p>
+    </section>
+  </aside>
+</main>
+
+<script>
+const DEFAULT_LAYERS = [
+  {layer_id:"L-BASE", drawing_id:"D-SONG-BASE", name:"松窑底坯", x:0, y:0, w:6, h:6, thickness:8, locked:true},
+  {layer_id:"L-FACE", drawing_id:"D-SONG-FACE", name:"松窑面层", x:0, y:0, w:6, h:6, thickness:4, locked:false}
+];
+
+function layerRow(layer) {
+  const div = document.createElement("div");
+  div.className = "layer-row";
+  div.innerHTML = `
+    <h3><span>层位置</span><button type="button" class="danger remove-layer">删除该层</button></h3>
+    <div class="row-grid">
+      <div><label>layer_id</label><input data-k="layer_id" value="${layer.layer_id}"></div>
+      <div><label>drawing_id</label><input data-k="drawing_id" value="${layer.drawing_id}"></div>
+      <div class="wide"><label>图样名称</label><input data-k="name" value="${layer.name}"></div>
+      <div><label>x</label><input type="number" data-k="x" value="${layer.x}"></div>
+      <div><label>y</label><input type="number" data-k="y" value="${layer.y}"></div>
+      <div><label>宽 w</label><input type="number" min="1" data-k="w" value="${layer.w}"></div>
+      <div><label>高 h</label><input type="number" min="1" data-k="h" value="${layer.h}"></div>
+      <div><label>层厚 mm</label><input type="number" min="0" step="0.1" data-k="thickness" value="${layer.thickness}"></div>
+    </div>
+    <label class="check"><input type="checkbox" data-k="locked" ${layer.locked ? "checked" : ""}>锁定该层外缘（不得再切）</label>
+  `;
+  div.querySelector(".remove-layer").addEventListener("click", () => div.remove());
+  return div;
+}
+
+function renderLayers(layers) {
+  const box = document.getElementById("layers");
+  box.innerHTML = "";
+  layers.forEach(l => box.appendChild(layerRow(l)));
+}
+
+function collectPayload() {
+  const layers = [...document.querySelectorAll(".layer-row")].map(row => {
+    const get = k => row.querySelector(`[data-k="${k}"]`);
+    const num = k => Number(get(k).value);
+    return {
+      layer_id: get("layer_id").value.trim(),
+      drawing_id: get("drawing_id").value.trim(),
+      name: get("name").value.trim(),
+      role: "layer",
+      rect: [num("x"), num("y"), num("w"), num("h")],
+      thickness_mm: num("thickness"),
+      locked_outer: get("locked").checked
+    };
+  });
+  let alignment = [];
+  const alignmentText = document.getElementById("alignment").value.trim();
+  if (alignmentText) {
+    try { alignment = JSON.parse(alignmentText); }
+    catch (err) { throw new Error("对齐要求 JSON 无法解析：" + err.message); }
+  }
+  return {
+    intake_id: document.getElementById("intake_id").value.trim(),
+    customer: document.getElementById("customer").value.trim(),
+    submitted_at: document.getElementById("submitted_at").value || new Date().toISOString().slice(0, 10),
+    base_datum_id: document.getElementById("datum_id").value.trim(),
+    grid: {
+      cols: Number(document.getElementById("cols").value),
+      rows: Number(document.getElementById("rows").value),
+      cell_mm: Number(document.getElementById("cell_mm").value)
+    },
+    required_blank_thickness_mm: Number(document.getElementById("required_thickness").value),
+    layers,
+    alignment,
+    tool: {
+      id: document.getElementById("tool_id").value.trim(),
+      rated_blank_thickness_mm: Number(document.getElementById("tool_rated").value),
+      available: true
+    },
+    material: {
+      id: document.getElementById("clay_id").value.trim(),
+      thickness_mm: Number(document.getElementById("required_thickness").value),
+      available_volume_mm3: Number(document.getElementById("clay_volume").value)
+    }
+  };
+}
+
+function renderResult(data) {
+  const card = document.getElementById("result-card");
+  const receipt = data.receipt || data;
+  const checks = receipt.checks || [];
+  const items = checks.map(c => `<div class="check-item ${c.severity}"><strong>[${c.code}]</strong> ${c.message}</div>`).join("");
+  const url = data.artifact_url || receipt.artifact_url;
+  card.innerHTML = `
+    <h2>校验结果</h2>
+    <p><span class="status ${receipt.accepted ? "ok" : "bad"}">${receipt.accepted ? "受理通过" : "暂不能办理"}</span></p>
+    <p class="muted">估算耗料：${receipt.material_usage_mm3?.toFixed(1) ?? "?"} mm³
+       （${receipt.material_usage_cm3 ?? "?"} cm³）；受理号：${receipt.receipt_id || receipt.intake_id}</p>
+    ${url ? `<a class="artifact" href="${url}" target="_blank">打开生成的格形坯件办理单 →</a>` : ""}
+    ${items}
+  `;
+}
+
+function downloadJson(payload) {
+  const blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json;charset=utf-8"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `${payload.intake_id || "new-customer"}.json`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+document.getElementById("add-layer").addEventListener("click", () => {
+  document.getElementById("layers").appendChild(layerRow({
+    layer_id:`L-${Date.now()}`, drawing_id:"D-NEW", name:"新层", x:0,y:0,w:6,h:6,thickness:4,locked:false
+  }));
+});
+document.getElementById("fill-sample").addEventListener("click", () => renderLayers(DEFAULT_LAYERS));
+document.getElementById("export-json").addEventListener("click", () => {
+  try { const p = collectPayload(); document.getElementById("payload-preview").textContent = JSON.stringify(p,null,2); downloadJson(p); }
+  catch (err) { alert(err.message); }
+});
+document.getElementById("load-advanced").addEventListener("click", () => {
+  const text = document.getElementById("advanced-json").value.trim();
+  if (!text) return;
+  try {
+    const p = JSON.parse(text);
+    document.getElementById("payload-preview").textContent = JSON.stringify(p,null,2);
+    alert("JSON 已解析并显示在左侧载荷预览；请用“校验并生成办理单”提交，或点击“仅导出 JSON”。");
+  } catch (err) { alert("JSON 解析失败：" + err.message); }
+});
+
+document.getElementById("intake-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  let payload;
+  try { payload = collectPayload(); } catch (err) { alert(err.message); return; }
+  document.getElementById("payload-preview").textContent = JSON.stringify(payload, null, 2);
+  if (location.protocol === "file:") {
+    downloadJson(payload);
+    document.getElementById("result-card").innerHTML = `<h2>校验结果</h2>
+      <div class="check-item warning">当前是 file:// 离线打开，无法写入服务端目录。已导出 JSON；
+      请运行 <code>python -m clay_mold intake --input ${payload.intake_id}.json</code>，
+      或启动 <code>python -m clay_mold serve</code> 后在本页提交。</div>`;
+    return;
+  }
+  try {
+    const response = await fetch("/api/intake", {
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload)
+    });
+    const data = await response.json();
+    renderResult(data);
+  } catch (err) {
+    document.getElementById("result-card").innerHTML = `<h2>校验结果</h2>
+      <div class="check-item error">提交失败：${err.message}</div>`;
+  }
+});
+
+renderLayers(DEFAULT_LAYERS);
+</script>
+</body>
+</html>
