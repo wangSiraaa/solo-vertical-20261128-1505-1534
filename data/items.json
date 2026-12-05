@@ -1,0 +1,46 @@
+[
+  {
+    "item_code": "DRN",
+    "name": "排水改造工程",
+    "role": "drainage",
+    "unit": "米",
+    "candidate_quota": 4200,
+    "note": "同一工项含左线 DRN-L、右线 DRN-R 两条互斥通行计划，以及封票后替代明细 DRN-ALT"
+  },
+  {
+    "item_code": "NLT",
+    "name": "夜灯安装",
+    "role": "night_light",
+    "unit": "盏",
+    "candidate_quota": 1500,
+    "requires_same_batch_role": "drainage"
+  },
+  {
+    "item_code": "WAL",
+    "name": "围墙修缮",
+    "role": "wall_repair",
+    "unit": "米",
+    "candidate_quota": 1800
+  },
+  {
+    "item_code": "PAV",
+    "name": "路面修补",
+    "role": "paving",
+    "unit": "平方米",
+    "candidate_quota": 1200
+  },
+  {
+    "item_code": "CAM",
+    "name": "监控补强",
+    "role": "security_camera",
+    "unit": "套",
+    "candidate_quota": 900
+  },
+  {
+    "item_code": "GRN",
+    "name": "绿化补植",
+    "role": "greening",
+    "unit": "株",
+    "candidate_quota": 700
+  }
+]

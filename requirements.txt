@@ -1,0 +1,2 @@
+# 本项目只使用 Python 3.11 标准库（json/hashlib/hmac/unittest/argparse/datetime/pathlib）。
+# 无需安装任何第三方依赖。

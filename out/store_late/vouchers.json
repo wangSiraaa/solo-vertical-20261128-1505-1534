@@ -1,0 +1,46 @@
+[
+  {
+    "voucher_no": "RCPT-LATE-2026-0001",
+    "receipt_no": "RCPT-LATE-2026-0001",
+    "request_id": "PR-ALT-01",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+    "payee_no": "PAYEE-001",
+    "payee_name": "城东排水工程队",
+    "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+    "work_record_id": "WR-DRN-ALT-01",
+    "item_code": "DRN",
+    "detail_id": "DRN-ALT",
+    "workload": {
+      "received_qty": 135,
+      "unit": "米",
+      "unit_price": 30,
+      "amount": 4050
+    },
+    "acceptance": {
+      "acceptance_id": "ACC-DRN-ALT-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-03T11:00:00+08:00",
+      "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+    },
+    "amount": 4050,
+    "unit": "LH-2026-Q4",
+    "currency": "CU",
+    "currency_label": "虚构记账单位",
+    "budget_consumption": {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+      "proposal_id": "P-LNW",
+      "item_code": "DRN",
+      "detail_id": "DRN-ALT",
+      "approved_quota": 4050,
+      "consumed_before": 0,
+      "consumed": 4050,
+      "remaining_after": 0
+    },
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "cabinet_no": "PAY-CAB-2184",
+    "voucher_hash": "373d3765a2c31cc04b2736e4b51addb7738c8217f8d80f775dd31c7682d02243",
+    "verify_code": "08ba0c1546ff29ea6d8e"
+  }
+]

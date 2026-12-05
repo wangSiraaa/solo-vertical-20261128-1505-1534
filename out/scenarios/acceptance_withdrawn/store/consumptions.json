@@ -1,0 +1,12 @@
+[
+  {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+    "proposal_id": "P-LNW",
+    "item_code": "WAL",
+    "detail_id": "WAL-STD",
+    "approved_quota": 1800,
+    "consumed_before": 0,
+    "consumed": 1800,
+    "remaining_after": 0
+  }
+]
