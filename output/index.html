@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陶模分层 exercise 2186 · 输出索引</title>
+<style>
+body{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;background:#f6f1e8;color:#2b2118;margin:0;padding:32px;line-height:1.7}
+.card{max-width:900px;margin:0 auto 20px;background:#fffdf8;border:1px solid #e2d3bd;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(80,50,20,.08)}
+h1{margin-top:0;color:#3f2410} code{background:#f3e7d3;padding:2px 6px;border-radius:5px}
+li{margin:8px 0} a{color:#92400e;font-weight:700}
+</style></head><body>
+<section class="card">
+<h1>陶模分层交付与开窑调度 · 运行结果</h1>
+<p>核心结论：指纹全对不等于跨版本可替换。唯一通过全部对外复刻闸门的定版分层构建是
+<code>BUILD-NORMAL-LEGAL</code>；窑前选择 <code>stacked_whole</code>，由乙使用唯一整坯时段并取得实际坯件。</p>
+<ul><li><a href="grid-blank-normal.html">grid-blank-normal.html</a></li>
+<li><a href="normal-swap-alt-blocked.html">normal-swap-alt-blocked.html</a></li>
+<li><a href="normal-thin-head-blocked.html">normal-thin-head-blocked.html</a></li>
+<li><a href="order-b-whole-blank.html">order-b-whole-blank.html</a></li>
+<li><a href="order-a-revision-plan.html">order-a-revision-plan.html</a></li>
+<li><a href="order-a-inset-replaceable.html">order-a-inset-replaceable.html</a></li>
+<li><a href="intake/intake-new-customer.html">intake/intake-new-customer.html</a></li></ul>
+<p>重新运行：<code>python -m clay_mold demo</code>；新客户入口：<code>python -m clay_mold serve</code> 后打开
+<code>http://127.0.0.1:8765/</code>，或直接打开 <code>web/intake.html</code> 导出 JSON。</p>
+</section></body></html>

@@ -1,0 +1,10 @@
+[1/7] 审计/材料台：fingerprints_ok=True complete=False；可用层 9/10，可另制区域 4
+[2/7] 法定普通单：ready，耗料 56.8 cm³
+[3/7] 同名另一版替换：blocked codes=['SURFACE_VERSION_NOT_REGISTERED_FOR_BUILD', 'FEATURE_ALIGNMENT_MISMATCH', 'OVERLAP_AUTHOR_NOT_AUTHORIZED']
+[4/7] 薄模头替换：blocked codes=['MOLD_HEAD_THICKNESS_BELOW_REQUIRED']
+[5/7] 独立原图未到订单 ORD-MISSING：blocked
+[6/7] 窑前选择 stacked_whole：B=ready，A重加工=['BLK-A-PATTERN']，slot=ORD-B
+[7/7] 备选 modular_inset：A=ready，增量耗料 1600.0 mm³
+新客户入口样例受理 accepted=True
+输出索引: /workspace/output/index.html
+DEMO_OK

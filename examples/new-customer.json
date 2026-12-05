@@ -1,0 +1,86 @@
+{
+  "intake_id": "NEW-CUST-001",
+  "customer": "新客户·青窑",
+  "contact": "青窑办理台",
+  "submitted_at": "2026-12-04",
+  "base_datum_id": "DATUM-NEW-QINGYAO",
+  "grid": {
+    "cols": 6,
+    "rows": 6,
+    "cell_mm": 10
+  },
+  "required_blank_thickness_mm": 12,
+  "layers": [
+    {
+      "layer_id": "L-QY-BASE",
+      "drawing_id": "D-QY-BASE",
+      "name": "青窑底坯",
+      "role": "bottom",
+      "thickness_mm": 8,
+      "features": [
+        {
+          "id": "QY-BODY",
+          "label": "青窑锁定外缘",
+          "type": "body",
+          "rect": [0, 0, 6, 6],
+          "material": true,
+          "locked_outer": true
+        },
+        {
+          "id": "QY-FLANGE",
+          "label": "两格宽凸缘",
+          "type": "flange",
+          "rect": [2, 0, 2, 1],
+          "material": true
+        }
+      ]
+    },
+    {
+      "layer_id": "L-QY-FACE",
+      "drawing_id": "D-QY-FACE",
+      "name": "青窑面层",
+      "role": "surface",
+      "thickness_mm": 4,
+      "transform": [0, 0],
+      "features": [
+        {
+          "id": "QY-FIELD",
+          "label": "青窑面层格场",
+          "type": "surface_field",
+          "rect": [0, 0, 6, 6],
+          "material": true
+        },
+        {
+          "id": "QY-NOTCH",
+          "label": "对准凸缘的缺口",
+          "type": "notch",
+          "rect": [2, 0, 2, 1],
+          "material": false
+        }
+      ]
+    }
+  ],
+  "alignment": [
+    {
+      "id": "ALN-QY",
+      "surface_layer": "L-QY-FACE",
+      "surface_feature": "QY-NOTCH",
+      "reference_layer": "L-QY-BASE",
+      "reference_feature": "QY-FLANGE",
+      "expected_rect": [2, 0, 2, 1]
+    }
+  ],
+  "tool": {
+    "id": "HEAD-QY-12",
+    "name": "青窑约定12mm模头",
+    "rated_blank_thickness_mm": 12,
+    "available": true
+  },
+  "material": {
+    "id": "CLAY-QY-12",
+    "name": "青窑12mm坯料",
+    "thickness_mm": 12,
+    "available_volume_mm3": 100000
+  },
+  "reworkable_regions": ["QY-FLANGE", "QY-NOTCH"]
+}

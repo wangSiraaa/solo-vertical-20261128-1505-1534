@@ -1,0 +1,182 @@
+{
+  "package_id": "CLAY-MOLD-EXERCISE-2186",
+  "title": "陶模分层核验、对齐、材料工具与开窑调度样包",
+  "fingerprints_ok": true,
+  "complete": false,
+  "checks": [
+    {
+      "code": "CHAIN_OK",
+      "severity": "info",
+      "message": "模拟链指针与段指纹全部通过",
+      "details": {}
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-BASE-NORMAL 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-BASE-NORMAL"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-TOP-LEGAL 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-TOP-LEGAL"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-BASE-ALT 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-BASE-ALT"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-TOP-ALT 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-TOP-ALT"
+      }
+    },
+    {
+      "code": "ORIGINAL_NOT_RECEIVED",
+      "severity": "error",
+      "message": "独立/作者原图 D-STANDALONE-01 尚未实收；只能阻断真正依赖它的构建",
+      "details": {
+        "drawing_id": "D-STANDALONE-01",
+        "original_path": "originals/d-standalone-missing.svg"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-A-BASE 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-A-BASE"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-A-INSERT 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-A-INSERT"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-B-LAYER-1 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-B-LAYER-1"
+      }
+    },
+    {
+      "code": "ORIGINAL_OK",
+      "severity": "info",
+      "message": "原图 D-B-LAYER-2 已实收且文件指纹一致",
+      "details": {
+        "drawing_id": "D-B-LAYER-2"
+      }
+    },
+    {
+      "code": "OLD_FINISHED_LOCKED",
+      "severity": "info",
+      "message": "旧成品保持锁定外缘且不得再切：OLD-FIN-LOCKED-01",
+      "details": {
+        "old_product_ids": [
+          "OLD-FIN-LOCKED-01"
+        ]
+      }
+    }
+  ],
+  "drawings": [
+    {
+      "drawing_id": "D-BASE-NORMAL",
+      "name": "底坯图样",
+      "version": "N-2026.11-final",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "37f427f5c25d29b0e5e9b2b997ddfb4be6249f066337447341ad90a4f266fde8"
+    },
+    {
+      "drawing_id": "D-TOP-LEGAL",
+      "name": "面层图样",
+      "version": "TOP-N-origin-2",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "c6494ba5c0a0cb667c29115b5c9c013b2fee6123fbc54584d326d6ad9bd264c9"
+    },
+    {
+      "drawing_id": "D-BASE-ALT",
+      "name": "底坯图样",
+      "version": "ALT-LEFT-1",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "4bec82a23fb36eb8c8be5f9c04ece94702295a7c1a8801e6158191c2559d85b2"
+    },
+    {
+      "drawing_id": "D-TOP-ALT",
+      "name": "面层图样",
+      "version": "TOP-ALT-left-origin",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "380310b125592f528af82a7cb5292f6a8a32f880f6a347efe5933db5ffbfec9f"
+    },
+    {
+      "drawing_id": "D-STANDALONE-01",
+      "name": "独立配图画样",
+      "version": "IND-01-summary-only",
+      "summary_ok": true,
+      "received": false,
+      "original_ok": false
+    },
+    {
+      "drawing_id": "D-A-BASE",
+      "name": "甲单底坯",
+      "version": "A-BASE-1",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "e0a991dbd6319f193dd45ca21a0844ff3d85170e5d626ba331284f93a3ddc37b"
+    },
+    {
+      "drawing_id": "D-A-INSERT",
+      "name": "甲单独立嵌片",
+      "version": "A-INSERT-v1",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "51116d34402d3557d39fddd4d48fcc7998f0e3a1b695fa6b10945f067297379f"
+    },
+    {
+      "drawing_id": "D-B-LAYER-1",
+      "name": "乙双层·下层",
+      "version": "B-L1-1",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "1ae691403a3c65caf7989eced5a5e5cc578f2d5112e9e4dd0467407ead373005"
+    },
+    {
+      "drawing_id": "D-B-LAYER-2",
+      "name": "乙双层·上层",
+      "version": "B-L2-1",
+      "summary_ok": true,
+      "received": true,
+      "original_ok": true,
+      "original_sha256": "8e451502b4daa5f12fc8f973e92f4800d01496dbefa7ee3791bf0a5df196cd22"
+    }
+  ],
+  "blocked_drawing_ids": [
+    "D-STANDALONE-01"
+  ]
+}
