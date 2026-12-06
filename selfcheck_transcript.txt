@@ -1,0 +1,31 @@
+内置自检账套：/tmp/workshop_selfcheck_012vzzkw
+  [PASS] 正常合规票在乙站划走板材盒并出回条
+  [PASS] 料盒状态置 TAKEN 且绑定回条号
+  [PASS] 同一来单重输只返回原回条、不二次划盒
+  [PASS] 同一标记第二次交料被 E_ALREADY_REDEEMED 拒绝
+  [PASS] 已撤销券即使柜中有盒也被 E_REVOKED 拒绝
+  [PASS] 被拒后料盒仍为 READY（库存原样不动）
+  [PASS] 撤销前已交料：回条查询仍在，阶段为 CONSUMED_THEN_REVOKED
+  [PASS] 撤销恢复后同一资格可正常兑料
+  [PASS] A 断网时生成签发簿快照
+  [PASS] 站绑离线券在断网甲站实际划盒并出离线回条
+  [PASS] 同一站绑券在乙站被 E_BINDING_MISMATCH 拒绝（链上仍显示未消耗也不放行）
+  [PASS] A 恢复联账后离线交料事件上传链簿 1 条
+  [PASS] 重复同步幂等（不产生第二条 REDEEM）
+  [PASS] 对账：站绑标记本期物理兑销恰为 1 回
+  [PASS] 通用票在断网 A 只登记待联账、不划盒
+  [PASS] 待联账受理没有触发任何新划盒（A 站仅 M3 一次）
+  [PASS] 通用票在联账乙站真正交料
+  [PASS] A 同步把待联账单收口为 CLOSED_ELSEWHERE 且无冲突
+  [PASS] 对账：通用标记本期只在乙站兑 1 回
+  [PASS] 双花 journal 同步被识别为 CONFLICT_DUP（链上不写第二条）
+  [PASS] 对账报告把该标记标为 double_spend 且物理交料 2 回
+  [PASS] 链簿对 M5 仍只有 1 条 REDEEM（冲突不入链）
+  [PASS] 站点导出与链导出隐私扫描零泄漏
+  [PASS] 导出文本中找不到本地名单姓名
+  [PASS] 姓名只存在于 private/roster_map（本地发行名单）
+  [PASS] 整条哈希链与签认校验通过
+  [PASS] 发行名单可批量制备演练材料（2 份本地包）
+  [PASS] 批量制备后链导出仍无姓名
+
+自检结果：28/28 通过
