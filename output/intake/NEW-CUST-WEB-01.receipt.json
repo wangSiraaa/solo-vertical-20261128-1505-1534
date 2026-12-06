@@ -1,0 +1,179 @@
+{
+  "receipt_id": "RCV-NEW-CUST-WEB-01",
+  "intake_id": "NEW-CUST-WEB-01",
+  "customer": "网页新客户·溪窑",
+  "accepted": true,
+  "received_at": "2026-12-04",
+  "checks": [
+    {
+      "code": "INTAKE_GRID_OK",
+      "severity": "info",
+      "message": "格网 5×5，格距 10mm",
+      "details": {}
+    },
+    {
+      "code": "INTAKE_TOOL_OK",
+      "severity": "info",
+      "message": "工具 HEAD-XY-12 满足坯厚 12mm",
+      "details": {
+        "tool": {
+          "id": "HEAD-XY-12",
+          "name": "溪窑12mm模头",
+          "rated_blank_thickness_mm": 12,
+          "available": true
+        }
+      }
+    },
+    {
+      "code": "INTAKE_MATERIAL_OK",
+      "severity": "info",
+      "message": "坯料可覆盖估算耗料 29200.0mm³",
+      "details": {
+        "material_id": "CLAY-XY-12"
+      }
+    },
+    {
+      "code": "INTAKE_ALIGNMENT_OK",
+      "severity": "info",
+      "message": "录入对齐要求通过",
+      "details": {
+        "expected_rect": [
+          1,
+          0,
+          2,
+          1
+        ],
+        "actual_rect": [
+          1,
+          0,
+          2,
+          1
+        ]
+      }
+    }
+  ],
+  "geometry": {
+    "grid": {
+      "cols": 5,
+      "rows": 5,
+      "cell_mm": 10
+    },
+    "base_datum_id": "DATUM-NEW-XIYAO",
+    "layers": [
+      {
+        "layer_id": "L-XY-BASE",
+        "drawing_id": "D-XY-BASE",
+        "drawing_name": "溪窑底坯",
+        "version": "intake",
+        "author": "网页新客户·溪窑",
+        "role": "bottom",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 8.0,
+        "features": [
+          {
+            "id": "XY-BODY",
+            "label": "溪窑锁定外缘",
+            "type": "body",
+            "rect": [
+              0,
+              0,
+              5,
+              5
+            ],
+            "material": true,
+            "locked_outer": true
+          },
+          {
+            "id": "XY-FLANGE",
+            "label": "两格凸缘",
+            "type": "flange",
+            "rect": [
+              1,
+              0,
+              2,
+              1
+            ],
+            "material": true
+          }
+        ]
+      },
+      {
+        "layer_id": "L-XY-FACE",
+        "drawing_id": "D-XY-FACE",
+        "drawing_name": "溪窑面层",
+        "version": "intake",
+        "author": "网页新客户·溪窑",
+        "role": "surface",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 4.0,
+        "features": [
+          {
+            "id": "XY-FIELD",
+            "label": "溪窑面层",
+            "type": "surface_field",
+            "rect": [
+              0,
+              0,
+              5,
+              5
+            ],
+            "material": true
+          },
+          {
+            "id": "XY-NOTCH",
+            "label": "溪窑缺口",
+            "type": "notch",
+            "rect": [
+              1,
+              0,
+              2,
+              1
+            ],
+            "material": false
+          }
+        ]
+      }
+    ]
+  },
+  "layer_material": [
+    {
+      "layer_id": "L-XY-BASE",
+      "drawing_id": "D-XY-BASE",
+      "occupied_cells": 25,
+      "thickness_mm": 8.0,
+      "volume_mm3": 20000.0
+    },
+    {
+      "layer_id": "L-XY-FACE",
+      "drawing_id": "D-XY-FACE",
+      "occupied_cells": 23,
+      "thickness_mm": 4.0,
+      "volume_mm3": 9200.0
+    }
+  ],
+  "material_usage_mm3": 29200.0,
+  "material_usage_cm3": 29.2,
+  "required_blank_thickness_mm": 12.0,
+  "tool": {
+    "id": "HEAD-XY-12",
+    "name": "溪窑12mm模头",
+    "rated_blank_thickness_mm": 12,
+    "available": true
+  },
+  "material": {
+    "id": "CLAY-XY-12",
+    "thickness_mm": 12,
+    "available_volume_mm3": 80000
+  },
+  "reworkable_regions": [
+    "XY-FLANGE",
+    "XY-NOTCH"
+  ],
+  "entry_point": "clay_mold intake / web intake form"
+}
