@@ -1,0 +1,21 @@
+wrote /workspace/examples/package.json
+wrote 8 original SVG files to /workspace/examples/originals
+chain entries: 14
+...[clay-mold-server] "GET / HTTP/1.1" 200 -
+[clay-mold-server] "POST /api/intake HTTP/1.1" 200 -
+.......
+----------------------------------------------------------------------
+Ran 10 tests in 0.617s
+
+OK
+[1/7] 审计：fingerprints_ok=True complete=False
+[2/7] 法定普通单：ready，耗料 56.8 cm³
+[3/7] 同名另一版替换：blocked codes=['SURFACE_VERSION_NOT_REGISTERED_FOR_BUILD', 'FEATURE_ALIGNMENT_MISMATCH', 'OVERLAP_AUTHOR_NOT_AUTHORIZED']
+[4/7] 薄模头替换：blocked codes=['MOLD_HEAD_THICKNESS_BELOW_REQUIRED']
+[5/7] 独立原图未到订单 ORD-MISSING：blocked
+[6/7] 窑前选择 stacked_whole：B=ready，A重加工=['BLK-A-PATTERN']，slot=ORD-B
+[7/7] 备选 modular_inset：A=ready，增量耗料 1600.0 mm³
+新客户入口样例受理 accepted=True
+输出索引: /workspace/output/index.html
+DEMO_OK
+All demo steps completed. Open /workspace/output/index.html
