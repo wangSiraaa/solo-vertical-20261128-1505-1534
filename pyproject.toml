@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "community-meal-vouchers"
+version = "1.0.0"
+description = "社区餐券换面额：转换窗口、捐赠用途跟随、公益店餐位与已领取簿、分份/整券两条办理路线"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["meal_vouchers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

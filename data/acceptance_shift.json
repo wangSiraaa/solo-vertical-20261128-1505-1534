@@ -1,0 +1,143 @@
+{
+  "clock": "2026-12-02T12:00:00+08:00",
+  "shop": {
+    "shop_id": "GY-ACCEPT-01",
+    "name": "验收公益店"
+  },
+  "banquets": [
+    {
+      "code": "ELDER",
+      "name": "老人餐",
+      "seats": 6,
+      "custom": false
+    },
+    {
+      "code": "CHILDREN",
+      "name": "儿童餐",
+      "seats": 4,
+      "custom": true
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "SPLIT-01",
+      "name": "班次唯一可拆券设备",
+      "reissue_capacity": 1
+    }
+  ],
+  "donations": [
+    {
+      "donation_id": "D-ELDER",
+      "name": "敬老餐专项捐助",
+      "scope": "ELDER"
+    },
+    {
+      "donation_id": "D-ALL",
+      "name": "社区通用餐捐助",
+      "scope": "ALL"
+    },
+    {
+      "donation_id": "D-CHILD-2026",
+      "name": "2026新登记儿童营养捐款编号",
+      "scope": "CHILDREN"
+    }
+  ],
+  "vouchers": [
+    {
+      "key": "ACC-1",
+      "holder": "H-ACC-1",
+      "confirmation_id": "CF-ACC-1",
+      "old": [
+        {
+          "old_no": "OLD-A1",
+          "donation": "D-ELDER"
+        },
+        {
+          "old_no": "OLD-A2",
+          "donation": "D-ALL"
+        }
+      ]
+    },
+    {
+      "key": "ACC-2",
+      "holder": "H-ACC-2",
+      "confirmation_id": "CF-ACC-2",
+      "old": [
+        {
+          "old_no": "OLD-B1",
+          "donation": "D-CHILD-2026"
+        },
+        {
+          "old_no": "OLD-B2",
+          "donation": "D-ELDER"
+        }
+      ]
+    },
+    {
+      "key": "ACC-3",
+      "holder": "H-ACC-3",
+      "confirmation_id": "CF-ACC-3",
+      "old": [
+        {
+          "old_no": "OLD-C1",
+          "donation": "D-CHILD-2026"
+        },
+        {
+          "old_no": "OLD-C2",
+          "donation": "D-ELDER"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "kind": "whole_order",
+      "order_id": "T-ACC-E1",
+      "banquet": "ELDER",
+      "portions": 2,
+      "voucher": "ACC-1",
+      "equipment": "whole_reader",
+      "note": "第一张老人桌整单；两路都有足够相容份量"
+    },
+    {
+      "kind": "mixed_reissue",
+      "voucher": "ACC-2",
+      "device": "SPLIT-01",
+      "tables": [
+        {
+          "order_id": "T-ACC-E2",
+          "banquet": "ELDER",
+          "portions": 1,
+          "want_scope": "ELDER"
+        },
+        {
+          "order_id": "T-ACC-C1",
+          "banquet": "CHILDREN",
+          "portions": 1,
+          "want_scope": "CHILDREN"
+        }
+      ],
+      "note": "已混合的老人/儿童份额，各有合法需求；使用唯一可拆券设备换发"
+    },
+    {
+      "kind": "mixed_reissue",
+      "voucher": "ACC-3",
+      "device": "SPLIT-01",
+      "tables": [
+        {
+          "order_id": "T-ACC-E3",
+          "banquet": "ELDER",
+          "portions": 1,
+          "want_scope": "ELDER"
+        },
+        {
+          "order_id": "T-ACC-C2",
+          "banquet": "CHILDREN",
+          "portions": 1,
+          "want_scope": "CHILDREN"
+        }
+      ],
+      "note": "第二张混合券同样需要拆券，但本班唯一设备额度已用尽 -> 待补"
+    }
+  ]
+}
