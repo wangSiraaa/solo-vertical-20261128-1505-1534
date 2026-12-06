@@ -1,0 +1,77 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "receipt_id": "RCP-CYCLE-S4-EXCEPT",
+    "receipt_kind": "cycle_conflict_report",
+    "title": "约束成环冲突据（指出导致冲突的对赛）",
+    "season_id": "S4-EXCEPT",
+    "cycle_count": 1,
+    "cycles": [
+      {
+        "cycle_id": "CYCLE-001",
+        "teams": [
+          "ca",
+          "cb",
+          "cc",
+          "ca"
+        ],
+        "conflicting_matches": [
+          {
+            "edge_id": "EDGE-M_C1",
+            "match_id": "M_C1",
+            "fixture_id": "F_C1",
+            "pair": [
+              "ca",
+              "cb"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+          },
+          {
+            "edge_id": "EDGE-M_C2",
+            "match_id": "M_C2",
+            "fixture_id": "F_C2",
+            "pair": [
+              "cb",
+              "cc"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+          },
+          {
+            "edge_id": "EDGE-M_C3",
+            "match_id": "M_C3",
+            "fixture_id": "F_C3",
+            "pair": [
+              "cc",
+              "ca"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+          }
+        ]
+      }
+    ],
+    "basis": "有效约束构成有向环，不存在满足全部约束的完整名次表；相关对赛必须更正或补齐后才能任命。"
+  },
+  "canonical_sha256": "d0e5848665290d114594f00753aad9dac5b490a23b753df42d36a3ff0a22e46d",
+  "signature": "a6d794e5649aa3e13a4cb2c9f7440719cc6cf2f70d0cc81d562871ec02e3812b",
+  "issued_at": "2026-12-01T16:00:00Z"
+}

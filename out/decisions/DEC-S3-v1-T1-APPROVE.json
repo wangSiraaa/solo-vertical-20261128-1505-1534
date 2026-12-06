@@ -1,0 +1,71 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_decision",
+    "decision_id": "DEC-S3-v1-T1-APPROVE",
+    "request_id": "REQ-S3-01",
+    "season_id": "S3-CHAIN",
+    "route": "full_certificate",
+    "decided_at": "2026-11-25T20:30:00Z",
+    "terms_ref": {
+      "terms_id": "TERMS-S3-T1-K2",
+      "version": 1,
+      "incumbent": "bing",
+      "challenger": "jia",
+      "min_lead": 2,
+      "terms_hash": "bf9456bf30e3df879a326d3a8e0c847472cbc3087c2dfe98ad22cc4e6e949b3d",
+      "terms_signature": "2a508cad76854fd343b77c4c6e38730dccc72d26778f53c69723a28d7fb1ab4f",
+      "terms_seal_id": "committee-main"
+    },
+    "evaluation_ref": {
+      "cert_kind": "evaluation_certificate_full",
+      "cert_id": "CERT-S3-CHAIN-v1",
+      "cert_hash": "9c9660227d53aa629d2ef725974f85c8fef15dc8e17e91c8d31b11f24cf0eec6",
+      "cert_canonical_sha256": "9c9660227d53aa629d2ef725974f85c8fef15dc8e17e91c8d31b11f24cf0eec6",
+      "cert_signature": "c0b998e3a5fa79cd158f13bbdcab6ce944d9a6ed96139b6468d620e7e08f4eef",
+      "cert_seal_id": "desk-main"
+    },
+    "evaluation": {
+      "handover_authorized": true,
+      "verdict": "APPROVE_HANDOVER",
+      "guaranteed_lead": 2,
+      "required_lead": 2,
+      "witness_order": [
+        "jia",
+        "yi",
+        "bing"
+      ],
+      "witness_check": {
+        "legal": true,
+        "problems": [],
+        "lead": 2,
+        "positions": {
+          "jia": 1,
+          "bing": 3
+        }
+      },
+      "blockers": [],
+      "reasons": [
+        "全部 3 队完整名次满足约束时，jia 对 bing 的最小保证领先为 2 名 >= 约定 2 名；核准把席位实交挑战者。"
+      ],
+      "replay": {
+        "signature_ok": true,
+        "signature_reason": "ok",
+        "settlements_replayed": 2,
+        "settlement_failures": [],
+        "constraint_mismatches": [],
+        "graph_errors": [],
+        "replay_ok": true
+      },
+      "witness_positions": {
+        "jia": 1,
+        "bing": 3
+      }
+    }
+  },
+  "canonical_sha256": "c234e0e94ecad1377e15336920f55ad1d9b32cb549bfe2f1dbf31fd4c87f3830",
+  "signature": "db79396cde1cb9942034ff777fa80c34e7795fe95ff5055253a59f7aeff1b008",
+  "issued_at": "2026-11-25T20:30:00Z"
+}

@@ -1,0 +1,23 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_terms",
+    "terms_id": "TERMS-S3-T3-K3",
+    "version": 2,
+    "supersedes": "TERMS-S3-T1-K2",
+    "season_id": "S3-CHAIN",
+    "issuer": "任命委员会",
+    "incumbent": "bing",
+    "challenger": "jia",
+    "min_lead": 3,
+    "lead_definition": "完整名次表中 pos(incumbent) - pos(challenger) 的最小可能值（最小保证领先数）须 >= min_lead",
+    "decision_rule": "每个满足全部有效约束的完整名次表都使挑战者领先在岗者至少 min_lead 名，才核准交任；否则保留现任或暂缓。",
+    "issued_at": "2026-11-27T10:00:00Z",
+    "note": "任命约定升为领先3名；榜单不变（甲-乙-丙），保留现任丙"
+  },
+  "canonical_sha256": "f535d77b6b6a2d2624bd2d199d4f284dd0212c5de69d39ba675384b7df7aeb4c",
+  "signature": "bbd6d7dc9c825635ab6658ab6b35150b87f4b85db9efe8c1dbcc3595191554c8",
+  "issued_at": "2026-11-27T10:00:00Z"
+}
