@@ -1,0 +1,3527 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "kind": "evaluation_certificate_full",
+    "cert_id": "CERT-S4-EXCEPT-v1",
+    "version": 1,
+    "prev_cert_id": null,
+    "correction_note": "含同分单、缺卷单与三方环",
+    "season_id": "S4-EXCEPT",
+    "period": "2026-W49-特例受理",
+    "issuer": "模拟基金赛事台",
+    "issued_at": "2026-12-01T16:00:00Z",
+    "delivery": "single self-contained signed JSON file (canonical payload + HMAC seal; replay from embedded specs)",
+    "roster": [
+      {
+        "team_id": "ta",
+        "name": "同分甲"
+      },
+      {
+        "team_id": "tb",
+        "name": "同分乙"
+      },
+      {
+        "team_id": "ma",
+        "name": "缺卷丙"
+      },
+      {
+        "team_id": "mb",
+        "name": "缺卷丁"
+      },
+      {
+        "team_id": "ca",
+        "name": "环戊"
+      },
+      {
+        "team_id": "cb",
+        "name": "环己"
+      },
+      {
+        "team_id": "cc",
+        "name": "环庚"
+      },
+      {
+        "team_id": "u1",
+        "name": "未上场辛"
+      },
+      {
+        "team_id": "u2",
+        "name": "未上场壬"
+      }
+    ],
+    "registered_fixtures": [
+      {
+        "fixture_id": "F_TIE",
+        "match_id": "M_TIE",
+        "pair": [
+          "ta",
+          "tb"
+        ],
+        "required_segments": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z"
+      },
+      {
+        "fixture_id": "F_MISS",
+        "match_id": "M_MISS",
+        "pair": [
+          "ma",
+          "mb"
+        ],
+        "required_segments": [
+          "r1",
+          "r2"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z"
+      },
+      {
+        "fixture_id": "F_C1",
+        "match_id": "M_C1",
+        "pair": [
+          "ca",
+          "cb"
+        ],
+        "required_segments": [
+          "k1",
+          "k2"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z"
+      },
+      {
+        "fixture_id": "F_C2",
+        "match_id": "M_C2",
+        "pair": [
+          "cb",
+          "cc"
+        ],
+        "required_segments": [
+          "l1",
+          "l2"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z"
+      },
+      {
+        "fixture_id": "F_C3",
+        "match_id": "M_C3",
+        "pair": [
+          "cc",
+          "ca"
+        ],
+        "required_segments": [
+          "m1",
+          "m2"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z"
+      }
+    ],
+    "match_entries": [
+      {
+        "spec": {
+          "match_id": "M_TIE",
+          "fixture_id": "F_TIE",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ta",
+            "tb"
+          ],
+          "fee_rate": "0.0005",
+          "end_price": "102",
+          "required_segments": [
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "segments": {
+            "q1": {
+              "end_price": "102"
+            },
+            "q2": {
+              "end_price": "98"
+            },
+            "q3": {
+              "end_price": "102"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "q1",
+              "team": "ta",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 2,
+              "segment": "q1",
+              "team": "tb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "101"
+            },
+            {
+              "seq": 3,
+              "segment": "q2",
+              "team": "tb",
+              "side": "SELL",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 4,
+              "segment": "q2",
+              "team": "ta",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 5,
+              "segment": "q3",
+              "team": "ta",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 6,
+              "segment": "q3",
+              "team": "tb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M_TIE",
+          "fixture_id": "F_TIE",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ta",
+            "tb"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "102",
+          "required_segments": [
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "missing_segments": [],
+          "data_errors": [],
+          "match_settlement": {
+            "ta": {
+              "team": "ta",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "q1",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 4,
+                  "segment": "q2",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 5,
+                  "segment": "q3",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 3,
+              "paper_fees": "150.0000",
+              "open_qty_before_terminal_close": "3000",
+              "open_avg_cost": "100",
+              "terminal_price": "102",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "3000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "6000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "6000",
+              "total_fees": "150.0000",
+              "net_pnl_after_fees": "5850.0000",
+              "net_return_on_capital": "0.00585",
+              "final_qty": "0"
+            },
+            "tb": {
+              "team": "tb",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "q1",
+                  "team": "tb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                },
+                {
+                  "seq": 3,
+                  "segment": "q2",
+                  "team": "tb",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 6,
+                  "segment": "q3",
+                  "team": "tb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 3,
+              "paper_fees": "150.5000",
+              "open_qty_before_terminal_close": "1000",
+              "open_avg_cost": "100",
+              "terminal_price": "102",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "1000",
+              "total_fees": "150.5000",
+              "net_pnl_after_fees": "849.5000",
+              "net_return_on_capital": "0.0008495",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "q1",
+              "team_a": "ta",
+              "team_b": "tb",
+              "team_a_net_return": "0.00195",
+              "team_b_net_return": "0.0009495",
+              "team_a_net_pnl": "1950.0000",
+              "team_b_net_pnl": "949.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "ta",
+              "detail_a": {
+                "team": "ta",
+                "segment": "q1",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "q1",
+                    "team": "ta",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_q1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "1950.0000",
+                "net_return": "0.00195",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "tb",
+                "segment": "q1",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "q1",
+                    "team": "tb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "101"
+                  }
+                ],
+                "fees": "50.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_q1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "949.5000",
+                "net_return": "0.0009495",
+                "settled": true
+              }
+            },
+            {
+              "segment": "q2",
+              "team_a": "ta",
+              "team_b": "tb",
+              "team_a_net_return": "-0.00205",
+              "team_b_net_return": "0.00195",
+              "team_a_net_pnl": "-2050.0000",
+              "team_b_net_pnl": "1950.0000",
+              "segment_winner": "WIN_B",
+              "winner_team": "tb",
+              "detail_a": {
+                "team": "ta",
+                "segment": "q2",
+                "segment_end_price": "98",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 4,
+                    "segment": "q2",
+                    "team": "ta",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_q2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "98",
+                  "fee": "0",
+                  "realized_on_fill": "-2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-2050.0000",
+                "net_return": "-0.00205",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "tb",
+                "segment": "q2",
+                "segment_end_price": "98",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 3,
+                    "segment": "q2",
+                    "team": "tb",
+                    "side": "SELL",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "-1000",
+                "segment_close_event": {
+                  "label": "segment_q2_settlement_close",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "98",
+                  "fee": "0",
+                  "realized_on_fill": "2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "1950.0000",
+                "net_return": "0.00195",
+                "settled": true
+              }
+            },
+            {
+              "segment": "q3",
+              "team_a": "ta",
+              "team_b": "tb",
+              "team_a_net_return": "0.00195",
+              "team_b_net_return": "0.00195",
+              "team_a_net_pnl": "1950.0000",
+              "team_b_net_pnl": "1950.0000",
+              "segment_winner": "TIE",
+              "winner_team": null,
+              "detail_a": {
+                "team": "ta",
+                "segment": "q3",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 5,
+                    "segment": "q3",
+                    "team": "ta",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_q3_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "1950.0000",
+                "net_return": "0.00195",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "tb",
+                "segment": "q3",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 6,
+                    "segment": "q3",
+                    "team": "tb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_q3_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "1950.0000",
+                "net_return": "0.00195",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 1,
+            "wins_b": 1,
+            "tie_segments": 1,
+            "compared_segments": 3
+          },
+          "verdict": "TIE",
+          "winner": null,
+          "loser": null,
+          "conclusive": true,
+          "settlement_hash": "3ce6c584f7b6137d8588f2ca4c77a0f66818963b3cdca9e5634fbd826fa2d363"
+        }
+      },
+      {
+        "spec": {
+          "match_id": "M_MISS",
+          "fixture_id": "F_MISS",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ma",
+            "mb"
+          ],
+          "fee_rate": "0.0005",
+          "end_price": "100",
+          "required_segments": [
+            "r1",
+            "r2"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "segments": {
+            "r1": {
+              "end_price": "100"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "r1",
+              "team": "ma",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "99"
+            },
+            {
+              "seq": 2,
+              "segment": "r1",
+              "team": "mb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M_MISS",
+          "fixture_id": "F_MISS",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ma",
+            "mb"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "100",
+          "required_segments": [
+            "r1",
+            "r2"
+          ],
+          "missing_segments": [
+            {
+              "segment": "r2",
+              "reason": "指定行情片段缺失或无末价，无法结算"
+            }
+          ],
+          "data_errors": [],
+          "match_settlement": {
+            "ma": {
+              "team": "ma",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "r1",
+                  "team": "ma",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "99"
+                }
+              ],
+              "fill_count": 1,
+              "paper_fees": "49.5000",
+              "open_qty_before_terminal_close": "1000",
+              "open_avg_cost": "99",
+              "terminal_price": "100",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "100",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "1000",
+              "total_fees": "49.5000",
+              "net_pnl_after_fees": "950.5000",
+              "net_return_on_capital": "0.0009505",
+              "final_qty": "0"
+            },
+            "mb": {
+              "team": "mb",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "r1",
+                  "team": "mb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 1,
+              "paper_fees": "50.0000",
+              "open_qty_before_terminal_close": "1000",
+              "open_avg_cost": "100",
+              "terminal_price": "100",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "100",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "0",
+              "total_fees": "50.0000",
+              "net_pnl_after_fees": "-50.0000",
+              "net_return_on_capital": "-0.00005",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "r1",
+              "team_a": "ma",
+              "team_b": "mb",
+              "team_a_net_return": "0.0009505",
+              "team_b_net_return": "-0.00005",
+              "team_a_net_pnl": "950.5000",
+              "team_b_net_pnl": "-50.0000",
+              "segment_winner": "WIN_A",
+              "winner_team": "ma",
+              "detail_a": {
+                "team": "ma",
+                "segment": "r1",
+                "segment_end_price": "100",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "r1",
+                    "team": "ma",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "99"
+                  }
+                ],
+                "fees": "49.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_r1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "100",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "950.5000",
+                "net_return": "0.0009505",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "mb",
+                "segment": "r1",
+                "segment_end_price": "100",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "r1",
+                    "team": "mb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_r1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "100",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-50.0000",
+                "net_return": "-0.00005",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 1,
+            "wins_b": 0,
+            "tie_segments": 0,
+            "compared_segments": 1
+          },
+          "verdict": "MISSING_DOCUMENT",
+          "winner": null,
+          "loser": null,
+          "conclusive": false,
+          "settlement_hash": "fcb3439acbe5a6d208b71e60e846aa280c4b47a2df5eaa25f007a94ea4cb7ad4"
+        }
+      },
+      {
+        "spec": {
+          "match_id": "M_C1",
+          "fixture_id": "F_C1",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ca",
+            "cb"
+          ],
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "k1",
+            "k2"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "segments": {
+            "k1": {
+              "end_price": "101"
+            },
+            "k2": {
+              "end_price": "103"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "k1",
+              "team": "ca",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 2,
+              "segment": "k1",
+              "team": "cb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "101"
+            },
+            {
+              "seq": 3,
+              "segment": "k2",
+              "team": "ca",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 4,
+              "segment": "k2",
+              "team": "cb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "103"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M_C1",
+          "fixture_id": "F_C1",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "ca",
+            "cb"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "k1",
+            "k2"
+          ],
+          "missing_segments": [],
+          "data_errors": [],
+          "match_settlement": {
+            "ca": {
+              "team": "ca",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "k1",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 3,
+                  "segment": "k2",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "100.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "100",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "6000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "6000",
+              "total_fees": "100.0000",
+              "net_pnl_after_fees": "5900.0000",
+              "net_return_on_capital": "0.0059",
+              "final_qty": "0"
+            },
+            "cb": {
+              "team": "cb",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "k1",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                },
+                {
+                  "seq": 4,
+                  "segment": "k2",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "102.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "102",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "2000",
+              "total_fees": "102.0000",
+              "net_pnl_after_fees": "1898.0000",
+              "net_return_on_capital": "0.001898",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "k1",
+              "team_a": "ca",
+              "team_b": "cb",
+              "team_a_net_return": "0.00095",
+              "team_b_net_return": "-0.0000505",
+              "team_a_net_pnl": "950.0000",
+              "team_b_net_pnl": "-50.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "ca",
+              "detail_a": {
+                "team": "ca",
+                "segment": "k1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "k1",
+                    "team": "ca",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_k1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "950.0000",
+                "net_return": "0.00095",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "cb",
+                "segment": "k1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "k1",
+                    "team": "cb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "101"
+                  }
+                ],
+                "fees": "50.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_k1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-50.5000",
+                "net_return": "-0.0000505",
+                "settled": true
+              }
+            },
+            {
+              "segment": "k2",
+              "team_a": "ca",
+              "team_b": "cb",
+              "team_a_net_return": "0.00295",
+              "team_b_net_return": "-0.0000515",
+              "team_a_net_pnl": "2950.0000",
+              "team_b_net_pnl": "-51.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "ca",
+              "detail_a": {
+                "team": "ca",
+                "segment": "k2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 3,
+                    "segment": "k2",
+                    "team": "ca",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_k2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "3000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "2950.0000",
+                "net_return": "0.00295",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "cb",
+                "segment": "k2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 4,
+                    "segment": "k2",
+                    "team": "cb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "103"
+                  }
+                ],
+                "fees": "51.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_k2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-51.5000",
+                "net_return": "-0.0000515",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 2,
+            "wins_b": 0,
+            "tie_segments": 0,
+            "compared_segments": 2
+          },
+          "verdict": "WIN_A",
+          "winner": "ca",
+          "loser": "cb",
+          "conclusive": true,
+          "settlement_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+        }
+      },
+      {
+        "spec": {
+          "match_id": "M_C2",
+          "fixture_id": "F_C2",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "cb",
+            "cc"
+          ],
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "l1",
+            "l2"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "segments": {
+            "l1": {
+              "end_price": "101"
+            },
+            "l2": {
+              "end_price": "103"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "l1",
+              "team": "cb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 2,
+              "segment": "l1",
+              "team": "cc",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "101"
+            },
+            {
+              "seq": 3,
+              "segment": "l2",
+              "team": "cb",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 4,
+              "segment": "l2",
+              "team": "cc",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "103"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M_C2",
+          "fixture_id": "F_C2",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "cb",
+            "cc"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "l1",
+            "l2"
+          ],
+          "missing_segments": [],
+          "data_errors": [],
+          "match_settlement": {
+            "cb": {
+              "team": "cb",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "l1",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 3,
+                  "segment": "l2",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "100.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "100",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "6000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "6000",
+              "total_fees": "100.0000",
+              "net_pnl_after_fees": "5900.0000",
+              "net_return_on_capital": "0.0059",
+              "final_qty": "0"
+            },
+            "cc": {
+              "team": "cc",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "l1",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                },
+                {
+                  "seq": 4,
+                  "segment": "l2",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "102.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "102",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "2000",
+              "total_fees": "102.0000",
+              "net_pnl_after_fees": "1898.0000",
+              "net_return_on_capital": "0.001898",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "l1",
+              "team_a": "cb",
+              "team_b": "cc",
+              "team_a_net_return": "0.00095",
+              "team_b_net_return": "-0.0000505",
+              "team_a_net_pnl": "950.0000",
+              "team_b_net_pnl": "-50.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "cb",
+              "detail_a": {
+                "team": "cb",
+                "segment": "l1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "l1",
+                    "team": "cb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_l1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "950.0000",
+                "net_return": "0.00095",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "cc",
+                "segment": "l1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "l1",
+                    "team": "cc",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "101"
+                  }
+                ],
+                "fees": "50.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_l1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-50.5000",
+                "net_return": "-0.0000505",
+                "settled": true
+              }
+            },
+            {
+              "segment": "l2",
+              "team_a": "cb",
+              "team_b": "cc",
+              "team_a_net_return": "0.00295",
+              "team_b_net_return": "-0.0000515",
+              "team_a_net_pnl": "2950.0000",
+              "team_b_net_pnl": "-51.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "cb",
+              "detail_a": {
+                "team": "cb",
+                "segment": "l2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 3,
+                    "segment": "l2",
+                    "team": "cb",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_l2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "3000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "2950.0000",
+                "net_return": "0.00295",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "cc",
+                "segment": "l2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 4,
+                    "segment": "l2",
+                    "team": "cc",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "103"
+                  }
+                ],
+                "fees": "51.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_l2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-51.5000",
+                "net_return": "-0.0000515",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 2,
+            "wins_b": 0,
+            "tie_segments": 0,
+            "compared_segments": 2
+          },
+          "verdict": "WIN_A",
+          "winner": "cb",
+          "loser": "cc",
+          "conclusive": true,
+          "settlement_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+        }
+      },
+      {
+        "spec": {
+          "match_id": "M_C3",
+          "fixture_id": "F_C3",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "cc",
+            "ca"
+          ],
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "m1",
+            "m2"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "segments": {
+            "m1": {
+              "end_price": "101"
+            },
+            "m2": {
+              "end_price": "103"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "m1",
+              "team": "cc",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 2,
+              "segment": "m1",
+              "team": "ca",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "101"
+            },
+            {
+              "seq": 3,
+              "segment": "m2",
+              "team": "cc",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 4,
+              "segment": "m2",
+              "team": "ca",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "103"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M_C3",
+          "fixture_id": "F_C3",
+          "season_id": "S4-EXCEPT",
+          "pair": [
+            "cc",
+            "ca"
+          ],
+          "registered_at": "2026-12-01T08:00:00Z",
+          "settled_at": "2026-12-01T15:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "103",
+          "required_segments": [
+            "m1",
+            "m2"
+          ],
+          "missing_segments": [],
+          "data_errors": [],
+          "match_settlement": {
+            "cc": {
+              "team": "cc",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "m1",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 3,
+                  "segment": "m2",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "100.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "100",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "6000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "6000",
+              "total_fees": "100.0000",
+              "net_pnl_after_fees": "5900.0000",
+              "net_return_on_capital": "0.0059",
+              "final_qty": "0"
+            },
+            "ca": {
+              "team": "ca",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "m1",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                },
+                {
+                  "seq": 4,
+                  "segment": "m2",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fill_count": 2,
+              "paper_fees": "102.0000",
+              "open_qty_before_terminal_close": "2000",
+              "open_avg_cost": "102",
+              "terminal_price": "103",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "2000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "2000",
+              "total_fees": "102.0000",
+              "net_pnl_after_fees": "1898.0000",
+              "net_return_on_capital": "0.001898",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "m1",
+              "team_a": "cc",
+              "team_b": "ca",
+              "team_a_net_return": "0.00095",
+              "team_b_net_return": "-0.0000505",
+              "team_a_net_pnl": "950.0000",
+              "team_b_net_pnl": "-50.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "cc",
+              "detail_a": {
+                "team": "cc",
+                "segment": "m1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "m1",
+                    "team": "cc",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_m1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "950.0000",
+                "net_return": "0.00095",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "ca",
+                "segment": "m1",
+                "segment_end_price": "101",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "m1",
+                    "team": "ca",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "101"
+                  }
+                ],
+                "fees": "50.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_m1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "101",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-50.5000",
+                "net_return": "-0.0000505",
+                "settled": true
+              }
+            },
+            {
+              "segment": "m2",
+              "team_a": "cc",
+              "team_b": "ca",
+              "team_a_net_return": "0.00295",
+              "team_b_net_return": "-0.0000515",
+              "team_a_net_pnl": "2950.0000",
+              "team_b_net_pnl": "-51.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "cc",
+              "detail_a": {
+                "team": "cc",
+                "segment": "m2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 3,
+                    "segment": "m2",
+                    "team": "cc",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_m2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "3000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "2950.0000",
+                "net_return": "0.00295",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "ca",
+                "segment": "m2",
+                "segment_end_price": "103",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 4,
+                    "segment": "m2",
+                    "team": "ca",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "103"
+                  }
+                ],
+                "fees": "51.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_m2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "103",
+                  "fee": "0",
+                  "realized_on_fill": "0",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-51.5000",
+                "net_return": "-0.0000515",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 2,
+            "wins_b": 0,
+            "tie_segments": 0,
+            "compared_segments": 2
+          },
+          "verdict": "WIN_A",
+          "winner": "cc",
+          "loser": "ca",
+          "conclusive": true,
+          "settlement_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+        }
+      }
+    ],
+    "settlements": [
+      {
+        "match_id": "M_TIE",
+        "fixture_id": "F_TIE",
+        "season_id": "S4-EXCEPT",
+        "pair": [
+          "ta",
+          "tb"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z",
+        "settled_at": "2026-12-01T15:00:00Z",
+        "fee_rate": "0.0005",
+        "end_price": "102",
+        "required_segments": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "missing_segments": [],
+        "data_errors": [],
+        "match_settlement": {
+          "ta": {
+            "team": "ta",
+            "fills": [
+              {
+                "seq": 1,
+                "segment": "q1",
+                "team": "ta",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 4,
+                "segment": "q2",
+                "team": "ta",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 5,
+                "segment": "q3",
+                "team": "ta",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 3,
+            "paper_fees": "150.0000",
+            "open_qty_before_terminal_close": "3000",
+            "open_avg_cost": "100",
+            "terminal_price": "102",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "3000",
+              "price": "102",
+              "fee": "0",
+              "realized_on_fill": "6000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "6000",
+            "total_fees": "150.0000",
+            "net_pnl_after_fees": "5850.0000",
+            "net_return_on_capital": "0.00585",
+            "final_qty": "0"
+          },
+          "tb": {
+            "team": "tb",
+            "fills": [
+              {
+                "seq": 2,
+                "segment": "q1",
+                "team": "tb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "101"
+              },
+              {
+                "seq": 3,
+                "segment": "q2",
+                "team": "tb",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 6,
+                "segment": "q3",
+                "team": "tb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 3,
+            "paper_fees": "150.5000",
+            "open_qty_before_terminal_close": "1000",
+            "open_avg_cost": "100",
+            "terminal_price": "102",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "1000",
+              "price": "102",
+              "fee": "0",
+              "realized_on_fill": "2000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "1000",
+            "total_fees": "150.5000",
+            "net_pnl_after_fees": "849.5000",
+            "net_return_on_capital": "0.0008495",
+            "final_qty": "0"
+          }
+        },
+        "segment_comparison": [
+          {
+            "segment": "q1",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "0.00195",
+            "team_b_net_return": "0.0009495",
+            "team_a_net_pnl": "1950.0000",
+            "team_b_net_pnl": "949.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "ta",
+            "detail_a": {
+              "team": "ta",
+              "segment": "q1",
+              "segment_end_price": "102",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "q1",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_q1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "1950.0000",
+              "net_return": "0.00195",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "tb",
+              "segment": "q1",
+              "segment_end_price": "102",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "q1",
+                  "team": "tb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                }
+              ],
+              "fees": "50.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_q1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "949.5000",
+              "net_return": "0.0009495",
+              "settled": true
+            }
+          },
+          {
+            "segment": "q2",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "-0.00205",
+            "team_b_net_return": "0.00195",
+            "team_a_net_pnl": "-2050.0000",
+            "team_b_net_pnl": "1950.0000",
+            "segment_winner": "WIN_B",
+            "winner_team": "tb",
+            "detail_a": {
+              "team": "ta",
+              "segment": "q2",
+              "segment_end_price": "98",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 4,
+                  "segment": "q2",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_q2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "98",
+                "fee": "0",
+                "realized_on_fill": "-2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-2050.0000",
+              "net_return": "-0.00205",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "tb",
+              "segment": "q2",
+              "segment_end_price": "98",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 3,
+                  "segment": "q2",
+                  "team": "tb",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "-1000",
+              "segment_close_event": {
+                "label": "segment_q2_settlement_close",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "98",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "1950.0000",
+              "net_return": "0.00195",
+              "settled": true
+            }
+          },
+          {
+            "segment": "q3",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "0.00195",
+            "team_b_net_return": "0.00195",
+            "team_a_net_pnl": "1950.0000",
+            "team_b_net_pnl": "1950.0000",
+            "segment_winner": "TIE",
+            "winner_team": null,
+            "detail_a": {
+              "team": "ta",
+              "segment": "q3",
+              "segment_end_price": "102",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 5,
+                  "segment": "q3",
+                  "team": "ta",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_q3_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "1950.0000",
+              "net_return": "0.00195",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "tb",
+              "segment": "q3",
+              "segment_end_price": "102",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 6,
+                  "segment": "q3",
+                  "team": "tb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_q3_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "102",
+                "fee": "0",
+                "realized_on_fill": "2000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "1950.0000",
+              "net_return": "0.00195",
+              "settled": true
+            }
+          }
+        ],
+        "segment_tally": {
+          "wins_a": 1,
+          "wins_b": 1,
+          "tie_segments": 1,
+          "compared_segments": 3
+        },
+        "verdict": "TIE",
+        "winner": null,
+        "loser": null,
+        "conclusive": true,
+        "settlement_hash": "3ce6c584f7b6137d8588f2ca4c77a0f66818963b3cdca9e5634fbd826fa2d363"
+      },
+      {
+        "match_id": "M_MISS",
+        "fixture_id": "F_MISS",
+        "season_id": "S4-EXCEPT",
+        "pair": [
+          "ma",
+          "mb"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z",
+        "settled_at": "2026-12-01T15:00:00Z",
+        "fee_rate": "0.0005",
+        "end_price": "100",
+        "required_segments": [
+          "r1",
+          "r2"
+        ],
+        "missing_segments": [
+          {
+            "segment": "r2",
+            "reason": "指定行情片段缺失或无末价，无法结算"
+          }
+        ],
+        "data_errors": [],
+        "match_settlement": {
+          "ma": {
+            "team": "ma",
+            "fills": [
+              {
+                "seq": 1,
+                "segment": "r1",
+                "team": "ma",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "99"
+              }
+            ],
+            "fill_count": 1,
+            "paper_fees": "49.5000",
+            "open_qty_before_terminal_close": "1000",
+            "open_avg_cost": "99",
+            "terminal_price": "100",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "1000",
+              "price": "100",
+              "fee": "0",
+              "realized_on_fill": "1000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "1000",
+            "total_fees": "49.5000",
+            "net_pnl_after_fees": "950.5000",
+            "net_return_on_capital": "0.0009505",
+            "final_qty": "0"
+          },
+          "mb": {
+            "team": "mb",
+            "fills": [
+              {
+                "seq": 2,
+                "segment": "r1",
+                "team": "mb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 1,
+            "paper_fees": "50.0000",
+            "open_qty_before_terminal_close": "1000",
+            "open_avg_cost": "100",
+            "terminal_price": "100",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "1000",
+              "price": "100",
+              "fee": "0",
+              "realized_on_fill": "0",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "0",
+            "total_fees": "50.0000",
+            "net_pnl_after_fees": "-50.0000",
+            "net_return_on_capital": "-0.00005",
+            "final_qty": "0"
+          }
+        },
+        "segment_comparison": [
+          {
+            "segment": "r1",
+            "team_a": "ma",
+            "team_b": "mb",
+            "team_a_net_return": "0.0009505",
+            "team_b_net_return": "-0.00005",
+            "team_a_net_pnl": "950.5000",
+            "team_b_net_pnl": "-50.0000",
+            "segment_winner": "WIN_A",
+            "winner_team": "ma",
+            "detail_a": {
+              "team": "ma",
+              "segment": "r1",
+              "segment_end_price": "100",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "r1",
+                  "team": "ma",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "99"
+                }
+              ],
+              "fees": "49.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_r1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "100",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "950.5000",
+              "net_return": "0.0009505",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "mb",
+              "segment": "r1",
+              "segment_end_price": "100",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "r1",
+                  "team": "mb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_r1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "100",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-50.0000",
+              "net_return": "-0.00005",
+              "settled": true
+            }
+          }
+        ],
+        "segment_tally": {
+          "wins_a": 1,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 1
+        },
+        "verdict": "MISSING_DOCUMENT",
+        "winner": null,
+        "loser": null,
+        "conclusive": false,
+        "settlement_hash": "fcb3439acbe5a6d208b71e60e846aa280c4b47a2df5eaa25f007a94ea4cb7ad4"
+      },
+      {
+        "match_id": "M_C1",
+        "fixture_id": "F_C1",
+        "season_id": "S4-EXCEPT",
+        "pair": [
+          "ca",
+          "cb"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z",
+        "settled_at": "2026-12-01T15:00:00Z",
+        "fee_rate": "0.0005",
+        "end_price": "103",
+        "required_segments": [
+          "k1",
+          "k2"
+        ],
+        "missing_segments": [],
+        "data_errors": [],
+        "match_settlement": {
+          "ca": {
+            "team": "ca",
+            "fills": [
+              {
+                "seq": 1,
+                "segment": "k1",
+                "team": "ca",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 3,
+                "segment": "k2",
+                "team": "ca",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "100.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "100",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "6000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "6000",
+            "total_fees": "100.0000",
+            "net_pnl_after_fees": "5900.0000",
+            "net_return_on_capital": "0.0059",
+            "final_qty": "0"
+          },
+          "cb": {
+            "team": "cb",
+            "fills": [
+              {
+                "seq": 2,
+                "segment": "k1",
+                "team": "cb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "101"
+              },
+              {
+                "seq": 4,
+                "segment": "k2",
+                "team": "cb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "103"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "102.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "102",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "2000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "2000",
+            "total_fees": "102.0000",
+            "net_pnl_after_fees": "1898.0000",
+            "net_return_on_capital": "0.001898",
+            "final_qty": "0"
+          }
+        },
+        "segment_comparison": [
+          {
+            "segment": "k1",
+            "team_a": "ca",
+            "team_b": "cb",
+            "team_a_net_return": "0.00095",
+            "team_b_net_return": "-0.0000505",
+            "team_a_net_pnl": "950.0000",
+            "team_b_net_pnl": "-50.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "ca",
+            "detail_a": {
+              "team": "ca",
+              "segment": "k1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "k1",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_k1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "950.0000",
+              "net_return": "0.00095",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "cb",
+              "segment": "k1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "k1",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                }
+              ],
+              "fees": "50.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_k1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-50.5000",
+              "net_return": "-0.0000505",
+              "settled": true
+            }
+          },
+          {
+            "segment": "k2",
+            "team_a": "ca",
+            "team_b": "cb",
+            "team_a_net_return": "0.00295",
+            "team_b_net_return": "-0.0000515",
+            "team_a_net_pnl": "2950.0000",
+            "team_b_net_pnl": "-51.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "ca",
+            "detail_a": {
+              "team": "ca",
+              "segment": "k2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 3,
+                  "segment": "k2",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_k2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "3000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "2950.0000",
+              "net_return": "0.00295",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "cb",
+              "segment": "k2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 4,
+                  "segment": "k2",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fees": "51.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_k2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-51.5000",
+              "net_return": "-0.0000515",
+              "settled": true
+            }
+          }
+        ],
+        "segment_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "verdict": "WIN_A",
+        "winner": "ca",
+        "loser": "cb",
+        "conclusive": true,
+        "settlement_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+      },
+      {
+        "match_id": "M_C2",
+        "fixture_id": "F_C2",
+        "season_id": "S4-EXCEPT",
+        "pair": [
+          "cb",
+          "cc"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z",
+        "settled_at": "2026-12-01T15:00:00Z",
+        "fee_rate": "0.0005",
+        "end_price": "103",
+        "required_segments": [
+          "l1",
+          "l2"
+        ],
+        "missing_segments": [],
+        "data_errors": [],
+        "match_settlement": {
+          "cb": {
+            "team": "cb",
+            "fills": [
+              {
+                "seq": 1,
+                "segment": "l1",
+                "team": "cb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 3,
+                "segment": "l2",
+                "team": "cb",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "100.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "100",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "6000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "6000",
+            "total_fees": "100.0000",
+            "net_pnl_after_fees": "5900.0000",
+            "net_return_on_capital": "0.0059",
+            "final_qty": "0"
+          },
+          "cc": {
+            "team": "cc",
+            "fills": [
+              {
+                "seq": 2,
+                "segment": "l1",
+                "team": "cc",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "101"
+              },
+              {
+                "seq": 4,
+                "segment": "l2",
+                "team": "cc",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "103"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "102.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "102",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "2000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "2000",
+            "total_fees": "102.0000",
+            "net_pnl_after_fees": "1898.0000",
+            "net_return_on_capital": "0.001898",
+            "final_qty": "0"
+          }
+        },
+        "segment_comparison": [
+          {
+            "segment": "l1",
+            "team_a": "cb",
+            "team_b": "cc",
+            "team_a_net_return": "0.00095",
+            "team_b_net_return": "-0.0000505",
+            "team_a_net_pnl": "950.0000",
+            "team_b_net_pnl": "-50.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "cb",
+            "detail_a": {
+              "team": "cb",
+              "segment": "l1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "l1",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_l1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "950.0000",
+              "net_return": "0.00095",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "cc",
+              "segment": "l1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "l1",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                }
+              ],
+              "fees": "50.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_l1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-50.5000",
+              "net_return": "-0.0000505",
+              "settled": true
+            }
+          },
+          {
+            "segment": "l2",
+            "team_a": "cb",
+            "team_b": "cc",
+            "team_a_net_return": "0.00295",
+            "team_b_net_return": "-0.0000515",
+            "team_a_net_pnl": "2950.0000",
+            "team_b_net_pnl": "-51.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "cb",
+            "detail_a": {
+              "team": "cb",
+              "segment": "l2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 3,
+                  "segment": "l2",
+                  "team": "cb",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_l2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "3000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "2950.0000",
+              "net_return": "0.00295",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "cc",
+              "segment": "l2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 4,
+                  "segment": "l2",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fees": "51.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_l2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-51.5000",
+              "net_return": "-0.0000515",
+              "settled": true
+            }
+          }
+        ],
+        "segment_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "verdict": "WIN_A",
+        "winner": "cb",
+        "loser": "cc",
+        "conclusive": true,
+        "settlement_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+      },
+      {
+        "match_id": "M_C3",
+        "fixture_id": "F_C3",
+        "season_id": "S4-EXCEPT",
+        "pair": [
+          "cc",
+          "ca"
+        ],
+        "registered_at": "2026-12-01T08:00:00Z",
+        "settled_at": "2026-12-01T15:00:00Z",
+        "fee_rate": "0.0005",
+        "end_price": "103",
+        "required_segments": [
+          "m1",
+          "m2"
+        ],
+        "missing_segments": [],
+        "data_errors": [],
+        "match_settlement": {
+          "cc": {
+            "team": "cc",
+            "fills": [
+              {
+                "seq": 1,
+                "segment": "m1",
+                "team": "cc",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              },
+              {
+                "seq": 3,
+                "segment": "m2",
+                "team": "cc",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "100"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "100.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "100",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "6000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "6000",
+            "total_fees": "100.0000",
+            "net_pnl_after_fees": "5900.0000",
+            "net_return_on_capital": "0.0059",
+            "final_qty": "0"
+          },
+          "ca": {
+            "team": "ca",
+            "fills": [
+              {
+                "seq": 2,
+                "segment": "m1",
+                "team": "ca",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "101"
+              },
+              {
+                "seq": 4,
+                "segment": "m2",
+                "team": "ca",
+                "side": "BUY",
+                "qty": "1000",
+                "price": "103"
+              }
+            ],
+            "fill_count": 2,
+            "paper_fees": "102.0000",
+            "open_qty_before_terminal_close": "2000",
+            "open_avg_cost": "102",
+            "terminal_price": "103",
+            "terminal_close_event": {
+              "label": "match_terminal_close_at_agreed_end_price",
+              "side": "SELL",
+              "qty": "2000",
+              "price": "103",
+              "fee": "0",
+              "realized_on_fill": "2000",
+              "qty_after": "0",
+              "avg_cost_after": "0"
+            },
+            "realized_trading_pnl": "2000",
+            "total_fees": "102.0000",
+            "net_pnl_after_fees": "1898.0000",
+            "net_return_on_capital": "0.001898",
+            "final_qty": "0"
+          }
+        },
+        "segment_comparison": [
+          {
+            "segment": "m1",
+            "team_a": "cc",
+            "team_b": "ca",
+            "team_a_net_return": "0.00095",
+            "team_b_net_return": "-0.0000505",
+            "team_a_net_pnl": "950.0000",
+            "team_b_net_pnl": "-50.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "cc",
+            "detail_a": {
+              "team": "cc",
+              "segment": "m1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "m1",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_m1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "950.0000",
+              "net_return": "0.00095",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "ca",
+              "segment": "m1",
+              "segment_end_price": "101",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "m1",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                }
+              ],
+              "fees": "50.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_m1_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "101",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-50.5000",
+              "net_return": "-0.0000505",
+              "settled": true
+            }
+          },
+          {
+            "segment": "m2",
+            "team_a": "cc",
+            "team_b": "ca",
+            "team_a_net_return": "0.00295",
+            "team_b_net_return": "-0.0000515",
+            "team_a_net_pnl": "2950.0000",
+            "team_b_net_pnl": "-51.5000",
+            "segment_winner": "WIN_A",
+            "winner_team": "cc",
+            "detail_a": {
+              "team": "cc",
+              "segment": "m2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 3,
+                  "segment": "m2",
+                  "team": "cc",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fees": "50.0000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_m2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "3000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "2950.0000",
+              "net_return": "0.00295",
+              "settled": true
+            },
+            "detail_b": {
+              "team": "ca",
+              "segment": "m2",
+              "segment_end_price": "103",
+              "fill_count": 1,
+              "fills": [
+                {
+                  "seq": 4,
+                  "segment": "m2",
+                  "team": "ca",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "103"
+                }
+              ],
+              "fees": "51.5000",
+              "open_qty_before_segment_close": "1000",
+              "segment_close_event": {
+                "label": "segment_m2_settlement_close",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "103",
+                "fee": "0",
+                "realized_on_fill": "0",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "net_pnl": "-51.5000",
+              "net_return": "-0.0000515",
+              "settled": true
+            }
+          }
+        ],
+        "segment_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "verdict": "WIN_A",
+        "winner": "cc",
+        "loser": "ca",
+        "conclusive": true,
+        "settlement_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+      }
+    ],
+    "constraints": [
+      {
+        "edge_id": "EDGE-M_C1",
+        "match_id": "M_C1",
+        "fixture_id": "F_C1",
+        "season_id": "S4-EXCEPT",
+        "winner": "ca",
+        "loser": "cb",
+        "source_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "source_verdict": "WIN_A",
+        "evidence_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e",
+        "source": "segment_by_segment_net_return"
+      },
+      {
+        "edge_id": "EDGE-M_C2",
+        "match_id": "M_C2",
+        "fixture_id": "F_C2",
+        "season_id": "S4-EXCEPT",
+        "winner": "cb",
+        "loser": "cc",
+        "source_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "source_verdict": "WIN_A",
+        "evidence_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9",
+        "source": "segment_by_segment_net_return"
+      },
+      {
+        "edge_id": "EDGE-M_C3",
+        "match_id": "M_C3",
+        "fixture_id": "F_C3",
+        "season_id": "S4-EXCEPT",
+        "winner": "cc",
+        "loser": "ca",
+        "source_tally": {
+          "wins_a": 2,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 2
+        },
+        "source_verdict": "WIN_A",
+        "evidence_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b",
+        "source": "segment_by_segment_net_return"
+      }
+    ],
+    "receipts": [
+      {
+        "receipt_id": "RCP-TIE-M_TIE",
+        "receipt_kind": "tie_slip",
+        "title": "同分单回执（胜段数相等，不产生先后约束）",
+        "season_id": "S4-EXCEPT",
+        "match_id": "M_TIE",
+        "fixture_id": "F_TIE",
+        "pair": [
+          "ta",
+          "tb"
+        ],
+        "segment_tally": {
+          "wins_a": 1,
+          "wins_b": 1,
+          "tie_segments": 1,
+          "compared_segments": 3
+        },
+        "segment_returns": [
+          {
+            "segment": "q1",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "0.00195",
+            "team_b_net_return": "0.0009495",
+            "segment_winner": "WIN_A"
+          },
+          {
+            "segment": "q2",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "-0.00205",
+            "team_b_net_return": "0.00195",
+            "segment_winner": "WIN_B"
+          },
+          {
+            "segment": "q3",
+            "team_a": "ta",
+            "team_b": "tb",
+            "team_a_net_return": "0.00195",
+            "team_b_net_return": "0.00195",
+            "segment_winner": "TIE"
+          }
+        ],
+        "basis": "双方在全部指定共同片段上均已结算；胜段数相同（平段不计），故仅回执、不立约束。",
+        "evidence_hash": "3ce6c584f7b6137d8588f2ca4c77a0f66818963b3cdca9e5634fbd826fa2d363"
+      },
+      {
+        "receipt_id": "RCP-MISS-M_MISS",
+        "receipt_kind": "missing_document_slip",
+        "title": "缺卷单回执（指定片段缺失，对赛暂不能产生结论）",
+        "season_id": "S4-EXCEPT",
+        "match_id": "M_MISS",
+        "fixture_id": "F_MISS",
+        "pair": [
+          "ma",
+          "mb"
+        ],
+        "missing_segments": [
+          {
+            "segment": "r2",
+            "reason": "指定行情片段缺失或无末价，无法结算"
+          }
+        ],
+        "data_errors": [],
+        "segment_tally": {
+          "wins_a": 1,
+          "wins_b": 0,
+          "tie_segments": 0,
+          "compared_segments": 1
+        },
+        "basis": "缺少本期事先指定的行情片段或末价，无法完成双方同片段结算；该对赛不产生约束，列入必办对赛未齐。",
+        "evidence_hash": "fcb3439acbe5a6d208b71e60e846aa280c4b47a2df5eaa25f007a94ea4cb7ad4"
+      },
+      {
+        "receipt_id": "RCP-UNPLAYED-S4-EXCEPT",
+        "receipt_kind": "unplayed_team_notice",
+        "title": "未上场队受理回执（在册但本期无已登记对赛）",
+        "season_id": "S4-EXCEPT",
+        "team_ids": [
+          "u1",
+          "u2"
+        ],
+        "basis": "队伍在赛季名册内但没有任何已登记且结算的对赛；不凭空产生先后约束，排名求解时作为可自由插入的完整名次成员处理。"
+      },
+      {
+        "receipt_id": "RCP-CYCLE-S4-EXCEPT",
+        "receipt_kind": "cycle_conflict_report",
+        "title": "约束成环冲突据（指出导致冲突的对赛）",
+        "season_id": "S4-EXCEPT",
+        "cycle_count": 1,
+        "cycles": [
+          {
+            "cycle_id": "CYCLE-001",
+            "teams": [
+              "ca",
+              "cb",
+              "cc",
+              "ca"
+            ],
+            "conflicting_matches": [
+              {
+                "edge_id": "EDGE-M_C1",
+                "match_id": "M_C1",
+                "fixture_id": "F_C1",
+                "pair": [
+                  "ca",
+                  "cb"
+                ],
+                "source_tally": {
+                  "wins_a": 2,
+                  "wins_b": 0,
+                  "tie_segments": 0,
+                  "compared_segments": 2
+                },
+                "evidence_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+              },
+              {
+                "edge_id": "EDGE-M_C2",
+                "match_id": "M_C2",
+                "fixture_id": "F_C2",
+                "pair": [
+                  "cb",
+                  "cc"
+                ],
+                "source_tally": {
+                  "wins_a": 2,
+                  "wins_b": 0,
+                  "tie_segments": 0,
+                  "compared_segments": 2
+                },
+                "evidence_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+              },
+              {
+                "edge_id": "EDGE-M_C3",
+                "match_id": "M_C3",
+                "fixture_id": "F_C3",
+                "pair": [
+                  "cc",
+                  "ca"
+                ],
+                "source_tally": {
+                  "wins_a": 2,
+                  "wins_b": 0,
+                  "tie_segments": 0,
+                  "compared_segments": 2
+                },
+                "evidence_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+              }
+            ]
+          }
+        ],
+        "basis": "有效约束构成有向环，不存在满足全部约束的完整名次表；相关对赛必须更正或补齐后才能任命。"
+      }
+    ],
+    "cycle_conflicts": [
+      {
+        "cycle_id": "CYCLE-001",
+        "teams": [
+          "ca",
+          "cb",
+          "cc",
+          "ca"
+        ],
+        "conflicting_matches": [
+          {
+            "edge_id": "EDGE-M_C1",
+            "match_id": "M_C1",
+            "fixture_id": "F_C1",
+            "pair": [
+              "ca",
+              "cb"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+          },
+          {
+            "edge_id": "EDGE-M_C2",
+            "match_id": "M_C2",
+            "fixture_id": "F_C2",
+            "pair": [
+              "cb",
+              "cc"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+          },
+          {
+            "edge_id": "EDGE-M_C3",
+            "match_id": "M_C3",
+            "fixture_id": "F_C3",
+            "pair": [
+              "cc",
+              "ca"
+            ],
+            "source_tally": {
+              "wins_a": 2,
+              "wins_b": 0,
+              "tie_segments": 0,
+              "compared_segments": 2
+            },
+            "evidence_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+          }
+        ]
+      }
+    ],
+    "period_complete": false,
+    "mandatory_fixture_status": {
+      "F_TIE": "SETTLED_TIE",
+      "F_MISS": "MISSING_DOCUMENT",
+      "F_C1": "SETTLED_WIN",
+      "F_C2": "SETTLED_WIN",
+      "F_C3": "SETTLED_WIN"
+    },
+    "ranking_analysis": {
+      "feasible": false,
+      "forced_ahead_count": 9,
+      "forced_ahead_pairs": [
+        [
+          "ca",
+          "cb"
+        ],
+        [
+          "ca",
+          "cc"
+        ],
+        [
+          "ca",
+          "ca"
+        ],
+        [
+          "cb",
+          "cc"
+        ],
+        [
+          "cb",
+          "ca"
+        ],
+        [
+          "cb",
+          "cb"
+        ],
+        [
+          "cc",
+          "ca"
+        ],
+        [
+          "cc",
+          "cb"
+        ],
+        [
+          "cc",
+          "cc"
+        ]
+      ],
+      "interchangeable_count": 33,
+      "interchangeable_pairs": [
+        [
+          "ta",
+          "tb"
+        ],
+        [
+          "ta",
+          "ma"
+        ],
+        [
+          "ta",
+          "mb"
+        ],
+        [
+          "ta",
+          "ca"
+        ],
+        [
+          "ta",
+          "cb"
+        ],
+        [
+          "ta",
+          "cc"
+        ],
+        [
+          "ta",
+          "u1"
+        ],
+        [
+          "ta",
+          "u2"
+        ],
+        [
+          "tb",
+          "ma"
+        ],
+        [
+          "tb",
+          "mb"
+        ],
+        [
+          "tb",
+          "ca"
+        ],
+        [
+          "tb",
+          "cb"
+        ],
+        [
+          "tb",
+          "cc"
+        ],
+        [
+          "tb",
+          "u1"
+        ],
+        [
+          "tb",
+          "u2"
+        ],
+        [
+          "ma",
+          "mb"
+        ],
+        [
+          "ma",
+          "ca"
+        ],
+        [
+          "ma",
+          "cb"
+        ],
+        [
+          "ma",
+          "cc"
+        ],
+        [
+          "ma",
+          "u1"
+        ],
+        [
+          "ma",
+          "u2"
+        ],
+        [
+          "mb",
+          "ca"
+        ],
+        [
+          "mb",
+          "cb"
+        ],
+        [
+          "mb",
+          "cc"
+        ],
+        [
+          "mb",
+          "u1"
+        ],
+        [
+          "mb",
+          "u2"
+        ],
+        [
+          "ca",
+          "u1"
+        ],
+        [
+          "ca",
+          "u2"
+        ],
+        [
+          "cb",
+          "u1"
+        ],
+        [
+          "cb",
+          "u2"
+        ],
+        [
+          "cc",
+          "u1"
+        ],
+        [
+          "cc",
+          "u2"
+        ],
+        [
+          "u1",
+          "u2"
+        ]
+      ],
+      "unplayed_teams": [
+        "u1",
+        "u2"
+      ]
+    },
+    "replay_instructions": "对每个 match_entry 用 sim_audit.settlement.settle_match(spec) 重算，比对 settlement_hash 与 segment_tally/verdict；再由全部 WIN 结算重建 constraints 比对；最后用 graph 模块求环与最小保证领先。"
+  },
+  "canonical_sha256": "7e98300af0fbe2014070bc286d89561ae314fbdfa14d700afdfe3ae029914f16",
+  "signature": "84b9026f12f020ea1be77f8065015f92c95af7d933079997023540ee10af5812",
+  "issued_at": "2026-12-01T16:00:00Z"
+}

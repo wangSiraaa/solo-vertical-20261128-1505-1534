@@ -1,0 +1,607 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "kind": "evaluation_certificate_pair",
+    "cert_id": "PAIR-S20-SEASON-jia-bing-v1",
+    "version": 1,
+    "season_id": "S20-SEASON",
+    "issuer": "模拟基金赛事台",
+    "issued_at": "2026-12-01T09:15:00Z",
+    "delivery": "single-pair signed JSON voucher carrying only necessary matches and proofs",
+    "request": {
+      "request_id": "REQ-S20-R1",
+      "challenger": "jia",
+      "incumbent": "bing"
+    },
+    "roster": [
+      {
+        "team_id": "jia",
+        "name": "甲"
+      },
+      {
+        "team_id": "yi",
+        "name": "乙"
+      },
+      {
+        "team_id": "bing",
+        "name": "丙"
+      },
+      {
+        "team_id": "ding",
+        "name": "丁"
+      },
+      {
+        "team_id": "wu",
+        "name": "戊"
+      },
+      {
+        "team_id": "t06",
+        "name": "队06"
+      },
+      {
+        "team_id": "t07",
+        "name": "队07"
+      },
+      {
+        "team_id": "t08",
+        "name": "队08"
+      },
+      {
+        "team_id": "t09",
+        "name": "队09"
+      },
+      {
+        "team_id": "t10",
+        "name": "队10"
+      },
+      {
+        "team_id": "t11",
+        "name": "队11"
+      },
+      {
+        "team_id": "t12",
+        "name": "队12"
+      },
+      {
+        "team_id": "t13",
+        "name": "队13"
+      },
+      {
+        "team_id": "t14",
+        "name": "队14"
+      },
+      {
+        "team_id": "t15",
+        "name": "队15"
+      },
+      {
+        "team_id": "t16",
+        "name": "队16"
+      },
+      {
+        "team_id": "t17",
+        "name": "队17"
+      },
+      {
+        "team_id": "t18",
+        "name": "队18"
+      },
+      {
+        "team_id": "t19",
+        "name": "队19"
+      },
+      {
+        "team_id": "t20",
+        "name": "队20"
+      }
+    ],
+    "constraints": [
+      {
+        "edge_id": "EDGE-M20_1",
+        "match_id": "M20_1",
+        "fixture_id": "F20-1",
+        "season_id": "S20-SEASON",
+        "winner": "jia",
+        "loser": "bing",
+        "source_tally": {
+          "wins_a": 2,
+          "wins_b": 1,
+          "tie_segments": 0,
+          "compared_segments": 3
+        },
+        "source_verdict": "WIN_A",
+        "evidence_hash": "15f91228426dadfe25606af690165f44111ed9a167baac4b40773355b2071573",
+        "source": "segment_by_segment_net_return"
+      }
+    ],
+    "match_entries": [
+      {
+        "spec": {
+          "match_id": "M20_1",
+          "fixture_id": "F20-1",
+          "season_id": "S20-SEASON",
+          "pair": [
+            "jia",
+            "bing"
+          ],
+          "fee_rate": "0.0005",
+          "fixed_fee": "0",
+          "end_price": "105",
+          "required_segments": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "registered_at": "2026-11-28T09:00:00Z",
+          "settled_at": "2026-11-30T18:00:00Z",
+          "segments": {
+            "g1": {
+              "end_price": "102"
+            },
+            "g2": {
+              "end_price": "99"
+            },
+            "g3": {
+              "end_price": "105"
+            }
+          },
+          "fills": [
+            {
+              "seq": 1,
+              "segment": "g1",
+              "team": "jia",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 2,
+              "segment": "g1",
+              "team": "bing",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "101"
+            },
+            {
+              "seq": 3,
+              "segment": "g2",
+              "team": "jia",
+              "side": "SELL",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 4,
+              "segment": "g2",
+              "team": "bing",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            },
+            {
+              "seq": 5,
+              "segment": "g3",
+              "team": "jia",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "104"
+            },
+            {
+              "seq": 6,
+              "segment": "g3",
+              "team": "bing",
+              "side": "BUY",
+              "qty": "1000",
+              "price": "100"
+            }
+          ]
+        },
+        "settlement": {
+          "match_id": "M20_1",
+          "fixture_id": "F20-1",
+          "season_id": "S20-SEASON",
+          "pair": [
+            "jia",
+            "bing"
+          ],
+          "registered_at": "2026-11-28T09:00:00Z",
+          "settled_at": "2026-11-30T18:00:00Z",
+          "fee_rate": "0.0005",
+          "end_price": "105",
+          "required_segments": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "missing_segments": [],
+          "data_errors": [],
+          "match_settlement": {
+            "jia": {
+              "team": "jia",
+              "fills": [
+                {
+                  "seq": 1,
+                  "segment": "g1",
+                  "team": "jia",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 3,
+                  "segment": "g2",
+                  "team": "jia",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 5,
+                  "segment": "g3",
+                  "team": "jia",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "104"
+                }
+              ],
+              "fill_count": 3,
+              "paper_fees": "152.0000",
+              "open_qty_before_terminal_close": "1000",
+              "open_avg_cost": "104",
+              "terminal_price": "105",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "1000",
+                "price": "105",
+                "fee": "0",
+                "realized_on_fill": "1000",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "1000",
+              "total_fees": "152.0000",
+              "net_pnl_after_fees": "848.0000",
+              "net_return_on_capital": "0.000848",
+              "final_qty": "0"
+            },
+            "bing": {
+              "team": "bing",
+              "fills": [
+                {
+                  "seq": 2,
+                  "segment": "g1",
+                  "team": "bing",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "101"
+                },
+                {
+                  "seq": 4,
+                  "segment": "g2",
+                  "team": "bing",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                },
+                {
+                  "seq": 6,
+                  "segment": "g3",
+                  "team": "bing",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "100"
+                }
+              ],
+              "fill_count": 3,
+              "paper_fees": "150.5000",
+              "open_qty_before_terminal_close": "3000",
+              "open_avg_cost": "100.3333333333333333333333333333333333333",
+              "terminal_price": "105",
+              "terminal_close_event": {
+                "label": "match_terminal_close_at_agreed_end_price",
+                "side": "SELL",
+                "qty": "3000",
+                "price": "105",
+                "fee": "0",
+                "realized_on_fill": "14000.00000000000000000000000000000000010",
+                "qty_after": "0",
+                "avg_cost_after": "0"
+              },
+              "realized_trading_pnl": "14000.00000000000000000000000000000000010",
+              "total_fees": "150.5000",
+              "net_pnl_after_fees": "13849.5000",
+              "net_return_on_capital": "0.0138495",
+              "final_qty": "0"
+            }
+          },
+          "segment_comparison": [
+            {
+              "segment": "g1",
+              "team_a": "jia",
+              "team_b": "bing",
+              "team_a_net_return": "0.00195",
+              "team_b_net_return": "0.0009495",
+              "team_a_net_pnl": "1950.0000",
+              "team_b_net_pnl": "949.5000",
+              "segment_winner": "WIN_A",
+              "winner_team": "jia",
+              "detail_a": {
+                "team": "jia",
+                "segment": "g1",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 1,
+                    "segment": "g1",
+                    "team": "jia",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_g1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "2000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "1950.0000",
+                "net_return": "0.00195",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "bing",
+                "segment": "g1",
+                "segment_end_price": "102",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 2,
+                    "segment": "g1",
+                    "team": "bing",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "101"
+                  }
+                ],
+                "fees": "50.5000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_g1_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "102",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "949.5000",
+                "net_return": "0.0009495",
+                "settled": true
+              }
+            },
+            {
+              "segment": "g2",
+              "team_a": "jia",
+              "team_b": "bing",
+              "team_a_net_return": "0.00095",
+              "team_b_net_return": "-0.00105",
+              "team_a_net_pnl": "950.0000",
+              "team_b_net_pnl": "-1050.0000",
+              "segment_winner": "WIN_A",
+              "winner_team": "jia",
+              "detail_a": {
+                "team": "jia",
+                "segment": "g2",
+                "segment_end_price": "99",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 3,
+                    "segment": "g2",
+                    "team": "jia",
+                    "side": "SELL",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "-1000",
+                "segment_close_event": {
+                  "label": "segment_g2_settlement_close",
+                  "side": "BUY",
+                  "qty": "1000",
+                  "price": "99",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "950.0000",
+                "net_return": "0.00095",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "bing",
+                "segment": "g2",
+                "segment_end_price": "99",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 4,
+                    "segment": "g2",
+                    "team": "bing",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_g2_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "99",
+                  "fee": "0",
+                  "realized_on_fill": "-1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "-1050.0000",
+                "net_return": "-0.00105",
+                "settled": true
+              }
+            },
+            {
+              "segment": "g3",
+              "team_a": "jia",
+              "team_b": "bing",
+              "team_a_net_return": "0.000948",
+              "team_b_net_return": "0.00495",
+              "team_a_net_pnl": "948.0000",
+              "team_b_net_pnl": "4950.0000",
+              "segment_winner": "WIN_B",
+              "winner_team": "bing",
+              "detail_a": {
+                "team": "jia",
+                "segment": "g3",
+                "segment_end_price": "105",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 5,
+                    "segment": "g3",
+                    "team": "jia",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "104"
+                  }
+                ],
+                "fees": "52.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_g3_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "105",
+                  "fee": "0",
+                  "realized_on_fill": "1000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "948.0000",
+                "net_return": "0.000948",
+                "settled": true
+              },
+              "detail_b": {
+                "team": "bing",
+                "segment": "g3",
+                "segment_end_price": "105",
+                "fill_count": 1,
+                "fills": [
+                  {
+                    "seq": 6,
+                    "segment": "g3",
+                    "team": "bing",
+                    "side": "BUY",
+                    "qty": "1000",
+                    "price": "100"
+                  }
+                ],
+                "fees": "50.0000",
+                "open_qty_before_segment_close": "1000",
+                "segment_close_event": {
+                  "label": "segment_g3_settlement_close",
+                  "side": "SELL",
+                  "qty": "1000",
+                  "price": "105",
+                  "fee": "0",
+                  "realized_on_fill": "5000",
+                  "qty_after": "0",
+                  "avg_cost_after": "0"
+                },
+                "net_pnl": "4950.0000",
+                "net_return": "0.00495",
+                "settled": true
+              }
+            }
+          ],
+          "segment_tally": {
+            "wins_a": 2,
+            "wins_b": 1,
+            "tie_segments": 0,
+            "compared_segments": 3
+          },
+          "verdict": "WIN_A",
+          "winner": "jia",
+          "loser": "bing",
+          "conclusive": true,
+          "settlement_hash": "15f91228426dadfe25606af690165f44111ed9a167baac4b40773355b2071573"
+        }
+      }
+    ],
+    "receipts": [],
+    "sufficiency": {
+      "method": "weak_component_closure_of_pair",
+      "included_edge_ids": [
+        "EDGE-M20_1"
+      ],
+      "included_match_ids": [
+        "M20_1"
+      ],
+      "full_edge_count": 2,
+      "subset_guaranteed_lead": 1,
+      "full_guaranteed_lead": 1,
+      "guarantee_preserved": true,
+      "canonical_witness_identical_on_subset": true,
+      "full_cycle_count": 0
+    },
+    "desk_result": {
+      "guaranteed_lead": 1,
+      "witness_order": [
+        "jia",
+        "bing",
+        "yi",
+        "ding",
+        "wu",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12",
+        "t13",
+        "t14",
+        "t15",
+        "t16",
+        "t17",
+        "t18",
+        "t19",
+        "t20"
+      ]
+    },
+    "source_full_cert_id": "CERT-S20-FULL-v1",
+    "replay_instructions": "重算内嵌对局结算并核验约束来源；在本凭单约束上独立求 min pos(incumbent)-pos(challenger)，须等于 desk_result.guaranteed_lead，并核验 desk_result.witness_order 为合法完整名次。",
+    "relevant_cycle_conflicts": [],
+    "period_blockers": {
+      "missing_fixtures": [],
+      "cycle_count": 0
+    }
+  },
+  "canonical_sha256": "6d117098b0ea6feaa66ac67dc7e6fb2f183fed55c23b71c96a01f45a5f1c19ec",
+  "signature": "f938a69381e4230a44e6797eb69489ef241fb0771f0d5690122e688e4fd80f3c",
+  "issued_at": "2026-12-01T09:15:00Z"
+}

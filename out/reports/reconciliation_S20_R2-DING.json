@@ -1,0 +1,66 @@
+{
+  "request_id": "REQ-S20-R2",
+  "full_route_decision": "DEC-S20-R2-DING-FULL-OFFLINE",
+  "pair_route_decision": "DEC-S20-R2-DING-PAIR",
+  "checks": {
+    "same_terms": true,
+    "same_guaranteed_lead": true,
+    "same_witness_order": true,
+    "same_verdict": true,
+    "both_witnesses_legal": true,
+    "reconciled": true
+  },
+  "full": {
+    "verdict": "RETAIN_INCUMBENT",
+    "guaranteed_lead": -18,
+    "witness_order": [
+      "jia",
+      "bing",
+      "yi",
+      "wu",
+      "t06",
+      "t07",
+      "t08",
+      "t09",
+      "t10",
+      "t11",
+      "t12",
+      "t13",
+      "t14",
+      "t15",
+      "t16",
+      "t17",
+      "t18",
+      "t19",
+      "t20",
+      "ding"
+    ]
+  },
+  "pair": {
+    "verdict": "RETAIN_INCUMBENT",
+    "guaranteed_lead": -18,
+    "witness_order": [
+      "jia",
+      "bing",
+      "yi",
+      "wu",
+      "t06",
+      "t07",
+      "t08",
+      "t09",
+      "t10",
+      "t11",
+      "t12",
+      "t13",
+      "t14",
+      "t15",
+      "t16",
+      "t17",
+      "t18",
+      "t19",
+      "t20",
+      "ding"
+    ]
+  },
+  "timeline_note": "第二案（挑战者改为从未办过的丁）：暂停期由已持整份全季签证离线出结论；恢复齐件后赛事台补发丁-丙单发证；两路保障名次与见证完全相同。"
+}

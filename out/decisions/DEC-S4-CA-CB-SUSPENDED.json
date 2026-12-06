@@ -1,0 +1,126 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_decision",
+    "decision_id": "DEC-S4-CA-CB-SUSPENDED",
+    "request_id": "REQ-S4-01",
+    "season_id": "S4-EXCEPT",
+    "route": "full_certificate",
+    "decided_at": "2026-12-01T16:20:00Z",
+    "terms_ref": {
+      "terms_id": "TERMS-S4-CA-CB-K1",
+      "version": 1,
+      "incumbent": "cb",
+      "challenger": "ca",
+      "min_lead": 1,
+      "terms_hash": "95d9aa83288b3770394a39e18952fea85556110ec9b2252b0b59cee46a665f1d",
+      "terms_signature": "b389989c54c419bd4af05211dc88c7ef3d046383f806ce25a6eb1e78d1e3fd6b",
+      "terms_seal_id": "committee-main"
+    },
+    "evaluation_ref": {
+      "cert_kind": "evaluation_certificate_full",
+      "cert_id": "CERT-S4-EXCEPT-v1",
+      "cert_hash": "7e98300af0fbe2014070bc286d89561ae314fbdfa14d700afdfe3ae029914f16",
+      "cert_canonical_sha256": "7e98300af0fbe2014070bc286d89561ae314fbdfa14d700afdfe3ae029914f16",
+      "cert_signature": "84b9026f12f020ea1be77f8065015f92c95af7d933079997023540ee10af5812",
+      "cert_seal_id": "desk-main"
+    },
+    "evaluation": {
+      "handover_authorized": false,
+      "verdict": "SUSPEND_CYCLE",
+      "guaranteed_lead": null,
+      "required_lead": 1,
+      "witness_order": null,
+      "witness_check": null,
+      "blockers": [
+        "cycle",
+        "missing_fixtures"
+      ],
+      "reasons": [
+        "有效约束成环 1 个，不存在满足全部约束的完整名次表；暂缓任命，冲突对赛见 cycle_conflicts。",
+        "本期必办对赛未收齐 1 场（缺卷/未结算）；暂缓任命：[{'fixture_id': 'F_MISS', 'status': 'MISSING_DOCUMENT'}]"
+      ],
+      "replay": {
+        "signature_ok": true,
+        "signature_reason": "ok",
+        "settlements_replayed": 5,
+        "settlement_failures": [],
+        "constraint_mismatches": [],
+        "graph_errors": [],
+        "replay_ok": true
+      },
+      "cycle_conflicts": [
+        {
+          "cycle_id": "CYCLE-001",
+          "teams": [
+            "ca",
+            "cb",
+            "cc",
+            "ca"
+          ],
+          "conflicting_matches": [
+            {
+              "edge_id": "EDGE-M_C1",
+              "match_id": "M_C1",
+              "fixture_id": "F_C1",
+              "pair": [
+                "ca",
+                "cb"
+              ],
+              "source_tally": {
+                "wins_a": 2,
+                "wins_b": 0,
+                "tie_segments": 0,
+                "compared_segments": 2
+              },
+              "evidence_hash": "d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e"
+            },
+            {
+              "edge_id": "EDGE-M_C2",
+              "match_id": "M_C2",
+              "fixture_id": "F_C2",
+              "pair": [
+                "cb",
+                "cc"
+              ],
+              "source_tally": {
+                "wins_a": 2,
+                "wins_b": 0,
+                "tie_segments": 0,
+                "compared_segments": 2
+              },
+              "evidence_hash": "f4828af958468048b73241ea069d18b5e2b62b36652e63796a8381db793a70c9"
+            },
+            {
+              "edge_id": "EDGE-M_C3",
+              "match_id": "M_C3",
+              "fixture_id": "F_C3",
+              "pair": [
+                "cc",
+                "ca"
+              ],
+              "source_tally": {
+                "wins_a": 2,
+                "wins_b": 0,
+                "tie_segments": 0,
+                "compared_segments": 2
+              },
+              "evidence_hash": "87345d574c2be8045a00aed8fc64c30189ea5126dae664c5fec5b12150ac1b6b"
+            }
+          ]
+        }
+      ],
+      "missing_fixtures": [
+        {
+          "fixture_id": "F_MISS",
+          "status": "MISSING_DOCUMENT"
+        }
+      ]
+    }
+  },
+  "canonical_sha256": "5f6807223593c5b79245059aded35ec6ff8cb7940ad983512bdba89d2d0d56ea",
+  "signature": "1928756fcdbb70d6fabdde5a54d1d00617c6c23d63462806c27d96b03a63132e",
+  "issued_at": "2026-12-01T16:20:00Z"
+}

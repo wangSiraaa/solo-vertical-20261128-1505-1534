@@ -1,0 +1,35 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "receipt_id": "RCP-MISS-M_MISS",
+    "receipt_kind": "missing_document_slip",
+    "title": "缺卷单回执（指定片段缺失，对赛暂不能产生结论）",
+    "season_id": "S4-EXCEPT",
+    "match_id": "M_MISS",
+    "fixture_id": "F_MISS",
+    "pair": [
+      "ma",
+      "mb"
+    ],
+    "missing_segments": [
+      {
+        "segment": "r2",
+        "reason": "指定行情片段缺失或无末价，无法结算"
+      }
+    ],
+    "data_errors": [],
+    "segment_tally": {
+      "wins_a": 1,
+      "wins_b": 0,
+      "tie_segments": 0,
+      "compared_segments": 1
+    },
+    "basis": "缺少本期事先指定的行情片段或末价，无法完成双方同片段结算；该对赛不产生约束，列入必办对赛未齐。",
+    "evidence_hash": "fcb3439acbe5a6d208b71e60e846aa280c4b47a2df5eaa25f007a94ea4cb7ad4"
+  },
+  "canonical_sha256": "e31bc91513fbbe686ae01178a6f4bbfe5cabe25ea3aa03ce31c468ca5a3d07cb",
+  "signature": "a4fca26584a2e8b934cb4d30010544d5df35e49f690604d9adeb59dff847fcb3",
+  "issued_at": "2026-12-01T16:00:00Z"
+}
