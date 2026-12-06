@@ -1,0 +1,25 @@
+{
+  "import_kind": "work_record",
+  "import_event": "post_seal_new_acceptance_2184",
+  "work_record": {
+    "work_record_id": "WR-DRN-ALT-01",
+    "item_code": "DRN",
+    "detail_id": "DRN-ALT",
+    "proposal_id": "P-LNW",
+    "payee_no": "PAYEE-001",
+    "received_qty": 135,
+    "unit": "米",
+    "unit_price": 30,
+    "amount": 4050,
+    "price_basis": "替代明细公示单价 30 CU/米；135 米 x 30 = 4050，不超 DRN 原额度 4200",
+    "measured_at": "2026-12-02T15:30:00+08:00",
+    "acceptance": {
+      "acceptance_id": "ACC-DRN-ALT-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-03T11:00:00+08:00",
+      "acceptance_deadline": "2026-12-10T23:59:59+08:00",
+      "inspector": "街坊联合会验收组（虚构）",
+      "note": "替代明细现场实收 135 米，验收合格且在时限内；满足 PUB-DRN-SPEC-A/B"
+    }
+  }
+}

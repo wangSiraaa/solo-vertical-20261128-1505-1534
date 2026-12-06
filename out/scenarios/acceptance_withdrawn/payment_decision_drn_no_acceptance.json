@@ -1,0 +1,36 @@
+{
+  "request_id": "PR-001",
+  "decision": "REJECTED",
+  "reason_codes": [
+    "ACCEPTANCE_NOT_QUALIFIED"
+  ],
+  "reasons": [
+    "acceptance status is 'withdrawn' (need 'accepted'); acceptance_id=ACC-DRN-L-01"
+  ],
+  "checks": {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+    "proposal": "P-LNW@rev-1",
+    "payee_match": true,
+    "acceptance": {
+      "ok": false,
+      "detail": [
+        "acceptance status is 'withdrawn' (need 'accepted'); acceptance_id=ACC-DRN-L-01"
+      ]
+    },
+    "workload": {
+      "received_qty": 140,
+      "unit": "米",
+      "unit_price": 30,
+      "amount": 4200,
+      "problems": []
+    },
+    "budget_line": {
+      "item_code": "DRN",
+      "detail_id": "DRN-L",
+      "approved_quota": 4200,
+      "consumed_before": 0,
+      "remaining": 4200
+    }
+  },
+  "payable_amount": 0
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "minus_V11",
+    "request_id": "PR-001",
+    "decision": "REJECTED",
+    "reason_codes": [
+      "NO_AUTHORIZATION"
+    ],
+    "same_application": true
+  }
+]
