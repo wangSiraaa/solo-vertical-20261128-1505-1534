@@ -1,0 +1,104 @@
+{
+  "desk_id": "CONVERSION-DESK",
+  "new_no_prefix": "NV-RW",
+  "seq": 1,
+  "conversion_seq": 1,
+  "donations": [
+    {
+      "donation_id": "D-ELDER",
+      "name": "敬老餐专项捐助",
+      "scope": "ELDER",
+      "note": ""
+    },
+    {
+      "donation_id": "D-ALL",
+      "name": "社区通用餐捐助",
+      "scope": "ALL",
+      "note": ""
+    }
+  ],
+  "old_vouchers": [
+    {
+      "old_no": "OLD-R1",
+      "holder_id": "H-LI",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": ""
+    },
+    {
+      "old_no": "OLD-R2",
+      "holder_id": "H-LI",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": ""
+    }
+  ],
+  "used_old_nos": [
+    "OLD-R1",
+    "OLD-R2"
+  ],
+  "confirmations": [
+    {
+      "confirmation_id": "C-RW-01",
+      "old_nos": [
+        "OLD-R1",
+        "OLD-R2"
+      ],
+      "holder_id": "H-LI",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": ""
+    }
+  ],
+  "conversions": [
+    {
+      "conversion_id": "CV-0001",
+      "confirmation_id": "C-RW-01",
+      "new_no": "NV-RW-0001",
+      "holder_id": "H-LI",
+      "old_nos": [
+        "OLD-R1",
+        "OLD-R2"
+      ],
+      "donation_ids": [
+        "D-ELDER",
+        "D-ALL"
+      ],
+      "scopes": [
+        "ELDER",
+        "ALL"
+      ],
+      "at": "2026-12-02T12:00:00+08:00"
+    }
+  ],
+  "new_vouchers": [
+    {
+      "new_no": "NV-RW-0001",
+      "holder_id": "H-LI",
+      "conversion_id": "CV-0001",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "new_voucher",
+      "parent_no": null,
+      "state": "issued",
+      "reissue_children": [],
+      "note": "",
+      "lots": [
+        {
+          "lot_id": "NV-RW-0001#P1",
+          "seq": 1,
+          "source_old_no": "OLD-R1",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": false
+        },
+        {
+          "lot_id": "NV-RW-0001#P2",
+          "seq": 2,
+          "source_old_no": "OLD-R2",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "consumed": false
+        }
+      ]
+    }
+  ]
+}
