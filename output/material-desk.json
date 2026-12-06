@@ -1,0 +1,256 @@
+{
+  "package_id": "CLAY-MOLD-EXERCISE-2186",
+  "common_datums": [
+    {
+      "id": "DATUM-PHYS-0",
+      "name": "同一物理格网基准（左下原点，10mm/格）",
+      "origin_cell": [
+        0,
+        0
+      ],
+      "cell_mm": 10
+    }
+  ],
+  "usable_layers": [
+    {
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "layer_id": "L-BASE",
+      "role": "bottom",
+      "drawing_id": "D-BASE-NORMAL",
+      "drawing_name": "底坯图样",
+      "version": "N-2026.11-final",
+      "author": "陶模社·底坯组",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "layer_id": "L-TOP",
+      "role": "surface",
+      "drawing_id": "D-TOP-LEGAL",
+      "drawing_name": "面层图样",
+      "version": "TOP-N-origin-2",
+      "author": "林砚（面层作者）",
+      "transform": [
+        2,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-TOP-ALT",
+      "layer_id": "L-BASE-ALT",
+      "role": "bottom",
+      "drawing_id": "D-BASE-ALT",
+      "drawing_name": "底坯图样",
+      "version": "ALT-LEFT-1",
+      "author": "陶模社·西坊",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-TOP-ALT",
+      "layer_id": "L-TOP-ALT",
+      "role": "surface",
+      "drawing_id": "D-TOP-ALT",
+      "drawing_name": "面层图样",
+      "version": "TOP-ALT-left-origin",
+      "author": "周渠（另一版作者）",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-MISSING-DEP",
+      "layer_id": "L-BASE-M",
+      "role": "bottom",
+      "drawing_id": "D-BASE-NORMAL",
+      "drawing_name": "底坯图样",
+      "version": "N-2026.11-final",
+      "author": "陶模社·底坯组",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-MISSING-DEP",
+      "layer_id": "L-IND",
+      "role": "independent",
+      "drawing_id": "D-STANDALONE-01",
+      "drawing_name": "独立配图画样",
+      "version": "IND-01-summary-only",
+      "author": "独立作者·岑",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": false,
+      "blocking_reasons": [
+        "原图未实收或文件指纹不符"
+      ]
+    },
+    {
+      "build_id": "BUILD-A-INSET",
+      "layer_id": "L-A-BASE",
+      "role": "bottom",
+      "drawing_id": "D-A-BASE",
+      "drawing_name": "甲单底坯",
+      "version": "A-BASE-1",
+      "author": "陶模社·甲单组",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-A-INSET",
+      "layer_id": "L-A-INSERT",
+      "role": "replaceable_inset",
+      "drawing_id": "D-A-INSERT",
+      "drawing_name": "甲单独立嵌片",
+      "version": "A-INSERT-v1",
+      "author": "作者·甲纹样（苏）",
+      "transform": [
+        1,
+        1
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-B-STACK",
+      "layer_id": "L-B1",
+      "role": "lower_stack",
+      "drawing_id": "D-B-LAYER-1",
+      "drawing_name": "乙双层·下层",
+      "version": "B-L1-1",
+      "author": "陶模社·乙单组",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    },
+    {
+      "build_id": "BUILD-B-STACK",
+      "layer_id": "L-B2",
+      "role": "upper_stack",
+      "drawing_id": "D-B-LAYER-2",
+      "drawing_name": "乙双层·上层",
+      "version": "B-L2-1",
+      "author": "乙客户授权叠层",
+      "transform": [
+        0,
+        0
+      ],
+      "usable": true,
+      "blocking_reasons": []
+    }
+  ],
+  "reworkable_regions": [
+    {
+      "source": "build_author_redo",
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "drawing_id": "D-BASE-NORMAL",
+      "block_id": "BASE-FLANGE",
+      "rect": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "note": "构建登记中作者准许重做的区域"
+    },
+    {
+      "source": "build_author_redo",
+      "build_id": "BUILD-NORMAL-LEGAL",
+      "drawing_id": "D-TOP-LEGAL",
+      "block_id": "TOP-NOTCH",
+      "rect": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "note": "构建登记中作者准许重做的区域"
+    },
+    {
+      "source": "build_author_redo",
+      "build_id": "BUILD-A-INSET",
+      "drawing_id": "D-A-INSERT",
+      "block_id": "BLK-A-PATTERN",
+      "rect": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "note": "构建登记中作者准许重做的区域"
+    },
+    {
+      "source": "approved_revision",
+      "revision_id": "REV-A-01",
+      "order_id": "ORD-A",
+      "build_id": "BUILD-A-INSET",
+      "drawing_id": "D-A-INSERT",
+      "block_id": "BLK-A-PATTERN",
+      "rect": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "old_pattern": "团云纹",
+      "new_pattern": "回字纹",
+      "note": "作者刚批准改独立嵌片的局部纹样；嵌片可复刻且保留更换能力。"
+    }
+  ],
+  "protected_old_finished": [
+    {
+      "id": "OLD-FIN-LOCKED-01",
+      "name": "不能再切的旧成品",
+      "outer_rect": [
+        0,
+        0,
+        8,
+        6
+      ],
+      "locked_outer_edge": true,
+      "reworkable": false,
+      "cuttable": false,
+      "note": "锁定外缘已归档；新材料只能围绕/保护它，不能再切。"
+    }
+  ],
+  "whole_blank_slots": [
+    {
+      "id": "SLOT-WHOLE-01",
+      "name": "开窑前最后一次整坯加工时段",
+      "kind": "whole_blank_processing",
+      "available": true,
+      "used_by": null
+    }
+  ],
+  "audit": {
+    "fingerprints_ok": true,
+    "complete": false,
+    "error_count": 1
+  }
+}

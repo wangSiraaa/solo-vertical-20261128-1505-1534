@@ -1,0 +1,216 @@
+{
+  "order_id": "ORD-MISSING",
+  "customer": "南窑·独立配图订单",
+  "build_id": "BUILD-MISSING-DEP",
+  "build_name": "依赖未到独立图样的构建",
+  "status": "blocked",
+  "checks": [
+    {
+      "code": "ORIGINAL_NOT_RECEIVED",
+      "severity": "error",
+      "message": "层 L-IND 依赖的原图 D-STANDALONE-01 未到",
+      "details": {
+        "drawing_id": "D-STANDALONE-01",
+        "layer_id": "L-IND"
+      }
+    },
+    {
+      "code": "LOCKED_OUTER_EDGE_PRESERVED",
+      "severity": "info",
+      "message": "锁定外缘 BASE-BODY 保留在同一物理基准",
+      "details": {
+        "feature_id": "BASE-BODY",
+        "rect": [
+          0,
+          0,
+          8,
+          6
+        ]
+      }
+    },
+    {
+      "code": "OVERLAP_AUTHORIZED",
+      "severity": "info",
+      "message": "叠接区域 OV-IND 已按登记授权处理",
+      "details": {
+        "overlap_id": "OV-IND",
+        "region_rect": [
+          0,
+          0,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "code": "CLAY_MATERIAL_READY",
+      "severity": "info",
+      "message": "坯料 CLAY-COMMON-12 齐备，估算耗料 44800.0mm³（44.80cm³）",
+      "details": {
+        "clay_batch_id": "CLAY-COMMON-12",
+        "usage_mm3": 44800.0
+      }
+    },
+    {
+      "code": "MOLD_HEAD_READY",
+      "severity": "info",
+      "message": "模头 HEAD-GRID-12 额定坯厚 12mm，满足约定 12mm",
+      "details": {
+        "mold_head_id": "HEAD-GRID-12"
+      }
+    }
+  ],
+  "geometry": {
+    "grid": {
+      "cols": 8,
+      "rows": 6,
+      "cell_mm": 10
+    },
+    "base_datum_id": "DATUM-PHYS-0",
+    "layers": [
+      {
+        "layer_id": "L-BASE-M",
+        "drawing_id": "D-BASE-NORMAL",
+        "drawing_name": "底坯图样",
+        "version": "N-2026.11-final",
+        "author": "陶模社·底坯组",
+        "role": "bottom",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 8,
+        "override": false,
+        "expected_drawing_id": null,
+        "features": [
+          {
+            "id": "BASE-BODY",
+            "label": "锁定外缘底坯",
+            "type": "body",
+            "rect": [
+              0,
+              0,
+              8,
+              6
+            ],
+            "locked_outer": true,
+            "material": true,
+            "source_block_id": "BASE-BODY",
+            "layer_id": "L-BASE-M",
+            "drawing_id": "D-BASE-NORMAL",
+            "transform": [
+              0,
+              0
+            ],
+            "revised": false
+          },
+          {
+            "id": "BASE-FLANGE",
+            "label": "两格宽凸缘",
+            "type": "flange",
+            "rect": [
+              2,
+              0,
+              2,
+              1
+            ],
+            "material": true,
+            "source_block_id": "BASE-FLANGE",
+            "layer_id": "L-BASE-M",
+            "drawing_id": "D-BASE-NORMAL",
+            "transform": [
+              0,
+              0
+            ],
+            "revised": false
+          }
+        ]
+      },
+      {
+        "layer_id": "L-IND",
+        "drawing_id": "D-STANDALONE-01",
+        "drawing_name": "独立配图画样",
+        "version": "IND-01-summary-only",
+        "author": "独立作者·岑",
+        "role": "independent",
+        "transform": [
+          0,
+          0
+        ],
+        "thickness_mm": 4,
+        "override": false,
+        "expected_drawing_id": null,
+        "features": [
+          {
+            "id": "STANDALONE-MOTIF",
+            "label": "独立图样块",
+            "type": "independent_motif",
+            "rect": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "material": true,
+            "source_block_id": "STANDALONE-MOTIF",
+            "layer_id": "L-IND",
+            "drawing_id": "D-STANDALONE-01",
+            "transform": [
+              0,
+              0
+            ],
+            "revised": false
+          }
+        ]
+      }
+    ]
+  },
+  "alignment": [],
+  "layer_material": [
+    {
+      "layer_id": "L-BASE-M",
+      "drawing_id": "D-BASE-NORMAL",
+      "occupied_cells": 48,
+      "thickness_mm": 8,
+      "volume_mm3": 38400.0
+    },
+    {
+      "layer_id": "L-IND",
+      "drawing_id": "D-STANDALONE-01",
+      "occupied_cells": 16,
+      "thickness_mm": 4,
+      "volume_mm3": 6400.0
+    }
+  ],
+  "material_usage_mm3": 44800.0,
+  "material_usage_cm3": 44.8,
+  "clay_batch": {
+    "id": "CLAY-COMMON-12",
+    "name": "通用12mm约定坯料",
+    "thickness_mm": 12,
+    "available_volume_mm3": 300000,
+    "usable": true
+  },
+  "mold_head": {
+    "id": "HEAD-GRID-12",
+    "name": "12mm约定格形模头",
+    "rated_blank_thickness_mm": 12,
+    "compatible_grids": [
+      "8x6",
+      "6x6"
+    ],
+    "available": true
+  },
+  "slot": null,
+  "rework": {
+    "tasks": [],
+    "changed_block_ids": [],
+    "reusable_block_ids": [
+      "BASE-BODY",
+      "BASE-FLANGE",
+      "STANDALONE-MOTIF"
+    ],
+    "incremental_clay_mm3": 0
+  },
+  "overrides": {}
+}

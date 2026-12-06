@@ -1,0 +1,3 @@
+[clay-mold-server] "GET / HTTP/1.1" 200 -
+[clay-mold-server] "POST /api/intake HTTP/1.1" 200 -
+[clay-mold-server] "GET /artifacts/intake/intake-NEW-CUST-WEB-01.html HTTP/1.1" 200 -
