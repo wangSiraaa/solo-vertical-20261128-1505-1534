@@ -1,0 +1,19 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "receipt_id": "RCP-PAIRQ-S20-SEASON",
+    "receipt_kind": "pair_voucher_queued",
+    "title": "单发评比证请求待签回执（新的一对须等赛事台签证）",
+    "season_id": "REQ-S20-R2",
+    "request_id": "S20-SEASON",
+    "challenger": "ding",
+    "incumbent": "bing",
+    "reason": "赛事台暂停计算；新的一对须等签证",
+    "basis": "赛事台暂停计算或服务不可用期间，单发评比证不能签发；请求留档，恢复并齐件后按同一求解器出证。"
+  },
+  "canonical_sha256": "1d136da7e05aec04e79c86b512781d08946e32bca509fdbe17a4dd59912a20ee",
+  "signature": "5c1fed956efa3894ca14c4b1e5fba9337407efe809f828ac6d54057fee96381c",
+  "issued_at": "2026-12-01T10:15:00Z"
+}
