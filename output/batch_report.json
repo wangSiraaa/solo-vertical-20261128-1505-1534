@@ -1,0 +1,4709 @@
+{
+  "title": "一百张旧券换面额 · 公益店受理清单",
+  "source_file": "/workspace/data/old_vouchers_100.json",
+  "clock": "2026-12-02T12:00:00+08:00",
+  "旧券总数": 100,
+  "确认记录数": 50,
+  "转换后新券数": 50,
+  "已用旧号数": 100,
+  "未用旧券数": 0,
+  "donations": [
+    {
+      "donation_id": "D-ELDER",
+      "name": "敬老餐专项捐助",
+      "scope": "ELDER"
+    },
+    {
+      "donation_id": "D-ALL",
+      "name": "社区通用餐捐助",
+      "scope": "ALL"
+    },
+    {
+      "donation_id": "D-CHILD",
+      "name": "儿童营养捐助",
+      "scope": "CHILDREN"
+    },
+    {
+      "donation_id": "D-DIA",
+      "name": "低糖友好捐助",
+      "scope": "DIABETIC"
+    }
+  ],
+  "banquets": [
+    {
+      "code": "ELDER",
+      "name": "老人餐",
+      "seats": 30,
+      "custom": false
+    },
+    {
+      "code": "CHILDREN",
+      "name": "儿童餐",
+      "seats": 14,
+      "custom": true
+    },
+    {
+      "code": "DIABETIC",
+      "name": "低糖定制餐",
+      "seats": 7,
+      "custom": true
+    },
+    {
+      "code": "COMMUNITY",
+      "name": "社区大众宴",
+      "seats": 20,
+      "custom": true
+    }
+  ],
+  "split_route_summary": {
+    "新券总数": 50,
+    "可收下并交餐": 35,
+    "待补/拒收": 15,
+    "已交份数": 70,
+    "待补券号": [
+      "NV100-0031",
+      "NV100-0032",
+      "NV100-0036",
+      "NV100-0038",
+      "NV100-0040",
+      "NV100-0041",
+      "NV100-0042",
+      "NV100-0043",
+      "NV100-0044",
+      "NV100-0045",
+      "NV100-0046",
+      "NV100-0047",
+      "NV100-0048",
+      "NV100-0049",
+      "NV100-0050"
+    ],
+    "待补原因分布": {
+      "SEAT_SHORTFALL": 15
+    }
+  },
+  "whole_route_summary": {
+    "新券总数": 50,
+    "可收下并交餐": 33,
+    "待补/拒收": 17,
+    "已交份数": 66,
+    "待补券号": [
+      "NV100W-0004",
+      "NV100W-0015",
+      "NV100W-0020",
+      "NV100W-0025",
+      "NV100W-0029",
+      "NV100W-0031",
+      "NV100W-0032",
+      "NV100W-0036",
+      "NV100W-0040",
+      "NV100W-0041",
+      "NV100W-0042",
+      "NV100W-0043",
+      "NV100W-0045",
+      "NV100W-0046",
+      "NV100W-0048",
+      "NV100W-0049",
+      "NV100W-0050"
+    ],
+    "待补原因分布": {
+      "NEED_REISSUE": 6,
+      "SEAT_SHORTFALL": 11
+    }
+  },
+  "anti_reuse_checks": [
+    {
+      "name": "首条确认记录重放被拒",
+      "ok": true,
+      "detail": "ConfirmationError: 兑换确认记录 CF-001 已处理过，不得重复兑换"
+    },
+    {
+      "name": "旧号 OLD-0001/OLD-0002 重复兑换被拒",
+      "ok": true,
+      "detail": "旧号 OLD-0001 已用过，不可重复换"
+    }
+  ],
+  "split_items": [
+    {
+      "new_no": "NV100-0001",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0001#P1",
+          "source_old_no": "OLD-0001",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0001#P2",
+          "source_old_no": "OLD-0002",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00001",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0001",
+          "credential_no": "NV100-0001",
+          "lot_id": "NV100-0001#P1",
+          "source_old_no": "OLD-0001",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00002",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0001",
+          "credential_no": "NV100-0001",
+          "lot_id": "NV100-0001#P2",
+          "source_old_no": "OLD-0002",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0002",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0002#P1",
+          "source_old_no": "OLD-0003",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0002#P2",
+          "source_old_no": "OLD-0004",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00003",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0002",
+          "credential_no": "NV100-0002",
+          "lot_id": "NV100-0002#P1",
+          "source_old_no": "OLD-0003",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00004",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0002",
+          "credential_no": "NV100-0002",
+          "lot_id": "NV100-0002#P2",
+          "source_old_no": "OLD-0004",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0003",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0003#P1",
+          "source_old_no": "OLD-0005",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0003#P2",
+          "source_old_no": "OLD-0006",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00005",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0003",
+          "credential_no": "NV100-0003",
+          "lot_id": "NV100-0003#P1",
+          "source_old_no": "OLD-0005",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00006",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0003",
+          "credential_no": "NV100-0003",
+          "lot_id": "NV100-0003#P2",
+          "source_old_no": "OLD-0006",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0004",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0004#P1",
+          "source_old_no": "OLD-0007",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0004#P2",
+          "source_old_no": "OLD-0008",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00007",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0004",
+          "credential_no": "NV100-0004",
+          "lot_id": "NV100-0004#P1",
+          "source_old_no": "OLD-0007",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00008",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0004",
+          "credential_no": "NV100-0004",
+          "lot_id": "NV100-0004#P2",
+          "source_old_no": "OLD-0008",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0005",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0005#P1",
+          "source_old_no": "OLD-0009",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0005#P2",
+          "source_old_no": "OLD-0010",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00009",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0005",
+          "credential_no": "NV100-0005",
+          "lot_id": "NV100-0005#P1",
+          "source_old_no": "OLD-0009",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00010",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0005",
+          "credential_no": "NV100-0005",
+          "lot_id": "NV100-0005#P2",
+          "source_old_no": "OLD-0010",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0006",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0006#P1",
+          "source_old_no": "OLD-0011",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0006#P2",
+          "source_old_no": "OLD-0012",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00011",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0006",
+          "credential_no": "NV100-0006",
+          "lot_id": "NV100-0006#P1",
+          "source_old_no": "OLD-0011",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00012",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0006",
+          "credential_no": "NV100-0006",
+          "lot_id": "NV100-0006#P2",
+          "source_old_no": "OLD-0012",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0007",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0007#P1",
+          "source_old_no": "OLD-0013",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0007#P2",
+          "source_old_no": "OLD-0014",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00013",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0007",
+          "credential_no": "NV100-0007",
+          "lot_id": "NV100-0007#P1",
+          "source_old_no": "OLD-0013",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00014",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0007",
+          "credential_no": "NV100-0007",
+          "lot_id": "NV100-0007#P2",
+          "source_old_no": "OLD-0014",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0008",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0008#P1",
+          "source_old_no": "OLD-0015",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0008#P2",
+          "source_old_no": "OLD-0016",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00015",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0008",
+          "credential_no": "NV100-0008",
+          "lot_id": "NV100-0008#P1",
+          "source_old_no": "OLD-0015",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00016",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0008",
+          "credential_no": "NV100-0008",
+          "lot_id": "NV100-0008#P2",
+          "source_old_no": "OLD-0016",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0009",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0009#P1",
+          "source_old_no": "OLD-0017",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0009#P2",
+          "source_old_no": "OLD-0018",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00017",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0009",
+          "credential_no": "NV100-0009",
+          "lot_id": "NV100-0009#P1",
+          "source_old_no": "OLD-0017",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00018",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0009",
+          "credential_no": "NV100-0009",
+          "lot_id": "NV100-0009#P2",
+          "source_old_no": "OLD-0018",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0010",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0010#P1",
+          "source_old_no": "OLD-0019",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0010#P2",
+          "source_old_no": "OLD-0020",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00019",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0010",
+          "credential_no": "NV100-0010",
+          "lot_id": "NV100-0010#P1",
+          "source_old_no": "OLD-0019",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00020",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0010",
+          "credential_no": "NV100-0010",
+          "lot_id": "NV100-0010#P2",
+          "source_old_no": "OLD-0020",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0011",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0011#P1",
+          "source_old_no": "OLD-0021",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0011#P2",
+          "source_old_no": "OLD-0022",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00021",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0011",
+          "credential_no": "NV100-0011",
+          "lot_id": "NV100-0011#P1",
+          "source_old_no": "OLD-0021",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00022",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0011",
+          "credential_no": "NV100-0011",
+          "lot_id": "NV100-0011#P2",
+          "source_old_no": "OLD-0022",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0012",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0012#P1",
+          "source_old_no": "OLD-0023",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0012#P2",
+          "source_old_no": "OLD-0024",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00023",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0012",
+          "credential_no": "NV100-0012",
+          "lot_id": "NV100-0012#P1",
+          "source_old_no": "OLD-0023",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00024",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0012",
+          "credential_no": "NV100-0012",
+          "lot_id": "NV100-0012#P2",
+          "source_old_no": "OLD-0024",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0013",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0013#P1",
+          "source_old_no": "OLD-0025",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        },
+        {
+          "lot_id": "NV100-0013#P2",
+          "source_old_no": "OLD-0026",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00025",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0013",
+          "credential_no": "NV100-0013",
+          "lot_id": "NV100-0013#P1",
+          "source_old_no": "OLD-0025",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00026",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0013",
+          "credential_no": "NV100-0013",
+          "lot_id": "NV100-0013#P2",
+          "source_old_no": "OLD-0026",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0014",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0014#P1",
+          "source_old_no": "OLD-0027",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        },
+        {
+          "lot_id": "NV100-0014#P2",
+          "source_old_no": "OLD-0028",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00027",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0014",
+          "credential_no": "NV100-0014",
+          "lot_id": "NV100-0014#P1",
+          "source_old_no": "OLD-0027",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00028",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0014",
+          "credential_no": "NV100-0014",
+          "lot_id": "NV100-0014#P2",
+          "source_old_no": "OLD-0028",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0015",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0015#P1",
+          "source_old_no": "OLD-0029",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0015#P2",
+          "source_old_no": "OLD-0030",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00029",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0015",
+          "credential_no": "NV100-0015",
+          "lot_id": "NV100-0015#P1",
+          "source_old_no": "OLD-0029",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00030",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0015",
+          "credential_no": "NV100-0015",
+          "lot_id": "NV100-0015#P2",
+          "source_old_no": "OLD-0030",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0016",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0016#P1",
+          "source_old_no": "OLD-0031",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        },
+        {
+          "lot_id": "NV100-0016#P2",
+          "source_old_no": "OLD-0032",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00031",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0016",
+          "credential_no": "NV100-0016",
+          "lot_id": "NV100-0016#P1",
+          "source_old_no": "OLD-0031",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00032",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0016",
+          "credential_no": "NV100-0016",
+          "lot_id": "NV100-0016#P2",
+          "source_old_no": "OLD-0032",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0017",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0017#P1",
+          "source_old_no": "OLD-0033",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0017#P2",
+          "source_old_no": "OLD-0034",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00033",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0017",
+          "credential_no": "NV100-0017",
+          "lot_id": "NV100-0017#P1",
+          "source_old_no": "OLD-0033",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00034",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0017",
+          "credential_no": "NV100-0017",
+          "lot_id": "NV100-0017#P2",
+          "source_old_no": "OLD-0034",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0018",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0018#P1",
+          "source_old_no": "OLD-0035",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0018#P2",
+          "source_old_no": "OLD-0036",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00035",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0018",
+          "credential_no": "NV100-0018",
+          "lot_id": "NV100-0018#P1",
+          "source_old_no": "OLD-0035",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00036",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0018",
+          "credential_no": "NV100-0018",
+          "lot_id": "NV100-0018#P2",
+          "source_old_no": "OLD-0036",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0019",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0019#P1",
+          "source_old_no": "OLD-0037",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0019#P2",
+          "source_old_no": "OLD-0038",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00037",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0019",
+          "credential_no": "NV100-0019",
+          "lot_id": "NV100-0019#P1",
+          "source_old_no": "OLD-0037",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00038",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0019",
+          "credential_no": "NV100-0019",
+          "lot_id": "NV100-0019#P2",
+          "source_old_no": "OLD-0038",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0020",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0020#P1",
+          "source_old_no": "OLD-0039",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0020#P2",
+          "source_old_no": "OLD-0040",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00039",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0020",
+          "credential_no": "NV100-0020",
+          "lot_id": "NV100-0020#P1",
+          "source_old_no": "OLD-0039",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00040",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0020",
+          "credential_no": "NV100-0020",
+          "lot_id": "NV100-0020#P2",
+          "source_old_no": "OLD-0040",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0021",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0021#P1",
+          "source_old_no": "OLD-0041",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0021#P2",
+          "source_old_no": "OLD-0042",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00041",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0021",
+          "credential_no": "NV100-0021",
+          "lot_id": "NV100-0021#P1",
+          "source_old_no": "OLD-0041",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00042",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0021",
+          "credential_no": "NV100-0021",
+          "lot_id": "NV100-0021#P2",
+          "source_old_no": "OLD-0042",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0022",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0022#P1",
+          "source_old_no": "OLD-0043",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0022#P2",
+          "source_old_no": "OLD-0044",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00043",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0022",
+          "credential_no": "NV100-0022",
+          "lot_id": "NV100-0022#P1",
+          "source_old_no": "OLD-0043",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00044",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0022",
+          "credential_no": "NV100-0022",
+          "lot_id": "NV100-0022#P2",
+          "source_old_no": "OLD-0044",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0023",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0023#P1",
+          "source_old_no": "OLD-0045",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        },
+        {
+          "lot_id": "NV100-0023#P2",
+          "source_old_no": "OLD-0046",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00045",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0023",
+          "credential_no": "NV100-0023",
+          "lot_id": "NV100-0023#P1",
+          "source_old_no": "OLD-0045",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00046",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0023",
+          "credential_no": "NV100-0023",
+          "lot_id": "NV100-0023#P2",
+          "source_old_no": "OLD-0046",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0024",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0024#P1",
+          "source_old_no": "OLD-0047",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        },
+        {
+          "lot_id": "NV100-0024#P2",
+          "source_old_no": "OLD-0048",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00047",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0024",
+          "credential_no": "NV100-0024",
+          "lot_id": "NV100-0024#P1",
+          "source_old_no": "OLD-0047",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00048",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0024",
+          "credential_no": "NV100-0024",
+          "lot_id": "NV100-0024#P2",
+          "source_old_no": "OLD-0048",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0025",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0025#P1",
+          "source_old_no": "OLD-0049",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        },
+        {
+          "lot_id": "NV100-0025#P2",
+          "source_old_no": "OLD-0050",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00049",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0025",
+          "credential_no": "NV100-0025",
+          "lot_id": "NV100-0025#P1",
+          "source_old_no": "OLD-0049",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00050",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-NV100-0025",
+          "credential_no": "NV100-0025",
+          "lot_id": "NV100-0025#P2",
+          "source_old_no": "OLD-0050",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0026",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0026#P1",
+          "source_old_no": "OLD-0051",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0026#P2",
+          "source_old_no": "OLD-0052",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00051",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0026",
+          "credential_no": "NV100-0026",
+          "lot_id": "NV100-0026#P1",
+          "source_old_no": "OLD-0051",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00052",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0026",
+          "credential_no": "NV100-0026",
+          "lot_id": "NV100-0026#P2",
+          "source_old_no": "OLD-0052",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0027",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0027#P1",
+          "source_old_no": "OLD-0053",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0027#P2",
+          "source_old_no": "OLD-0054",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00053",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0027",
+          "credential_no": "NV100-0027",
+          "lot_id": "NV100-0027#P1",
+          "source_old_no": "OLD-0053",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00054",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0027",
+          "credential_no": "NV100-0027",
+          "lot_id": "NV100-0027#P2",
+          "source_old_no": "OLD-0054",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0028",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0028#P1",
+          "source_old_no": "OLD-0055",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        },
+        {
+          "lot_id": "NV100-0028#P2",
+          "source_old_no": "OLD-0056",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00055",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0028",
+          "credential_no": "NV100-0028",
+          "lot_id": "NV100-0028#P1",
+          "source_old_no": "OLD-0055",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00056",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0028",
+          "credential_no": "NV100-0028",
+          "lot_id": "NV100-0028#P2",
+          "source_old_no": "OLD-0056",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0029",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0029#P1",
+          "source_old_no": "OLD-0057",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0029#P2",
+          "source_old_no": "OLD-0058",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00057",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0029",
+          "credential_no": "NV100-0029",
+          "lot_id": "NV100-0029#P1",
+          "source_old_no": "OLD-0057",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00058",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0029",
+          "credential_no": "NV100-0029",
+          "lot_id": "NV100-0029#P2",
+          "source_old_no": "OLD-0058",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0030",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0030#P1",
+          "source_old_no": "OLD-0059",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0030#P2",
+          "source_old_no": "OLD-0060",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00059",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0030",
+          "credential_no": "NV100-0030",
+          "lot_id": "NV100-0030#P1",
+          "source_old_no": "OLD-0059",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00060",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0030",
+          "credential_no": "NV100-0030",
+          "lot_id": "NV100-0030#P2",
+          "source_old_no": "OLD-0060",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0031",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0001",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0031",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0031",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0031#P1 的相容宴席 ['DIABETIC'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0031#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0061",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0031#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0062",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0032",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0002",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0032",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0032",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0032#P1 的相容宴席 ['DIABETIC'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0032#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0063",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0032#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0064",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0033",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0033#P1",
+          "source_old_no": "OLD-0065",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0033#P2",
+          "source_old_no": "OLD-0066",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00061",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0033",
+          "credential_no": "NV100-0033",
+          "lot_id": "NV100-0033#P1",
+          "source_old_no": "OLD-0065",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00062",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0033",
+          "credential_no": "NV100-0033",
+          "lot_id": "NV100-0033#P2",
+          "source_old_no": "OLD-0066",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0034",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0034#P1",
+          "source_old_no": "OLD-0067",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0034#P2",
+          "source_old_no": "OLD-0068",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00063",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0034",
+          "credential_no": "NV100-0034",
+          "lot_id": "NV100-0034#P1",
+          "source_old_no": "OLD-0067",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00064",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0034",
+          "credential_no": "NV100-0034",
+          "lot_id": "NV100-0034#P2",
+          "source_old_no": "OLD-0068",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0035",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0035#P1",
+          "source_old_no": "OLD-0069",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        },
+        {
+          "lot_id": "NV100-0035#P2",
+          "source_old_no": "OLD-0070",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00065",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0035",
+          "credential_no": "NV100-0035",
+          "lot_id": "NV100-0035#P1",
+          "source_old_no": "OLD-0069",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00066",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0035",
+          "credential_no": "NV100-0035",
+          "lot_id": "NV100-0035#P2",
+          "source_old_no": "OLD-0070",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0036",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0003",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0036",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0036",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0036#P2 的相容宴席 ['DIABETIC'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0036#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0071",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0036#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0072",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0037",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0037#P1",
+          "source_old_no": "OLD-0073",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐"
+        },
+        {
+          "lot_id": "NV100-0037#P2",
+          "source_old_no": "OLD-0074",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00067",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-NV100-0037",
+          "credential_no": "NV100-0037",
+          "lot_id": "NV100-0037#P1",
+          "source_old_no": "OLD-0073",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00068",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0037",
+          "credential_no": "NV100-0037",
+          "lot_id": "NV100-0037#P2",
+          "source_old_no": "OLD-0074",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0038",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0004",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0038",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0038",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0038#P2 的相容宴席 ['CHILDREN'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0038#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0075",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0038#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0076",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0039",
+      "disposition": "真实交餐",
+      "route": "split",
+      "reason": "OK",
+      "assignments": [
+        {
+          "lot_id": "NV100-0039#P1",
+          "source_old_no": "OLD-0077",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴"
+        },
+        {
+          "lot_id": "NV100-0039#P2",
+          "source_old_no": "OLD-0078",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00069",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-NV100-0039",
+          "credential_no": "NV100-0039",
+          "lot_id": "NV100-0039#P1",
+          "source_old_no": "OLD-0077",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        },
+        {
+          "claim_id": "CLM-00070",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-SPLIT",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-NV100-0039",
+          "credential_no": "NV100-0039",
+          "lot_id": "NV100-0039#P2",
+          "source_old_no": "OLD-0078",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "split",
+          "device_id": "BATCH-SPLIT-DESK"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100-0040",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0005",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0040",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0040",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0040#P1 的相容宴席 ['ELDER'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0040#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0079",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0040#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0080",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0041",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0006",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0041",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0041",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0041#P1 的相容宴席 ['ELDER'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0041#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0081",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0041#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0082",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0042",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0007",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0042",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0042",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0042#P1 的相容宴席 ['CHILDREN'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0042#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0083",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0042#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0084",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0043",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0008",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0043",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0043",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0043#P1 的相容宴席 ['ELDER'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0043#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0085",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0043#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0086",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0044",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0009",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0044",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0044",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0044#P2 的相容宴席 ['ELDER', 'CHILDREN', 'DIABETIC', 'COMMUNITY'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0044#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0087",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0044#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0088",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0045",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0010",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0045",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0045",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0045#P1 的相容宴席 ['DIABETIC'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0045#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0089",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0045#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0090",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0046",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0011",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0046",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0046",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0046#P1 的相容宴席 ['ELDER'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0046#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0091",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0046#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0092",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0047",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0012",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0047",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0047",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0047#P2 的相容宴席 ['ELDER', 'CHILDREN', 'DIABETIC', 'COMMUNITY'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0047#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0093",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0047#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0094",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0048",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0013",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0048",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0048",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0048#P1 的相容宴席 ['ELDER'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0048#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0095",
+              "donation_id": "D-ELDER",
+              "scope": "ELDER",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0048#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0096",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0049",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0014",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0049",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0049",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0049#P1 的相容宴席 ['CHILDREN'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0049#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0097",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0049#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0098",
+              "donation_id": "D-CHILD",
+              "scope": "CHILDREN",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100-0050",
+      "disposition": "待补",
+      "route": "split",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0015",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-NV100-0050",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100-0050",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "分份 NV100-0050#P1 的相容宴席 ['DIABETIC'] 均无剩余餐位",
+        "detail": {
+          "lots": [
+            {
+              "lot_id": "NV100-0050#P1",
+              "seq": 1,
+              "source_old_no": "OLD-0099",
+              "donation_id": "D-DIA",
+              "scope": "DIABETIC",
+              "consumed": false
+            },
+            {
+              "lot_id": "NV100-0050#P2",
+              "seq": 2,
+              "source_old_no": "OLD-0100",
+              "donation_id": "D-ALL",
+              "scope": "ALL",
+              "consumed": false
+            }
+          ]
+        },
+        "status": "待补"
+      }
+    }
+  ],
+  "whole_items": [
+    {
+      "new_no": "NV100W-0001",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00001",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0001",
+          "credential_no": "NV100W-0001",
+          "lot_id": "NV100W-0001#P1",
+          "source_old_no": "OLD-0001",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00002",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0001",
+          "credential_no": "NV100W-0001",
+          "lot_id": "NV100W-0001#P2",
+          "source_old_no": "OLD-0002",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0002",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00003",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0002",
+          "credential_no": "NV100W-0002",
+          "lot_id": "NV100W-0002#P1",
+          "source_old_no": "OLD-0003",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00004",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0002",
+          "credential_no": "NV100W-0002",
+          "lot_id": "NV100W-0002#P2",
+          "source_old_no": "OLD-0004",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0003",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00005",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0003",
+          "credential_no": "NV100W-0003",
+          "lot_id": "NV100W-0003#P1",
+          "source_old_no": "OLD-0005",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00006",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0003",
+          "credential_no": "NV100W-0003",
+          "lot_id": "NV100W-0003#P2",
+          "source_old_no": "OLD-0006",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0004",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0001",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0004",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0004",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0005",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00007",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0005",
+          "credential_no": "NV100W-0005",
+          "lot_id": "NV100W-0005#P1",
+          "source_old_no": "OLD-0009",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00008",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0005",
+          "credential_no": "NV100W-0005",
+          "lot_id": "NV100W-0005#P2",
+          "source_old_no": "OLD-0010",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0006",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00009",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0006",
+          "credential_no": "NV100W-0006",
+          "lot_id": "NV100W-0006#P1",
+          "source_old_no": "OLD-0011",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00010",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0006",
+          "credential_no": "NV100W-0006",
+          "lot_id": "NV100W-0006#P2",
+          "source_old_no": "OLD-0012",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0007",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00011",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0007",
+          "credential_no": "NV100W-0007",
+          "lot_id": "NV100W-0007#P1",
+          "source_old_no": "OLD-0013",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00012",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0007",
+          "credential_no": "NV100W-0007",
+          "lot_id": "NV100W-0007#P2",
+          "source_old_no": "OLD-0014",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0008",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00013",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0008",
+          "credential_no": "NV100W-0008",
+          "lot_id": "NV100W-0008#P1",
+          "source_old_no": "OLD-0015",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00014",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0008",
+          "credential_no": "NV100W-0008",
+          "lot_id": "NV100W-0008#P2",
+          "source_old_no": "OLD-0016",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0009",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00015",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0009",
+          "credential_no": "NV100W-0009",
+          "lot_id": "NV100W-0009#P1",
+          "source_old_no": "OLD-0017",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00016",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0009",
+          "credential_no": "NV100W-0009",
+          "lot_id": "NV100W-0009#P2",
+          "source_old_no": "OLD-0018",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0010",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00017",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0010",
+          "credential_no": "NV100W-0010",
+          "lot_id": "NV100W-0010#P1",
+          "source_old_no": "OLD-0019",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00018",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0010",
+          "credential_no": "NV100W-0010",
+          "lot_id": "NV100W-0010#P2",
+          "source_old_no": "OLD-0020",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0011",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00019",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0011",
+          "credential_no": "NV100W-0011",
+          "lot_id": "NV100W-0011#P1",
+          "source_old_no": "OLD-0021",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00020",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0011",
+          "credential_no": "NV100W-0011",
+          "lot_id": "NV100W-0011#P2",
+          "source_old_no": "OLD-0022",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0012",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00021",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0012",
+          "credential_no": "NV100W-0012",
+          "lot_id": "NV100W-0012#P1",
+          "source_old_no": "OLD-0023",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00022",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0012",
+          "credential_no": "NV100W-0012",
+          "lot_id": "NV100W-0012#P2",
+          "source_old_no": "OLD-0024",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0013",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00023",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0013",
+          "credential_no": "NV100W-0013",
+          "lot_id": "NV100W-0013#P1",
+          "source_old_no": "OLD-0025",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00024",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0013",
+          "credential_no": "NV100W-0013",
+          "lot_id": "NV100W-0013#P2",
+          "source_old_no": "OLD-0026",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0014",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00025",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0014",
+          "credential_no": "NV100W-0014",
+          "lot_id": "NV100W-0014#P1",
+          "source_old_no": "OLD-0027",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00026",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0014",
+          "credential_no": "NV100W-0014",
+          "lot_id": "NV100W-0014#P2",
+          "source_old_no": "OLD-0028",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0015",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0002",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0015",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0015",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0016",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00027",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0016",
+          "credential_no": "NV100W-0016",
+          "lot_id": "NV100W-0016#P1",
+          "source_old_no": "OLD-0031",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00028",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0016",
+          "credential_no": "NV100W-0016",
+          "lot_id": "NV100W-0016#P2",
+          "source_old_no": "OLD-0032",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0017",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00029",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0017",
+          "credential_no": "NV100W-0017",
+          "lot_id": "NV100W-0017#P1",
+          "source_old_no": "OLD-0033",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00030",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0017",
+          "credential_no": "NV100W-0017",
+          "lot_id": "NV100W-0017#P2",
+          "source_old_no": "OLD-0034",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0018",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00031",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0018",
+          "credential_no": "NV100W-0018",
+          "lot_id": "NV100W-0018#P1",
+          "source_old_no": "OLD-0035",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00032",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0018",
+          "credential_no": "NV100W-0018",
+          "lot_id": "NV100W-0018#P2",
+          "source_old_no": "OLD-0036",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0019",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00033",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0019",
+          "credential_no": "NV100W-0019",
+          "lot_id": "NV100W-0019#P1",
+          "source_old_no": "OLD-0037",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00034",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0019",
+          "credential_no": "NV100W-0019",
+          "lot_id": "NV100W-0019#P2",
+          "source_old_no": "OLD-0038",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0020",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0003",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0020",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0020",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0021",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00035",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0021",
+          "credential_no": "NV100W-0021",
+          "lot_id": "NV100W-0021#P1",
+          "source_old_no": "OLD-0041",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00036",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0021",
+          "credential_no": "NV100W-0021",
+          "lot_id": "NV100W-0021#P2",
+          "source_old_no": "OLD-0042",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0022",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00037",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0022",
+          "credential_no": "NV100W-0022",
+          "lot_id": "NV100W-0022#P1",
+          "source_old_no": "OLD-0043",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00038",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0022",
+          "credential_no": "NV100W-0022",
+          "lot_id": "NV100W-0022#P2",
+          "source_old_no": "OLD-0044",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0023",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00039",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0023",
+          "credential_no": "NV100W-0023",
+          "lot_id": "NV100W-0023#P1",
+          "source_old_no": "OLD-0045",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00040",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0023",
+          "credential_no": "NV100W-0023",
+          "lot_id": "NV100W-0023#P2",
+          "source_old_no": "OLD-0046",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0024",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00041",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0024",
+          "credential_no": "NV100W-0024",
+          "lot_id": "NV100W-0024#P1",
+          "source_old_no": "OLD-0047",
+          "donation_id": "D-DIA",
+          "scope": "DIABETIC",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00042",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "DIABETIC",
+          "banquet_name": "低糖定制餐",
+          "order_id": "BATCH-W-NV100W-0024",
+          "credential_no": "NV100W-0024",
+          "lot_id": "NV100W-0024#P2",
+          "source_old_no": "OLD-0048",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0025",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0004",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0025",
+        "banquet_code": "DIABETIC",
+        "requested": 2,
+        "credential_no": "NV100W-0025",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "DIABETIC"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0026",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00043",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0026",
+          "credential_no": "NV100W-0026",
+          "lot_id": "NV100W-0026#P1",
+          "source_old_no": "OLD-0051",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00044",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0026",
+          "credential_no": "NV100W-0026",
+          "lot_id": "NV100W-0026#P2",
+          "source_old_no": "OLD-0052",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0027",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00045",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0027",
+          "credential_no": "NV100W-0027",
+          "lot_id": "NV100W-0027#P1",
+          "source_old_no": "OLD-0053",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00046",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0027",
+          "credential_no": "NV100W-0027",
+          "lot_id": "NV100W-0027#P2",
+          "source_old_no": "OLD-0054",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0028",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00047",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0028",
+          "credential_no": "NV100W-0028",
+          "lot_id": "NV100W-0028#P1",
+          "source_old_no": "OLD-0055",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00048",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0028",
+          "credential_no": "NV100W-0028",
+          "lot_id": "NV100W-0028#P2",
+          "source_old_no": "OLD-0056",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0029",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0005",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0029",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0029",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0030",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00049",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0030",
+          "credential_no": "NV100W-0030",
+          "lot_id": "NV100W-0030#P1",
+          "source_old_no": "OLD-0059",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00050",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0030",
+          "credential_no": "NV100W-0030",
+          "lot_id": "NV100W-0030#P2",
+          "source_old_no": "OLD-0060",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0031",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0006",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0031",
+        "banquet_code": "DIABETIC",
+        "requested": 2,
+        "credential_no": "NV100W-0031",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "DIABETIC"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0032",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0007",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0032",
+        "banquet_code": "DIABETIC",
+        "requested": 2,
+        "credential_no": "NV100W-0032",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "DIABETIC"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0033",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00051",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0033",
+          "credential_no": "NV100W-0033",
+          "lot_id": "NV100W-0033#P1",
+          "source_old_no": "OLD-0065",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00052",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0033",
+          "credential_no": "NV100W-0033",
+          "lot_id": "NV100W-0033#P2",
+          "source_old_no": "OLD-0066",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0034",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00053",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0034",
+          "credential_no": "NV100W-0034",
+          "lot_id": "NV100W-0034#P1",
+          "source_old_no": "OLD-0067",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00054",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0034",
+          "credential_no": "NV100W-0034",
+          "lot_id": "NV100W-0034#P2",
+          "source_old_no": "OLD-0068",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0035",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00055",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0035",
+          "credential_no": "NV100W-0035",
+          "lot_id": "NV100W-0035#P1",
+          "source_old_no": "OLD-0069",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00056",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0035",
+          "credential_no": "NV100W-0035",
+          "lot_id": "NV100W-0035#P2",
+          "source_old_no": "OLD-0070",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0036",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0008",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0036",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0036",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0037",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00057",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0037",
+          "credential_no": "NV100W-0037",
+          "lot_id": "NV100W-0037#P1",
+          "source_old_no": "OLD-0073",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00058",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "ELDER",
+          "banquet_name": "老人餐",
+          "order_id": "BATCH-W-NV100W-0037",
+          "credential_no": "NV100W-0037",
+          "lot_id": "NV100W-0037#P2",
+          "source_old_no": "OLD-0074",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0038",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00059",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0038",
+          "credential_no": "NV100W-0038",
+          "lot_id": "NV100W-0038#P1",
+          "source_old_no": "OLD-0075",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00060",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "CHILDREN",
+          "banquet_name": "儿童餐",
+          "order_id": "BATCH-W-NV100W-0038",
+          "credential_no": "NV100W-0038",
+          "lot_id": "NV100W-0038#P2",
+          "source_old_no": "OLD-0076",
+          "donation_id": "D-CHILD",
+          "scope": "CHILDREN",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0039",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00061",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0039",
+          "credential_no": "NV100W-0039",
+          "lot_id": "NV100W-0039#P1",
+          "source_old_no": "OLD-0077",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00062",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0039",
+          "credential_no": "NV100W-0039",
+          "lot_id": "NV100W-0039#P2",
+          "source_old_no": "OLD-0078",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0040",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0009",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0040",
+        "banquet_code": "ELDER",
+        "requested": 2,
+        "credential_no": "NV100W-0040",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "ELDER"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0041",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0010",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0041",
+        "banquet_code": "ELDER",
+        "requested": 2,
+        "credential_no": "NV100W-0041",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "ELDER"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0042",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0011",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0042",
+        "banquet_code": "CHILDREN",
+        "requested": 2,
+        "credential_no": "NV100W-0042",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "CHILDREN"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0043",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "NEED_REISSUE",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0012",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0043",
+        "banquet_code": "",
+        "requested": 2,
+        "credential_no": "NV100W-0043",
+        "reason": "NEED_REISSUE",
+        "reason_text": "两份用途无共同宴席，不能签整券",
+        "detail": {
+          "common_banquets": []
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0044",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00063",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0044",
+          "credential_no": "NV100W-0044",
+          "lot_id": "NV100W-0044#P1",
+          "source_old_no": "OLD-0087",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00064",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0044",
+          "credential_no": "NV100W-0044",
+          "lot_id": "NV100W-0044#P2",
+          "source_old_no": "OLD-0088",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0045",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0013",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0045",
+        "banquet_code": "DIABETIC",
+        "requested": 2,
+        "credential_no": "NV100W-0045",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "DIABETIC"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0046",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0014",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0046",
+        "banquet_code": "ELDER",
+        "requested": 2,
+        "credential_no": "NV100W-0046",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "ELDER"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0047",
+      "disposition": "真实交餐",
+      "route": "whole",
+      "reason": "OK",
+      "assignments": [
+        {
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "portions": 2
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "CLM-00065",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0047",
+          "credential_no": "NV100W-0047",
+          "lot_id": "NV100W-0047#P1",
+          "source_old_no": "OLD-0093",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        },
+        {
+          "claim_id": "CLM-00066",
+          "at": "2026-12-02T12:00:00+08:00",
+          "shop_id": "GY-BATCH-WHOLE",
+          "banquet_code": "COMMUNITY",
+          "banquet_name": "社区大众宴",
+          "order_id": "BATCH-W-NV100W-0047",
+          "credential_no": "NV100W-0047",
+          "lot_id": "NV100W-0047#P2",
+          "source_old_no": "OLD-0094",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "route": "whole",
+          "device_id": "WHOLE-READER"
+        }
+      ],
+      "pending": null
+    },
+    {
+      "new_no": "NV100W-0048",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0015",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0048",
+        "banquet_code": "ELDER",
+        "requested": 2,
+        "credential_no": "NV100W-0048",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "ELDER"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0049",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0016",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0049",
+        "banquet_code": "CHILDREN",
+        "requested": 2,
+        "credential_no": "NV100W-0049",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "CHILDREN"
+          ]
+        },
+        "status": "待补"
+      }
+    },
+    {
+      "new_no": "NV100W-0050",
+      "disposition": "待补",
+      "route": "whole",
+      "reason": "SEAT_SHORTFALL",
+      "assignments": [],
+      "claims": [],
+      "pending": {
+        "pending_id": "PEND-0017",
+        "at": "2026-12-02T12:00:00+08:00",
+        "order_id": "BATCH-W-NV100W-0050",
+        "banquet_code": "DIABETIC",
+        "requested": 2,
+        "credential_no": "NV100W-0050",
+        "reason": "SEAT_SHORTFALL",
+        "reason_text": "共同适用宴席均不足两份餐位",
+        "detail": {
+          "common_banquets": [
+            "DIABETIC"
+          ]
+        },
+        "status": "待补"
+      }
+    }
+  ],
+  "shop_split_ledger": {
+    "shop_id": "GY-BATCH-SPLIT",
+    "宴席与餐位": [
+      {
+        "code": "ELDER",
+        "名称": "老人餐",
+        "总餐位": 30,
+        "剩余餐位": 0,
+        "已交份数": 30
+      },
+      {
+        "code": "CHILDREN",
+        "名称": "儿童餐",
+        "总餐位": 14,
+        "剩余餐位": 0,
+        "已交份数": 14
+      },
+      {
+        "code": "DIABETIC",
+        "名称": "低糖定制餐",
+        "总餐位": 7,
+        "剩余餐位": 0,
+        "已交份数": 7
+      },
+      {
+        "code": "COMMUNITY",
+        "名称": "社区大众宴",
+        "总餐位": 20,
+        "剩余餐位": 1,
+        "已交份数": 19
+      }
+    ],
+    "已领取簿条数": 70,
+    "已交餐汇总": {
+      "ELDER": 30,
+      "CHILDREN": 14,
+      "COMMUNITY": 19,
+      "DIABETIC": 7
+    },
+    "待补条数": 15,
+    "换发次数": 0,
+    "设备": []
+  },
+  "shop_whole_ledger": {
+    "shop_id": "GY-BATCH-WHOLE",
+    "宴席与餐位": [
+      {
+        "code": "ELDER",
+        "名称": "老人餐",
+        "总餐位": 30,
+        "剩余餐位": 0,
+        "已交份数": 30
+      },
+      {
+        "code": "CHILDREN",
+        "名称": "儿童餐",
+        "总餐位": 14,
+        "剩余餐位": 0,
+        "已交份数": 14
+      },
+      {
+        "code": "DIABETIC",
+        "名称": "低糖定制餐",
+        "总餐位": 7,
+        "剩余餐位": 1,
+        "已交份数": 6
+      },
+      {
+        "code": "COMMUNITY",
+        "名称": "社区大众宴",
+        "总餐位": 20,
+        "剩余餐位": 4,
+        "已交份数": 16
+      }
+    ],
+    "已领取簿条数": 66,
+    "已交餐汇总": {
+      "ELDER": 30,
+      "COMMUNITY": 16,
+      "CHILDREN": 14,
+      "DIABETIC": 6
+    },
+    "待补条数": 17,
+    "换发次数": 0,
+    "设备": []
+  }
+}
