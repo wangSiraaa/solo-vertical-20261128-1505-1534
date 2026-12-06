@@ -1,0 +1,258 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "S3 cert v1 replay",
+      "ok": true,
+      "detail": "replayed=2"
+    },
+    {
+      "check": "S3 v1 甲取代丙 k=2 核准",
+      "ok": true,
+      "detail": "verdict=APPROVE_HANDOVER g=2 witness=['jia', 'yi', 'bing']"
+    },
+    {
+      "check": "S3 cert v2 replay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S3 v2 只剩甲>乙约束",
+      "ok": true,
+      "detail": "[('M_AB', 'jia', 'yi')]"
+    },
+    {
+      "check": "S3 更正影响：核准被推翻",
+      "ok": true,
+      "detail": "对赛 M_BC（yivsbing）由 WIN_A （约束 yi>bing）更正为 TIE（约束 None）；同一任命条款下，留档结论 APPROVE_HANDOVER（保障领先 2）变为 RETAIN_INCUMBENT（保障领先 -1）。"
+    },
+    {
+      "check": "S3 订正为平后不能签（丙可在甲前）",
+      "ok": true,
+      "detail": "g=-1 witness=['bing', 'jia', 'yi']"
+    },
+    {
+      "check": "S3 cert v3 replay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S3 v3 链条恢复",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S3 门槛升3后榜单不变但保留现任",
+      "ok": true,
+      "detail": "verdict=RETAIN_INCUMBENT g=2"
+    },
+    {
+      "check": "S20 全季评比证独立重演",
+      "ok": true,
+      "detail": "roster=20 constraints=2"
+    },
+    {
+      "check": "S20 全证带走全季约束且仅两条",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 强制关系恰为两条直接边",
+      "ok": true,
+      "detail": "forced=[['jia', 'bing'], ['yi', 'wu']]"
+    },
+    {
+      "check": "S20 未上场队含丁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 R1 全证：甲对丙最小保证领先=1（直接边，门槛2不足）",
+      "ok": true,
+      "detail": "g=1 witness=['jia', 'bing', 'yi', 'ding']..."
+    },
+    {
+      "check": "S20 单发甲丙证重演",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 甲丙单发证只带 M20_1 必要对局",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 R1 两路一致",
+      "ok": true,
+      "detail": "{\"same_terms\": true, \"same_guaranteed_lead\": true, \"same_witness_order\": true, \"same_verdict\": true, \"both_witnesses_legal\": true, \"reconciled\": true}"
+    },
+    {
+      "check": "S20 R2 全证离线核第二案：丁对丙 g=-18",
+      "ok": true,
+      "detail": "g=-18 witness_tail=['t19', 't20', 'ding']"
+    },
+    {
+      "check": "S20 暂停期间新一对单发证被拒",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 丁丙单发证重演",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 丁丙单发证只带 M20_1（丙的前置链），不带不相干 M20_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S20 R2 单发证复算 g=-18 且见证为赛事台签封见证",
+      "ok": true,
+      "detail": "pair g=-18 same_witness=True"
+    },
+    {
+      "check": "S20 R2 两路相同保障名次+合法见证",
+      "ok": true,
+      "detail": "{\"same_terms\": true, \"same_guaranteed_lead\": true, \"same_witness_order\": true, \"same_verdict\": true, \"both_witnesses_legal\": true, \"reconciled\": true}"
+    },
+    {
+      "check": "S4 评比证重演",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 环被检出且点名 M_C1/M_C2/M_C3",
+      "ok": true,
+      "detail": "[{\"cycle_id\": \"CYCLE-001\", \"teams\": [\"ca\", \"cb\", \"cc\", \"ca\"], \"conflicting_matches\": [{\"edge_id\": \"EDGE-M_C1\", \"match_id\": \"M_C1\", \"fixture_id\": \"F_C1\", \"pair\": [\"ca\", \"cb\"], \"source_tally\": {\"wins_a\": 2, \"wins_b\": 0, \"tie_segments\": 0, \"compared_segments\": 2}, \"evidence_hash\": \"d116499cf598ad116366066f5f2378fdb0563586adc0d3cf72a95cbd9626c41e\"}, {\"edge_id\": \"EDGE-M_C2\", \"match_id\": \"M_C2\", \"fixtur"
+    },
+    {
+      "check": "S4 必办状态含 MISSING_DOCUMENT 且 tie 为 SETTLED_TIE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 四类回执齐备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 同分单确有依据（胜段相等）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 缺卷单列明缺失片段 r2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 未上场队受理 u1/u2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "S4 任命暂缓（环+缺卷双阻断）",
+      "ok": true,
+      "detail": "verdict=SUSPEND_CYCLE blockers=['cycle', 'missing_fixtures']"
+    },
+    {
+      "check": "cli_verify_full_s20 exit0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cli_verify_pair_r2 exit0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cli_verify_s3_v1 exit0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cli decide R2 exit0/2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "CLI 全新进程离线结论与演示内全证结论一致",
+      "ok": true,
+      "detail": "cli g=-18 verdict=RETAIN_INCUMBENT"
+    },
+    {
+      "check": "全部凭单签封校验",
+      "ok": true,
+      "detail": "envelopes=27 bad=0"
+    }
+  ],
+  "artifacts": {
+    "s3_cert_v1": "out/certificates/CERT-S3-CHAIN-v1.json",
+    "s3_terms_t1": "out/terms/TERMS-S3-T1-K2.json",
+    "s3_dec_v1": "out/decisions/DEC-S3-v1-T1-APPROVE.json",
+    "s3_tie_receipt": "out/receipts/RCP-TIE-M_BC-corrected-v2.json",
+    "s3_cert_v2": "out/certificates/CERT-S3-CHAIN-v2-CORRECTED-TIE.json",
+    "s3_impact_12": "out/reports/impact_S3_BC_v1_to_v2.json",
+    "s3_dec_v2": "out/decisions/DEC-S3-v2-T1-BLOCKED.json",
+    "s3_cert_v3": "out/certificates/CERT-S3-CHAIN-v3-RESTORED.json",
+    "s3_terms_t3": "out/terms/TERMS-S3-T3-K3.json",
+    "s3_dec_v3": "out/decisions/DEC-S3-v3-T3-RETAIN.json",
+    "s3_impact_23": "out/reports/impact_S3_BC_v2_to_v3.json",
+    "s20_full_cert": "out/certificates/CERT-S20-FULL-v1.json",
+    "s20_terms_r1": "out/terms/TERMS-S20-T1-JIA-K2.json",
+    "s20_r1_full": "out/decisions/DEC-S20-R1-JIA-FULL.json",
+    "s20_pair_r1": "out/certificates/PAIR-S20-JIA-BING-v1.json",
+    "s20_r1_pair": "out/decisions/DEC-S20-R1-JIA-PAIR.json",
+    "s20_reconcile_r1": "out/reports/reconciliation_S20_R1-JIA.json",
+    "s20_terms_r2": "out/terms/TERMS-S20-T2-DING-K2.json",
+    "s20_r2_full": "out/decisions/DEC-S20-R2-DING-FULL-OFFLINE.json",
+    "s20_queue_receipt": "out/receipts/RCP-PAIRQ-S20-R2-DING-BING.json",
+    "s20_r2_waiting": "out/decisions/DEC-S20-R2-DING-PAIR-WAITING.json",
+    "s20_pair_r2": "out/certificates/PAIR-S20-DING-BING-v1.json",
+    "s20_r2_pair": "out/decisions/DEC-S20-R2-DING-PAIR.json",
+    "s20_reconcile_r2": "out/reports/reconciliation_S20_R2-DING.json",
+    "s4_cert": "out/certificates/CERT-S4-EXCEPT-v1.json",
+    "s4_rcpt_RCP-TIE-M_TIE.json": "out/receipts/RCP-TIE-M_TIE.json",
+    "s4_rcpt_RCP-MISS-M_MISS.json": "out/receipts/RCP-MISS-M_MISS.json",
+    "s4_rcpt_RCP-CYCLE-S4-EXCEPT.json": "out/receipts/RCP-CYCLE-S4-EXCEPT.json",
+    "s4_rcpt_RCP-UNPLAYED-S4-EXCEPT.json": "out/receipts/RCP-UNPLAYED-S4-EXCEPT.json",
+    "s4_terms": "out/terms/TERMS-S4-CA-CB-K1.json",
+    "s4_decision": "out/decisions/DEC-S4-CA-CB-SUSPENDED.json",
+    "cli_r2_decision": "out/decisions/DEC-CLI-S20-R2-DING-OFFLINE.json"
+  },
+  "seal_sweep": {
+    "total": 27,
+    "bad": []
+  },
+  "cli_proof": {
+    "cli_verify_full_s20": {
+      "returncode": 0,
+      "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 2,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+      "stderr_tail": ""
+    },
+    "cli_verify_pair_r2": {
+      "returncode": 0,
+      "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 1,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+      "stderr_tail": ""
+    },
+    "cli_verify_s3_v1": {
+      "returncode": 0,
+      "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 2,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+      "stderr_tail": ""
+    },
+    "cli_decide_r2": {
+      "returncode": 0,
+      "stdout": "{\n  \"decision_id\": \"DEC-CLI-TERMS-S20-T2-DING-K2-CERT-S20-FULL-v1\",\n  \"decision_path\": \"/workspace/out/decisions/DEC-CLI-S20-R2-DING-OFFLINE.json\",\n  \"verdict\": \"RETAIN_INCUMBENT\",\n  \"handover_authorized\": false,\n  \"guaranteed_lead\": -18,\n  \"required_lead\": 2,\n  \"witness_order\": [\n    \"jia\",\n    \"bing\",\n    \"yi\",\n    \"wu\",\n    \"t06\",\n    \"t07\",\n    \"t08\",\n    \"t09\",\n    \"t10\",\n    \"t11\",\n    \"t12\",\n    \"t13\",\n    \"t14\",\n    \"t15\",\n    \"t16\",\n    \"t17\",\n    \"t18\",\n    \"t19\",\n    \"t20\",\n    \"ding\"\n  ],\n  \"reasons\": [\n    \"最小保证领先仅 -18 名 < 约定 2 名；存在合法完整名次使挑战者领先不足（见证顺序 ['jia', 'bing', 'yi', 'wu', 't06', 't07', 't08', 't09', 't10', 't11', 't12', 't13', 't14', 't15', 't16', 't17', 't18', 't19', 't20', 'ding'] 中位置 {'ding': 20, 'bing': 2}）；保留在岗模型，不核准交任。\"\n  ]\n}\n",
+      "stderr": "",
+      "decision_path": "/workspace/out/decisions/DEC-CLI-S20-R2-DING-OFFLINE.json"
+    }
+  },
+  "key_numbers": {
+    "S3_v1_g_jia_bing_k2": 2,
+    "S3_v2_corrected_g": -1,
+    "S3_v3_restored_k3_g": 2,
+    "S20_R1_g_jia_bing": 1,
+    "S20_R2_g_ding_bing": -18
+  }
+}

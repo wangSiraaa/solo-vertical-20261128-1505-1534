@@ -1,0 +1,71 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_decision",
+    "decision_id": "DEC-S3-v3-T3-RETAIN",
+    "request_id": "REQ-S3-02",
+    "season_id": "S3-CHAIN",
+    "route": "full_certificate",
+    "decided_at": "2026-11-27T10:30:00Z",
+    "terms_ref": {
+      "terms_id": "TERMS-S3-T3-K3",
+      "version": 2,
+      "incumbent": "bing",
+      "challenger": "jia",
+      "min_lead": 3,
+      "terms_hash": "f535d77b6b6a2d2624bd2d199d4f284dd0212c5de69d39ba675384b7df7aeb4c",
+      "terms_signature": "bbd6d7dc9c825635ab6658ab6b35150b87f4b85db9efe8c1dbcc3595191554c8",
+      "terms_seal_id": "committee-main"
+    },
+    "evaluation_ref": {
+      "cert_kind": "evaluation_certificate_full",
+      "cert_id": "CERT-S3-CHAIN-v3-RESTORED",
+      "cert_hash": "7713e1fd0a807c1df656352b98682d292556a603a0dc56495fa3e4469b50016b",
+      "cert_canonical_sha256": "7713e1fd0a807c1df656352b98682d292556a603a0dc56495fa3e4469b50016b",
+      "cert_signature": "aa4a74e8542ae278df4983a40259788494e23f2186f4400d60092755ecec8910",
+      "cert_seal_id": "desk-main"
+    },
+    "evaluation": {
+      "handover_authorized": false,
+      "verdict": "RETAIN_INCUMBENT",
+      "guaranteed_lead": 2,
+      "required_lead": 3,
+      "witness_order": [
+        "jia",
+        "yi",
+        "bing"
+      ],
+      "witness_check": {
+        "legal": true,
+        "problems": [],
+        "lead": 2,
+        "positions": {
+          "jia": 1,
+          "bing": 3
+        }
+      },
+      "blockers": [],
+      "reasons": [
+        "最小保证领先仅 2 名 < 约定 3 名；存在合法完整名次使挑战者领先不足（见证顺序 ['jia', 'yi', 'bing'] 中位置 {'jia': 1, 'bing': 3}）；保留在岗模型，不核准交任。"
+      ],
+      "replay": {
+        "signature_ok": true,
+        "signature_reason": "ok",
+        "settlements_replayed": 2,
+        "settlement_failures": [],
+        "constraint_mismatches": [],
+        "graph_errors": [],
+        "replay_ok": true
+      },
+      "witness_positions": {
+        "jia": 1,
+        "bing": 3
+      }
+    }
+  },
+  "canonical_sha256": "84388fe67b229977e999fa7a7067a649a6dc5a1a59c891a1ba5a5d134bef7169",
+  "signature": "44a13b7ad36537ec86d831c8de99cd1d9a9be9f357b1eed7ba7bf62ea0ad679b",
+  "issued_at": "2026-11-27T10:30:00Z"
+}

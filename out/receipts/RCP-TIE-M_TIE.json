@@ -1,0 +1,54 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "receipt_id": "RCP-TIE-M_TIE",
+    "receipt_kind": "tie_slip",
+    "title": "同分单回执（胜段数相等，不产生先后约束）",
+    "season_id": "S4-EXCEPT",
+    "match_id": "M_TIE",
+    "fixture_id": "F_TIE",
+    "pair": [
+      "ta",
+      "tb"
+    ],
+    "segment_tally": {
+      "wins_a": 1,
+      "wins_b": 1,
+      "tie_segments": 1,
+      "compared_segments": 3
+    },
+    "segment_returns": [
+      {
+        "segment": "q1",
+        "team_a": "ta",
+        "team_b": "tb",
+        "team_a_net_return": "0.00195",
+        "team_b_net_return": "0.0009495",
+        "segment_winner": "WIN_A"
+      },
+      {
+        "segment": "q2",
+        "team_a": "ta",
+        "team_b": "tb",
+        "team_a_net_return": "-0.00205",
+        "team_b_net_return": "0.00195",
+        "segment_winner": "WIN_B"
+      },
+      {
+        "segment": "q3",
+        "team_a": "ta",
+        "team_b": "tb",
+        "team_a_net_return": "0.00195",
+        "team_b_net_return": "0.00195",
+        "segment_winner": "TIE"
+      }
+    ],
+    "basis": "双方在全部指定共同片段上均已结算；胜段数相同（平段不计），故仅回执、不立约束。",
+    "evidence_hash": "3ce6c584f7b6137d8588f2ca4c77a0f66818963b3cdca9e5634fbd826fa2d363"
+  },
+  "canonical_sha256": "cb9ec355075fefcc084d645afcf372e227631e92b86a4f9450f6604d44eba553",
+  "signature": "8103506a4998697aa4c52c628339250ceff68d48337592875e8c81ebdb5ac094",
+  "issued_at": "2026-12-01T16:00:00Z"
+}
