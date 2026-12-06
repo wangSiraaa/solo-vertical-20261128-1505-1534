@@ -1,0 +1,557 @@
+{
+  "exercise": "standalone vertical software exercise 2184",
+  "round_id": "LH-2026-Q4",
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "name": "input_six_work_items",
+      "ok": true,
+      "detail": [
+        "DRN",
+        "NLT",
+        "WAL",
+        "PAV",
+        "CAM",
+        "GRN"
+      ]
+    },
+    {
+      "name": "input_twenty_ballots",
+      "ok": true,
+      "detail": 20
+    },
+    {
+      "name": "all_ballot_signatures_valid",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "majority_threshold_is_11",
+      "ok": true,
+      "detail": 11
+    },
+    {
+      "name": "exactly_one_authorized_package",
+      "ok": true,
+      "detail": [
+        "P-LNW@rev-1"
+      ]
+    },
+    {
+      "name": "winner_is_P-LNW_rev1",
+      "ok": true,
+      "detail": "AUTH-LH-2026-Q4-P-LNW@rev-1"
+    },
+    {
+      "name": "tally_P-LNW_exactly_11",
+      "ok": true,
+      "detail": {
+        "P-LNW": 11,
+        "P-R": 5,
+        "P-PAV": 2,
+        "P-CAM": 1,
+        "P-GRN": 1
+      }
+    },
+    {
+      "name": "tally_P-R_5",
+      "ok": true,
+      "detail": {
+        "P-LNW": 11,
+        "P-R": 5,
+        "P-PAV": 2,
+        "P-CAM": 1,
+        "P-GRN": 1
+      }
+    },
+    {
+      "name": "tally_P-PAV_2",
+      "ok": true,
+      "detail": {
+        "P-LNW": 11,
+        "P-R": 5,
+        "P-PAV": 2,
+        "P-CAM": 1,
+        "P-GRN": 1
+      }
+    },
+    {
+      "name": "tally_P-CAM_1",
+      "ok": true,
+      "detail": {
+        "P-LNW": 11,
+        "P-R": 5,
+        "P-PAV": 2,
+        "P-CAM": 1,
+        "P-GRN": 1
+      }
+    },
+    {
+      "name": "tally_P-GRN_1",
+      "ok": true,
+      "detail": {
+        "P-LNW": 11,
+        "P-R": 5,
+        "P-PAV": 2,
+        "P-CAM": 1,
+        "P-GRN": 1
+      }
+    },
+    {
+      "name": "P-LNW_support_is_V01_to_V11",
+      "ok": true,
+      "detail": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "name": "V11_is_pivotal",
+      "ok": true,
+      "detail": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "name": "approved_quotas_per_item",
+      "ok": true,
+      "detail": {
+        "DRN": 4200,
+        "NLT": 1500,
+        "WAL": 1800
+      }
+    },
+    {
+      "name": "approved_total_7500_within_cap_10000",
+      "ok": true,
+      "detail": "total=7500 cap=10000"
+    },
+    {
+      "name": "cap_headroom_2500_not_assigned",
+      "ok": true,
+      "detail": 2500
+    },
+    {
+      "name": "prerequisites_PRE1_PRE2_cap_all_pass",
+      "ok": true,
+      "detail": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 7500 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ]
+    },
+    {
+      "name": "no_stitched_DRN-R+NLT_combo_authorized",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "R_cohort_disjoint_from_LN_cohort",
+      "ok": true,
+      "detail": "R=['V12', 'V13', 'V14', 'V15', 'V19'] LN=['V01', 'V02', 'V03', 'V04', 'V05', 'V06', 'V07', 'V08', 'V09', 'V10', 'V11']"
+    },
+    {
+      "name": "DRN_record_accepted_within_deadline",
+      "ok": true,
+      "detail": {
+        "acceptance_id": "ACC-DRN-L-01",
+        "status": "accepted",
+        "accepted_at": "2026-11-30T10:30:00+08:00",
+        "acceptance_deadline": "2026-12-10T23:59:59+08:00",
+        "inspector": "街坊联合会验收组（虚构）",
+        "note": "现场实收左线 140 米，符合 PUB-DRN-SPEC-A"
+      }
+    },
+    {
+      "name": "DRN_normal_payment:decision_payable",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "DRN_normal_payment:seal_verifies",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "DRN_voucher_amount_4200",
+      "ok": true,
+      "detail": 4200
+    },
+    {
+      "name": "DRN_consumption_hits_DRN_line",
+      "ok": true,
+      "detail": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "DRN",
+        "detail_id": "DRN-L",
+        "approved_quota": 4200,
+        "consumed_before": 0,
+        "consumed": 4200,
+        "remaining_after": 0
+      }
+    },
+    {
+      "name": "WAL_independent_payment:decision_payable",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "WAL_independent_payment:seal_verifies",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "WAL_voucher_amount_1800",
+      "ok": true,
+      "detail": 1800
+    },
+    {
+      "name": "WAL_consumption_hits_WAL_line",
+      "ok": true,
+      "detail": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "approved_quota": 1800,
+        "consumed_before": 0,
+        "consumed": 1800,
+        "remaining_after": 0
+      }
+    },
+    {
+      "name": "PAV_accepted_but_no_authorization_blocked",
+      "ok": true,
+      "detail": [
+        "no majority-passed package authorization for proposal 'P-PAV': 查回无授权"
+      ]
+    },
+    {
+      "name": "NLT_pending_acceptance_blocked",
+      "ok": true,
+      "detail": [
+        "ACCEPTANCE_NOT_QUALIFIED"
+      ]
+    },
+    {
+      "name": "cross_item_draw_blocked",
+      "ok": true,
+      "detail": [
+        "ITEM_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "name": "over_quota_draw_blocked",
+      "ok": true,
+      "detail": [
+        "QUOTA_EXCEEDED"
+      ]
+    },
+    {
+      "name": "main_hash_chain_intact",
+      "ok": true,
+      "detail": "chain ok"
+    },
+    {
+      "name": "minus_V11_P-LNW_count_10",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "minus_V11_no_authorization",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "same_application_after_vote_withdrawal_returns_no_auth",
+      "ok": true,
+      "detail": [
+        "no majority-passed package authorization for proposal 'P-LNW': 查回无授权"
+      ]
+    },
+    {
+      "name": "each_of_11_coalition_votes_is_pivotal",
+      "ok": true,
+      "detail": [
+        {
+          "withdrawn": "V01",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V02",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V03",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V04",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V05",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V06",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V07",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V08",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V09",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V10",
+          "count": 10,
+          "authorized": false
+        },
+        {
+          "withdrawn": "V11",
+          "count": 10,
+          "authorized": false
+        }
+      ]
+    },
+    {
+      "name": "drn_payment_blocked_when_acceptance_withdrawn",
+      "ok": true,
+      "detail": [
+        "acceptance status is 'withdrawn' (need 'accepted'); acceptance_id=ACC-DRN-L-01"
+      ]
+    },
+    {
+      "name": "WAL_still_payable_independently",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "WAL_independent_voucher_issued_and_sealed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "acceptance_scenario_chain_intact",
+      "ok": true,
+      "detail": "chain ok"
+    },
+    {
+      "name": "reopen_query_by_proposal_finds_2_vouchers_total_6000",
+      "ok": true,
+      "detail": "vouchers=2 total=6000"
+    },
+    {
+      "name": "reopen_query_by_receipt_verifies",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "problems": []
+      }
+    },
+    {
+      "name": "reopen_query_by_payee_PAYEE-002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "query_unknown_receipt_returns_not_found",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "late_alt_admissible_caps_and_conditions",
+      "ok": true,
+      "detail": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-ALT'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 7350 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ]
+    },
+    {
+      "name": "late_alt_consumes_exactly_V08_V11_conditional_opinions",
+      "ok": true,
+      "detail": [
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "name": "late_direct_V01_V07_not_transferable",
+      "ok": true,
+      "detail": {
+        "still_consumable_conditional_ballot_ids": [
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ],
+        "direct_pinned_to_original_revision_not_transferable": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07"
+        ],
+        "note": "Conditional votes whose written boundary the alternative meets remain consumable; direct signatures pinned to the published rev-1 whole package do not extend to the changed detail."
+      }
+    },
+    {
+      "name": "late_new_vote_imported_and_matches",
+      "ok": true,
+      "detail": [
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V21"
+      ]
+    },
+    {
+      "name": "late_new_acceptance_imported",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "late_amendment_paid_4050_and_sealed",
+      "ok": true,
+      "detail": {
+        "voucher_no": "RCPT-LATE-2026-0001",
+        "receipt_no": "RCPT-LATE-2026-0001",
+        "payee_name": "城东排水工程队",
+        "amount": 4050,
+        "item_code": "DRN",
+        "detail_id": "DRN-ALT",
+        "budget_consumption": {
+          "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+          "proposal_id": "P-LNW",
+          "item_code": "DRN",
+          "detail_id": "DRN-ALT",
+          "approved_quota": 4050,
+          "consumed_before": 0,
+          "consumed": 4050,
+          "remaining_after": 0
+        },
+        "seal_ok": true,
+        "seal_problems": []
+      }
+    },
+    {
+      "name": "late_chain_intact",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "message": "chain ok",
+        "events": 6
+      }
+    },
+    {
+      "name": "late_receipt_query_found",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "artifacts": {
+    "authorization_baseline": "/workspace/out/authorization_baseline.json",
+    "voucher_DRN": "/workspace/out/voucher_DRN.json",
+    "voucher_WAL": "/workspace/out/voucher_WAL.json",
+    "query_results": "/workspace/out/query_results.json",
+    "minus_v11": "/workspace/out/scenarios/minus_v11/payment_decision_minus_V11.json",
+    "acceptance_withdrawn": "/workspace/out/scenarios/acceptance_withdrawn/payment_decision_drn_no_acceptance.json",
+    "late_report": "/workspace/out/late_branch_report.json"
+  },
+  "money_trail_main_store": {
+    "RCPT-2026-0001": {
+      "item": "DRN",
+      "amount": 4200,
+      "payee": "PAYEE-001"
+    },
+    "RCPT-2026-0002": {
+      "item": "WAL",
+      "amount": 1800,
+      "payee": "PAYEE-002"
+    }
+  },
+  "money_trail_late_store": {
+    "RCPT-LATE-2026-0001": {
+      "item": "DRN",
+      "detail": "DRN-ALT",
+      "amount": 4050,
+      "payee": "PAYEE-001"
+    }
+  }
+}

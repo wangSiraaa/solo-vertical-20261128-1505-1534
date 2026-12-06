@@ -1,0 +1,9 @@
+[
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "late_substitution",
+    "request_id": "PR-ALT-01",
+    "decision": "PAYABLE",
+    "reason_codes": []
+  }
+]
