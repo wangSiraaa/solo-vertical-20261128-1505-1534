@@ -1,0 +1,38 @@
+test_cli_writes_report_file (test_paper_review.AnomalyAndCliTests.test_cli_writes_report_file) ... ok
+test_full_demo_report_is_json_serializable_and_reconciled (test_paper_review.AnomalyAndCliTests.test_full_demo_report_is_json_serializable_and_reconciled) ... ok
+test_late_duplicate_and_missing_beat_are_separated_and_chain_continues (test_paper_review.AnomalyAndCliTests.test_late_duplicate_and_missing_beat_are_separated_and_chain_continues) ... ok
+test_both_routes_reconcile_to_same_occupancy (test_paper_review.SameBeatTieAndSeatTests.test_both_routes_reconcile_to_same_occupancy) ... ok
+test_cold_storage_blocks_package_replay_but_signed_prefix_remains (test_paper_review.SameBeatTieAndSeatTests.test_cold_storage_blocks_package_replay_but_signed_prefix_remains) ... ok
+test_historical_receipt_queries_prefix_timing_and_first_cross (test_paper_review.SameBeatTieAndSeatTests.test_historical_receipt_queries_prefix_timing_and_first_cross) ... ok
+test_late_review_and_later_allocation_cannot_rewrite_beat_two (test_paper_review.SameBeatTieAndSeatTests.test_late_review_and_later_allocation_cannot_rewrite_beat_two) ... ok
+test_two_sheets_cross_beat_two_and_lower_registration_wins (test_paper_review.SameBeatTieAndSeatTests.test_two_sheets_cross_beat_two_and_lower_registration_wins) ... ok
+test_adjacent_equal_prices_are_rejected (test_paper_review.SignatureAndTamperTests.test_adjacent_equal_prices_are_rejected) ... ok
+test_first_crossing_uses_inclusive_threshold (test_paper_review.SignatureAndTamperTests.test_first_crossing_uses_inclusive_threshold) ... ok
+test_tampered_market_version_in_package_is_detected (test_paper_review.SignatureAndTamperTests.test_tampered_market_version_in_package_is_detected) ... ok
+test_tampered_receipt_and_signature_are_detected (test_paper_review.SignatureAndTamperTests.test_tampered_receipt_and_signature_are_detected) ... ok
+test_earlier_cross_outside_window_is_not_retroactive (test_paper_review.TextbookRuleTests.test_earlier_cross_outside_window_is_not_retroactive) ... ok
+test_exact_three_beat_examples (test_paper_review.TextbookRuleTests.test_exact_three_beat_examples) ... ok
+test_later_miss_does_not_revoke_beat_two_case (test_paper_review.TextbookRuleTests.test_later_miss_does_not_revoke_beat_two_case) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.089s
+
+OK
+========================================================================
+纸面策略盘后评议软件 · 授课演练
+核心结论： 不会。第二次押中形成的首过领案凭据按当时封存版本和资本前缀固定；之后失手只改变期末资本，不能抹掉观察窗口内第二拍的首次越线与占席。
+------------------------------------------------------------------------
+教材三例
+  HHM                      caps=['1', '3/2', '9/4', '9/8'] first_cross=2 case=YES chain=OK
+  HMH                      caps=['1', '3/2', '3/4', '9/8'] first_cross=None case=NO chain=OK
+  HHM-WINDOW-B3-ONLY       caps=['1', '3/2', '9/4', '9/8'] first_cross=2 case=NO chain=OK
+------------------------------------------------------------------------
+两份同拍碰线答卷（同一席位、同一值班人）
+  SHEET-REG-001 reg=1 caps=['1', '3/2', '9/4', '27/8'] cross=B2 -> CASE-DRILL-TIE-B2-B02-R001
+  SHEET-REG-002 reg=2 caps=['1', '3/2', '9/4', '9/8'] cross=B2 -> OVERFLOW-0001
+冷存演练: signed_route_after_cold=True package_cold_replay=False after_retrieval=True
+期末对账: reconciled=True signed_cases=1 package_cases=1 manifest_sig=True
+------------------------------------------------------------------------
+异常演练: {'1': 'EFFECTIVE', '2': 'DUPLICATE_AMBIGUOUS', '3': 'MISSING', '4': 'LATE'} receipt_beats= [1, 2, 3, 4]
+========================================================================
+Full JSON report written to /tmp/tmpsu3fdsgj/report.json
