@@ -1,0 +1,18 @@
+========================================================================
+纸面策略盘后评议软件 · 授课演练
+核心结论： 不会。第二次押中形成的首过领案凭据按当时封存版本和资本前缀固定；之后失手只改变期末资本，不能抹掉观察窗口内第二拍的首次越线与占席。
+------------------------------------------------------------------------
+教材三例
+  HHM                      caps=['1', '3/2', '9/4', '9/8'] first_cross=2 case=YES chain=OK
+  HMH                      caps=['1', '3/2', '3/4', '9/8'] first_cross=None case=NO chain=OK
+  HHM-WINDOW-B3-ONLY       caps=['1', '3/2', '9/4', '9/8'] first_cross=2 case=NO chain=OK
+------------------------------------------------------------------------
+两份同拍碰线答卷（同一席位、同一值班人）
+  SHEET-REG-001 reg=1 caps=['1', '3/2', '9/4', '27/8'] cross=B2 -> CASE-DRILL-TIE-B2-B02-R001
+  SHEET-REG-002 reg=2 caps=['1', '3/2', '9/4', '9/8'] cross=B2 -> OVERFLOW-0001
+冷存演练: signed_route_after_cold=True package_cold_replay=False after_retrieval=True
+期末对账: reconciled=True signed_cases=1 package_cases=1 manifest_sig=True
+------------------------------------------------------------------------
+异常演练: {'1': 'EFFECTIVE', '2': 'DUPLICATE_AMBIGUOUS', '3': 'MISSING', '4': 'LATE'} receipt_beats= [1, 2, 3, 4]
+========================================================================
+Full JSON report written to /workspace/artifacts/reconciliation-report.json
