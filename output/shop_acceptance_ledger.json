@@ -1,0 +1,257 @@
+{
+  "shop_id": "GY-ACCEPT-01",
+  "name": "验收公益店",
+  "clock": "2026-12-02T12:00:00+08:00",
+  "banquets": [
+    {
+      "code": "ELDER",
+      "name": "老人餐",
+      "seats_total": 6,
+      "custom": false
+    },
+    {
+      "code": "CHILDREN",
+      "name": "儿童餐",
+      "seats_total": 4,
+      "custom": true
+    }
+  ],
+  "seats_remaining": {
+    "ELDER": 3,
+    "CHILDREN": 3
+  },
+  "devices": [
+    {
+      "device_id": "SPLIT-01",
+      "name": "班次唯一可拆券设备",
+      "reissue_capacity": 1,
+      "jobs_used": 1,
+      "remaining_jobs": 0
+    }
+  ],
+  "credentials": [
+    {
+      "new_no": "NV-ACC-0001",
+      "holder_id": "H-ACC-1",
+      "conversion_id": "CV-0001",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "new_voucher",
+      "parent_no": null,
+      "state": "consumed",
+      "reissue_children": [],
+      "note": "",
+      "lots": [
+        {
+          "lot_id": "NV-ACC-0001#P1",
+          "seq": 1,
+          "source_old_no": "OLD-A1",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": true
+        },
+        {
+          "lot_id": "NV-ACC-0001#P2",
+          "seq": 2,
+          "source_old_no": "OLD-A2",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "consumed": true
+        }
+      ]
+    },
+    {
+      "new_no": "NV-ACC-0002",
+      "holder_id": "H-ACC-2",
+      "conversion_id": "CV-0002",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "new_voucher",
+      "parent_no": null,
+      "state": "reissued",
+      "reissue_children": [
+        "NV-ACC-0002-S1",
+        "NV-ACC-0002-S2"
+      ],
+      "note": "",
+      "lots": [
+        {
+          "lot_id": "NV-ACC-0002#P1",
+          "seq": 1,
+          "source_old_no": "OLD-B1",
+          "donation_id": "D-CHILD-2026",
+          "scope": "CHILDREN",
+          "consumed": true
+        },
+        {
+          "lot_id": "NV-ACC-0002#P2",
+          "seq": 2,
+          "source_old_no": "OLD-B2",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": true
+        }
+      ]
+    },
+    {
+      "new_no": "NV-ACC-0003",
+      "holder_id": "H-ACC-3",
+      "conversion_id": "CV-0003",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "new_voucher",
+      "parent_no": null,
+      "state": "issued",
+      "reissue_children": [],
+      "note": "",
+      "lots": [
+        {
+          "lot_id": "NV-ACC-0003#P1",
+          "seq": 1,
+          "source_old_no": "OLD-C1",
+          "donation_id": "D-CHILD-2026",
+          "scope": "CHILDREN",
+          "consumed": false
+        },
+        {
+          "lot_id": "NV-ACC-0003#P2",
+          "seq": 2,
+          "source_old_no": "OLD-C2",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": false
+        }
+      ]
+    },
+    {
+      "new_no": "NV-ACC-0002-S1",
+      "holder_id": "H-ACC-2",
+      "conversion_id": "CV-0002",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "split_child",
+      "parent_no": "NV-ACC-0002",
+      "state": "consumed",
+      "reissue_children": [],
+      "note": "由 NV-ACC-0002 经 SPLIT-01 换发",
+      "lots": [
+        {
+          "lot_id": "NV-ACC-0002#P1",
+          "seq": 1,
+          "source_old_no": "OLD-B1",
+          "donation_id": "D-CHILD-2026",
+          "scope": "CHILDREN",
+          "consumed": true
+        }
+      ]
+    },
+    {
+      "new_no": "NV-ACC-0002-S2",
+      "holder_id": "H-ACC-2",
+      "conversion_id": "CV-0002",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "split_child",
+      "parent_no": "NV-ACC-0002",
+      "state": "consumed",
+      "reissue_children": [],
+      "note": "由 NV-ACC-0002 经 SPLIT-01 换发",
+      "lots": [
+        {
+          "lot_id": "NV-ACC-0002#P2",
+          "seq": 2,
+          "source_old_no": "OLD-B2",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": true
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-00001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E1",
+      "credential_no": "NV-ACC-0001",
+      "lot_id": "NV-ACC-0001#P1",
+      "source_old_no": "OLD-A1",
+      "donation_id": "D-ELDER",
+      "scope": "ELDER",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00002",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E1",
+      "credential_no": "NV-ACC-0001",
+      "lot_id": "NV-ACC-0001#P2",
+      "source_old_no": "OLD-A2",
+      "donation_id": "D-ALL",
+      "scope": "ALL",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00003",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E2",
+      "credential_no": "NV-ACC-0002-S2",
+      "lot_id": "NV-ACC-0002#P2",
+      "source_old_no": "OLD-B2",
+      "donation_id": "D-ELDER",
+      "scope": "ELDER",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00004",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "CHILDREN",
+      "banquet_name": "儿童餐",
+      "order_id": "T-ACC-C1",
+      "credential_no": "NV-ACC-0002-S1",
+      "lot_id": "NV-ACC-0002#P1",
+      "source_old_no": "OLD-B1",
+      "donation_id": "D-CHILD-2026",
+      "scope": "CHILDREN",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    }
+  ],
+  "pending": [],
+  "reissues": [
+    {
+      "reissue_id": "RIS-0001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "device_id": "SPLIT-01",
+      "parent_no": "NV-ACC-0002",
+      "child_nos": [
+        "NV-ACC-0002-S1",
+        "NV-ACC-0002-S2"
+      ],
+      "source_old_nos": [
+        "OLD-B1",
+        "OLD-B2"
+      ],
+      "jobs_used_after": 1
+    }
+  ],
+  "claimed_lot_ids": [
+    "NV-ACC-0001#P1",
+    "NV-ACC-0001#P2",
+    "NV-ACC-0002#P1",
+    "NV-ACC-0002#P2"
+  ],
+  "seq": {
+    "claim": 4,
+    "pending": 0,
+    "reissue": 1
+  }
+}
