@@ -1,0 +1,23 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_terms",
+    "terms_id": "TERMS-S4-CA-CB-K1",
+    "version": 1,
+    "supersedes": null,
+    "season_id": "S4-EXCEPT",
+    "issuer": "任命委员会",
+    "incumbent": "cb",
+    "challenger": "ca",
+    "min_lead": 1,
+    "lead_definition": "完整名次表中 pos(incumbent) - pos(challenger) 的最小可能值（最小保证领先数）须 >= min_lead",
+    "decision_rule": "每个满足全部有效约束的完整名次表都使挑战者领先在岗者至少 min_lead 名，才核准交任；否则保留现任或暂缓。",
+    "issued_at": "2026-12-01T16:00:00Z",
+    "note": "环季任命请求：环戊挑战环己（门槛1）；全局有环且缺卷"
+  },
+  "canonical_sha256": "95d9aa83288b3770394a39e18952fea85556110ec9b2252b0b59cee46a665f1d",
+  "signature": "b389989c54c419bd4af05211dc88c7ef3d046383f806ce25a6eb1e78d1e3fd6b",
+  "issued_at": "2026-12-01T16:00:00Z"
+}

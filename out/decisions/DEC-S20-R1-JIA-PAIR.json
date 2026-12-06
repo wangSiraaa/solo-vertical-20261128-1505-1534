@@ -1,0 +1,104 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "committee-main",
+  "payload": {
+    "kind": "appointment_decision",
+    "decision_id": "DEC-S20-R1-JIA-PAIR",
+    "request_id": "REQ-S20-R1",
+    "season_id": "S20-SEASON",
+    "route": "pair_certificate",
+    "decided_at": "2026-12-01T09:15:00Z",
+    "terms_ref": {
+      "terms_id": "TERMS-S20-T1-JIA-K2",
+      "version": 1,
+      "incumbent": "bing",
+      "challenger": "jia",
+      "min_lead": 2,
+      "terms_hash": "3675a6e6d5b0fe0d405c15eade47e3f6493c956145ebef6a894858ee8399769a",
+      "terms_signature": "a2cc41773e89049aea99ec4987d4d67b7b8d60aaa5280e6ae02c3a8abfce9496",
+      "terms_seal_id": "committee-main"
+    },
+    "evaluation_ref": {
+      "cert_kind": "evaluation_certificate_pair",
+      "cert_id": "PAIR-S20-SEASON-jia-bing-v1",
+      "cert_hash": "6d117098b0ea6feaa66ac67dc7e6fb2f183fed55c23b71c96a01f45a5f1c19ec",
+      "cert_canonical_sha256": "6d117098b0ea6feaa66ac67dc7e6fb2f183fed55c23b71c96a01f45a5f1c19ec",
+      "cert_signature": "f938a69381e4230a44e6797eb69489ef241fb0771f0d5690122e688e4fd80f3c",
+      "cert_seal_id": "desk-main"
+    },
+    "evaluation": {
+      "handover_authorized": false,
+      "verdict": "RETAIN_INCUMBENT",
+      "guaranteed_lead": 1,
+      "required_lead": 2,
+      "witness_order": [
+        "jia",
+        "bing",
+        "yi",
+        "ding",
+        "wu",
+        "t06",
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12",
+        "t13",
+        "t14",
+        "t15",
+        "t16",
+        "t17",
+        "t18",
+        "t19",
+        "t20"
+      ],
+      "witness_check": {
+        "legal": true,
+        "problems": [],
+        "lead": 1,
+        "positions": {
+          "jia": 1,
+          "bing": 2
+        }
+      },
+      "blockers": [],
+      "reasons": [
+        "最小保证领先仅 1 名 < 约定 2 名；存在合法完整名次使挑战者领先不足（见证顺序 ['jia', 'bing', 'yi', 'ding', 'wu', 't06', 't07', 't08', 't09', 't10', 't11', 't12', 't13', 't14', 't15', 't16', 't17', 't18', 't19', 't20'] 中位置 {'jia': 1, 'bing': 2}）；保留在岗模型，不核准交任。"
+      ],
+      "replay": {
+        "signature_ok": true,
+        "signature_reason": "ok",
+        "settlements_replayed": 1,
+        "settlement_failures": [],
+        "constraint_mismatches": [],
+        "graph_errors": [],
+        "replay_ok": true
+      },
+      "witness_positions": {
+        "jia": 1,
+        "bing": 2
+      },
+      "witness_from": "desk_signed_and_independently_verified",
+      "sufficiency_check": {
+        "method": "weak_component_closure_of_pair",
+        "included_edge_ids": [
+          "EDGE-M20_1"
+        ],
+        "included_match_ids": [
+          "M20_1"
+        ],
+        "full_edge_count": 2,
+        "subset_guaranteed_lead": 1,
+        "full_guaranteed_lead": 1,
+        "guarantee_preserved": true,
+        "canonical_witness_identical_on_subset": true,
+        "full_cycle_count": 0
+      }
+    }
+  },
+  "canonical_sha256": "e048c6381c11da6bc3294ce03826bf6e28ebba4b93ed6b91c97b80448320a759",
+  "signature": "7893fcf02f83304622536357badc938479dd3d90efe2abc6ad8d785679bac17c",
+  "issued_at": "2026-12-01T09:15:00Z"
+}

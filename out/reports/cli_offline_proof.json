@@ -1,0 +1,23 @@
+{
+  "cli_verify_full_s20": {
+    "returncode": 0,
+    "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 2,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+    "stderr_tail": ""
+  },
+  "cli_verify_pair_r2": {
+    "returncode": 0,
+    "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 1,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+    "stderr_tail": ""
+  },
+  "cli_verify_s3_v1": {
+    "returncode": 0,
+    "stdout_tail": "{\n  \"signature_ok\": true,\n  \"signature_reason\": \"ok\",\n  \"settlements_replayed\": 2,\n  \"settlement_failures\": [],\n  \"constraint_mismatches\": [],\n  \"graph_errors\": [],\n  \"cycles\": [],\n  \"replay_ok\": true\n}\n",
+    "stderr_tail": ""
+  },
+  "cli_decide_r2": {
+    "returncode": 0,
+    "stdout": "{\n  \"decision_id\": \"DEC-CLI-TERMS-S20-T2-DING-K2-CERT-S20-FULL-v1\",\n  \"decision_path\": \"/workspace/out/decisions/DEC-CLI-S20-R2-DING-OFFLINE.json\",\n  \"verdict\": \"RETAIN_INCUMBENT\",\n  \"handover_authorized\": false,\n  \"guaranteed_lead\": -18,\n  \"required_lead\": 2,\n  \"witness_order\": [\n    \"jia\",\n    \"bing\",\n    \"yi\",\n    \"wu\",\n    \"t06\",\n    \"t07\",\n    \"t08\",\n    \"t09\",\n    \"t10\",\n    \"t11\",\n    \"t12\",\n    \"t13\",\n    \"t14\",\n    \"t15\",\n    \"t16\",\n    \"t17\",\n    \"t18\",\n    \"t19\",\n    \"t20\",\n    \"ding\"\n  ],\n  \"reasons\": [\n    \"最小保证领先仅 -18 名 < 约定 2 名；存在合法完整名次使挑战者领先不足（见证顺序 ['jia', 'bing', 'yi', 'wu', 't06', 't07', 't08', 't09', 't10', 't11', 't12', 't13', 't14', 't15', 't16', 't17', 't18', 't19', 't20', 'ding'] 中位置 {'ding': 20, 'bing': 2}）；保留在岗模型，不核准交任。\"\n  ]\n}\n",
+    "stderr": "",
+    "decision_path": "/workspace/out/decisions/DEC-CLI-S20-R2-DING-OFFLINE.json"
+  }
+}
