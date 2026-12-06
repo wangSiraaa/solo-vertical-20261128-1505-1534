@@ -1,0 +1,12 @@
+[
+  {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+    "proposal_id": "P-LNW",
+    "item_code": "DRN",
+    "detail_id": "DRN-ALT",
+    "approved_quota": 4050,
+    "consumed_before": 0,
+    "consumed": 4050,
+    "remaining_after": 0
+  }
+]
