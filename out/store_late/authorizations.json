@@ -1,0 +1,79 @@
+[
+  {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+    "round_id": "LH-2026-Q4",
+    "proposal_id": "P-LNW",
+    "proposal_no": "P-LNW",
+    "revision": "rev-2",
+    "title": "左排水替代明细（封票后到达，同提案号修订版）",
+    "issued_at": "2026-12-04T15:36:58+00:00",
+    "status": "authorized",
+    "consent_basis": {
+      "rule": "atomic whole-package strict majority; no cross-ballot item stitching",
+      "valid_ballot_count": 21,
+      "majority_threshold": 11,
+      "support_count": 5,
+      "support_ballot_ids": [
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V21"
+      ],
+      "pivotal_ballot_ids": []
+    },
+    "approved_lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-ALT",
+        "detail_name": "排水替代明细（左线范围内优化走线，同管径等级）",
+        "approved_quota": 4050,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A",
+          "PUB-DRN-SPEC-B"
+        ]
+      },
+      {
+        "item_code": "NLT",
+        "role": "night_light",
+        "detail_id": "NLT-STD",
+        "detail_name": "LED 夜灯 30 盏（不变）",
+        "approved_quota": 1500,
+        "unit": "盏",
+        "condition_tags": []
+      },
+      {
+        "item_code": "WAL",
+        "role": "wall_repair",
+        "detail_id": "WAL-STD",
+        "detail_name": "沿街围墙修缮 50 米（不变）",
+        "approved_quota": 1800,
+        "unit": "米",
+        "condition_tags": []
+      }
+    ],
+    "approved_total": 7350,
+    "round_budget_cap": 10000,
+    "cap_headroom_not_assigned": 2650,
+    "budget_discipline": "approved quota is allocated per item line; the round cap headroom and any unspent line balance stay tied to their line and are NOT a reassignable change pot",
+    "prerequisite_checks": [],
+    "amendment_basis": {
+      "mechanism": "conditional_boundary_continuation",
+      "original_authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "carried_boundary_ballot_ids": [
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ],
+      "imported_supplementary_ballot_id": "V21",
+      "strict_revision_tally": {
+        "support": 5,
+        "threshold": 11
+      },
+      "rule": "The alternative meets the published conditions and stays within the original envelope; the pre-collected conditional boundaries carry the authorization forward to revision rev-2, and the imported vote is the recorded supplementary confirmation."
+    }
+  }
+]

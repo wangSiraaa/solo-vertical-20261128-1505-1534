@@ -1,0 +1,57 @@
+[
+  {
+    "withdrawn": "V01",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V02",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V03",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V04",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V05",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V06",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V07",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V08",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V09",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V10",
+    "count": 10,
+    "authorized": false
+  },
+  {
+    "withdrawn": "V11",
+    "count": 10,
+    "authorized": false
+  }
+]
