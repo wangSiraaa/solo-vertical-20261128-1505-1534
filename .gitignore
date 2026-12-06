@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 练习账套与运行产物（保留仓库里的两份 transcript 作为演练记录）
+/workshop_data/
+/demo_workspace/
+*.tmp-*
+
+# 系统/编辑器
+.DS_Store
