@@ -1,0 +1,786 @@
+演练账套（全新）：/workspace/demo_workspace
+本程序只在本机运行：不联网、不上传；姓名只写在 private/apprentices.txt 与 private/roster_map.json。
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第零幕 · 建账与柜位布置（库管/协会准备）
+█   协会建立本期 P202612（2026年12月申领期）的签发簿；站点布置柜位与料盒。
+█   乙站：板材柜位 2 盒（BOX-B-BOARD-01/02）+ 电工料柜位 1 盒（BOX-B-ELEC-01）；
+█   甲站：电工料柜位 1 盒（BOX-A-ELEC-01）。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 01 ── 时钟=2026-12-04T08:30:00+08:00
+$ python -m workshop.cli init
+✅ 账套已初始化：/workspace/demo_workspace
+· 链簿高度 1（GENESIS 已写入）
+· 本地签认密钥：association.key, keeper.key, station_A.key, station_B.key（仅本机练习用）
+· 下一步：slot ensure / box add 布置柜位料盒；issue 签发匿名券
+
+── 步骤 02 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli slot ensure --station B --material BOARD --slot-id SLOT-B-BOARD-01 --date 2026-12-04
+✅ 柜位 SLOT-B-BOARD-01（乙站 / BOARD / 2026-12-04）已建立，开放=True
+
+── 步骤 03 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli box add --slot-id SLOT-B-BOARD-01 --box-id BOX-B-BOARD-01
+✅ 料盒 BOX-B-BOARD-01 已上架到 SLOT-B-BOARD-01，状态 READY
+
+── 步骤 04 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli box add --slot-id SLOT-B-BOARD-01 --box-id BOX-B-BOARD-02
+✅ 料盒 BOX-B-BOARD-02 已上架到 SLOT-B-BOARD-01，状态 READY
+
+── 步骤 05 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli slot ensure --station B --material ELEC --slot-id SLOT-B-ELEC-01 --date 2026-12-04
+✅ 柜位 SLOT-B-ELEC-01（乙站 / ELEC / 2026-12-04）已建立，开放=True
+
+── 步骤 06 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli box add --slot-id SLOT-B-ELEC-01 --box-id BOX-B-ELEC-01
+✅ 料盒 BOX-B-ELEC-01 已上架到 SLOT-B-ELEC-01，状态 READY
+
+── 步骤 07 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli slot ensure --station A --material ELEC --slot-id SLOT-A-ELEC-01 --date 2026-12-04
+✅ 柜位 SLOT-A-ELEC-01（甲站 / ELEC / 2026-12-04）已建立，开放=True
+
+── 步骤 08 ── 时钟=2026-12-04T08:35:00+08:00
+$ python -m workshop.cli box add --slot-id SLOT-A-ELEC-01 --box-id BOX-A-ELEC-01
+✅ 料盒 BOX-A-ELEC-01 已上架到 SLOT-A-ELEC-01，状态 READY
+
+── 步骤 09 ── 时钟=2026-12-04T08:36:00+08:00
+$ python -m workshop.cli cabinet status
+柜位与料盒实况（站点自管柜账）：
+  [B] SLOT-B-BOARD-01 BOARD 2026-12-04 开放
+      - BOX-B-BOARD-01  READY
+      - BOX-B-BOARD-02  READY
+  [B] SLOT-B-ELEC-01 ELEC 2026-12-04 开放
+      - BOX-B-ELEC-01  READY
+  [A] SLOT-A-ELEC-01 ELEC 2026-12-04 开放
+      - BOX-A-ELEC-01  READY
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第一幕 · 普通日：乙站一张未取的合规板材票，柜门实际划走一盒
+█   协会用本地签认为学徒林一签发 BOARD 资格；柜员从乙站自己的领料入口核验签发簿，
+█   登记一次交料，柜门解锁、BOX-B-BOARD-01 划走，出柜面回条。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 10 ── 时钟=2026-12-04T08:40:00+08:00
+$ python -m workshop.cli issue --material BOARD --deadline 2026-12-31T18:00:00+08:00 --name 林一
+✅ 协会签发簿已生成资格（ISSUE 高度 #2）
+· MARKER 本期一次性标记 : MK-202612-5025D61B
+· 料类                 : BOARD 板材练习盒
+· 截止                 : 2026-12-31T18:00:00+08:00
+· 期次                 : P202612 2026年12月申领期
+· 绑定站点             : 通用（两站可核兑）
+· 凭据文件             : /workspace/demo_workspace/tickets/MK-202612-5025D61B.cred.json
+· 本地名单登记姓名     : 林一
+  [断言通过] 第一幕凭据已由签发簿生成并落盘
+
+── 步骤 11 ── 时钟=2026-12-04T09:00:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-5025D61B.cred.json --box-id BOX-B-BOARD-01 --request-id REQ-MORNING-LINYI-001
+✅ 乙站 已从柜位 SLOT-B-BOARD-01 实际划走 BOX-B-BOARD-01（BOARD）
+· 柜面领料号 SLIP-B-20261204-0001
+· MARKER MK-202612-5025D61B  料盒 BOX-B-BOARD-01  模式 ONLINE
+· 已上链 REDEEM 高度 #3
+· 回条文本：/workspace/demo_workspace/receipts/SLIP-B-20261204-0001.txt
+  [断言通过] 乙站板材盒 BOX-B-BOARD-01 已从柜门实际划走（TAKEN）
+  [断言通过] 该回条对应恰好 1 次划盒事件
+  👉 柜员误把同一张来单又录了一遍（相同 REQ）——必须幂等，不能再交一盒：
+
+── 步骤 12 ── 时钟=2026-12-04T09:01:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-5025D61B.cred.json --box-id BOX-B-BOARD-01 --request-id REQ-MORNING-LINYI-001
+✅ 同一来单重复提交，返回原回条，未再交料
+· 幂等命中：未产生新交料、未划新盒
+· 柜面领料号 SLIP-B-20261204-0001
+· MARKER MK-202612-5025D61B  料盒 BOX-B-BOARD-01  模式 ONLINE
+· 离线事件 None 待 sync 上传；回条文件 None
+· 回条文本：None
+  [断言通过] 同来单重输返回原回条
+  [断言通过] 乙站全天划盒事件仍只有 1 次（板材）
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第二幕 · 只在链簿撤掉该张券：撤销前交料记录保留；有库存也不再交
+█   2a 对第一幕已交料的 M1 在有效高度撤销：链是只追加的，REDEEM 与柜门记录都保留；
+█   2b 另给赵二一张未取的板材票 M2，链簿撤销后乙柜里 BOX-B-BOARD-02 原样在柜，仍必须拒交。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 13 ── 时钟=2026-12-04T09:10:00+08:00
+$ python -m workshop.cli revoke --marker MK-202612-5025D61B --reason 演练：协会在有效高度撤销已兑券
+✅ 已在链簿有效高度 #4 撤销 MK-202612-5025D61B
+· 撤销时刻 2026-12-04T09:10:00+08:00；撤销前已交料记录数：1（保留不删）
+· 此后任何站点核验该标记都会被 E_REVOKED 拒绝，库存不变也不交
+
+── 步骤 14 ── 时钟=2026-12-04T09:12:00+08:00
+$ python -m workshop.cli receipt query --slip SLIP-B-20261204-0001
+柜面回条查询结果：
+  领料号 SLIP-B-20261204-0001 | 乙站 | 2026-12-04T09:00:00+08:00 | 模式 ONLINE
+  料类 BOARD | 料盒 BOX-B-BOARD-01 | 柜位 SLOT-B-BOARD-01
+  MARKER MK-202612-5025D61B → 链上阶段 CONSUMED_THEN_REVOKED
+  链上兑销：高度 #3 乙站 回条 SLIP-B-20261204-0001 盒 BOX-B-BOARD-01 来源 online
+  撤销事件：高度 #4 2026-12-04T09:10:00+08:00 原因：演练：协会在有效高度撤销已兑券
+  [断言通过] 凭柜面领料号查到：撤销前确实交料的记录完整保留
+
+── 步骤 15 ── 时钟=2026-12-04T09:20:00+08:00
+$ python -m workshop.cli issue --material BOARD --deadline 2026-12-31T18:00:00+08:00 --name 赵二
+✅ 协会签发簿已生成资格（ISSUE 高度 #5）
+· MARKER 本期一次性标记 : MK-202612-E009E111
+· 料类                 : BOARD 板材练习盒
+· 截止                 : 2026-12-31T18:00:00+08:00
+· 期次                 : P202612 2026年12月申领期
+· 绑定站点             : 通用（两站可核兑）
+· 凭据文件             : /workspace/demo_workspace/tickets/MK-202612-E009E111.cred.json
+· 本地名单登记姓名     : 赵二
+
+── 步骤 16 ── 时钟=2026-12-04T09:25:00+08:00
+$ python -m workshop.cli revoke --marker MK-202612-E009E111 --reason 演练：撤销未取券
+✅ 已在链簿有效高度 #6 撤销 MK-202612-E009E111
+· 撤销时刻 2026-12-04T09:25:00+08:00；撤销前已交料记录数：0（保留不删）
+· 此后任何站点核验该标记都会被 E_REVOKED 拒绝，库存不变也不交
+
+── 步骤 17 ── 时钟=2026-12-04T09:30:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-E009E111.cred.json --box-id BOX-B-BOARD-02 --request-id REQ-REV-ZHAOER-001
+✗ 柜面拒绝 [E_REVOKED] 标记 MK-202612-E009E111 已在链簿有效高度 #6 被协会撤销（2026-12-04T09:25:00+08:00）；即使柜里有料也不得交料。撤销前已交料的记录仍保留在链簿与回条中。
+  [断言通过] 链簿已撤 M2，乙站即使有 BOX-B-BOARD-02 也拒绝交料
+  [断言通过] 撤销只改链簿状态：BOX-B-BOARD-02 仍 READY，原库存一样不动
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第三幕 · 恢复发券证据，只把乙站当班库存改为零：资格可查证，申请落欠料
+█   协会追加 RESTORE 恢复 M2；库管只调乙站板材当班库存为 0（BOX-B-BOARD-02 退回后仓）。
+█   凭据核验通过但无盒可交 → 登记可追的欠料单 BO，MARKER 仍未消耗。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 18 ── 时钟=2026-12-04T09:40:00+08:00
+$ python -m workshop.cli restore --marker MK-202612-E009E111 --reason 恢复发券证据（演练）
+✅ 已恢复发券证据（RESTORE 高度 #7）：MK-202612-E009E111 重新可查证
+· 注意：恢复只恢复资格有效性；若站点当班库存为 0，仍须走欠料登记
+
+── 步骤 19 ── 时钟=2026-12-04T09:42:00+08:00
+$ python -m workshop.cli chain marker --marker MK-202612-E009E111
+标记 MK-202612-E009E111 链簿时间线（当前阶段 OPEN）：
+  #5    2026-12-04T09:20:00+08:00 ISSUE      actor=association material=BOARD deadline=2026-12-31T18:00:00+08:00 bind=None
+  #6    2026-12-04T09:25:00+08:00 REVOKE     actor=association reason=演练：撤销未取券
+  #7    2026-12-04T09:40:00+08:00 RESTORE    actor=association reason=恢复发券证据（演练）
+
+── 步骤 20 ── 时钟=2026-12-04T09:45:00+08:00
+$ python -m workshop.cli stock set --station B --material BOARD --date 2026-12-04 --ready-count 0
+✅ 库管调整 乙站 BOARD 当班库存 READY=0
+· 退回/撤出的料盒：BOX-B-BOARD-02（已 TAKEN 的交接记录不动）
+
+── 步骤 21 ── 时钟=2026-12-04T09:46:00+08:00
+$ python -m workshop.cli cabinet status --station B
+柜位与料盒实况（站点自管柜账）：
+  [B] SLOT-B-BOARD-01 BOARD 2026-12-04 开放
+      - BOX-B-BOARD-01  TAKEN 回条=SLIP-B-20261204-0001
+      - BOX-B-BOARD-02  WITHDRAWN
+  [B] SLOT-B-ELEC-01 ELEC 2026-12-04 开放
+      - BOX-B-ELEC-01  READY
+  [断言通过] 库管仅调整当班库存：BOX-B-BOARD-02 状态 WITHDRAWN（不影响 M1 的已交记录）
+
+── 步骤 22 ── 时钟=2026-12-04T09:50:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-E009E111.cred.json --request-id REQ-STOCKZERO-001
+✗ 柜面拒绝 [E_NO_BOX] B 站 BOARD 柜位 SLOT-B-BOARD-01 当班可用料盒为 0（可登记欠料）
+  [断言通过] M2 资格有效但乙站板材当班无盒：redeem 明确报 E_NO_BOX
+
+── 步骤 23 ── 时钟=2026-12-04T09:55:00+08:00
+$ python -m workshop.cli backorder --station B --cred /workspace/demo_workspace/tickets/MK-202612-E009E111.cred.json
+✅ 已登记可追欠料单 BO-B-20261204-0001（状态 WAIT_STOCK）
+· MARKER MK-202612-E009E111 资格仍可查证，但本期尚未消耗；链上 BACKORDER 高度 #8
+· 单据文件：/workspace/demo_workspace/backorders/BO-B-20261204-0001.txt；补盒后用同一凭据 redeem 即可串联交料
+  [断言通过] 欠料单已生成
+
+── 步骤 24 ── 时钟=2026-12-04T09:56:00+08:00
+$ python -m workshop.cli receipt query --slip BO-B-20261204-0001
+✅ 欠料单 BO-B-20261204-0001：WAIT_STOCK
+· 站点 B  MARKER MK-202612-E009E111  原因 当班柜位无可用料盒（库管已把当班库存调为 0）
+· 创建 2026-12-04T09:55:00+08:00
+  [断言通过] 欠料单状态可凭单号追查：WAIT_STOCK
+
+── 步骤 25 ── 时钟=2026-12-04T09:57:00+08:00
+$ python -m workshop.cli chain marker --marker MK-202612-E009E111
+标记 MK-202612-E009E111 链簿时间线（当前阶段 BACKORDER_WAIT）：
+  #5    2026-12-04T09:20:00+08:00 ISSUE      actor=association material=BOARD deadline=2026-12-31T18:00:00+08:00 bind=None
+  #6    2026-12-04T09:25:00+08:00 REVOKE     actor=association reason=演练：撤销未取券
+  #7    2026-12-04T09:40:00+08:00 RESTORE    actor=association reason=恢复发券证据（演练）
+  #8    2026-12-04T09:55:00+08:00 BACKORDER  actor=station_B bo=BO-B-20261204-0001 status=WAIT_STOCK
+  [断言通过] 链簿上 M2 阶段为 BACKORDER_WAIT：资格仍能查证，欠料与标记串联可追
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第四幕 · 同一个下午，三次到柜（核心问题：断网半班，同一张匿名券如何只兑一次）
+█   方案：选用题目允许的“预先绑定领用站的离线券”。M-A 绑定甲站 A 且带离线标志，
+█   断网前已在签发簿并封存甲站快照；M-B 是乙站另一张独立资格的通用领料单。
+█   两个站各有一盒同类电工料（BOX-A-ELEC-01 / BOX-B-ELEC-01）。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 26 ── 时钟=2026-12-04T13:30:00+08:00
+$ python -m workshop.cli issue --material ELEC --deadline 2026-12-31T18:00:00+08:00 --name 陈三 --bind-station A --offline
+✅ 协会签发簿已生成资格（ISSUE 高度 #9）
+· MARKER 本期一次性标记 : MK-202612-685E3F3B
+· 料类                 : ELEC 电工练习料盒
+· 截止                 : 2026-12-31T18:00:00+08:00
+· 期次                 : P202612 2026年12月申领期
+· 绑定站点             : A（离线专用券）
+· 凭据文件             : /workspace/demo_workspace/tickets/MK-202612-685E3F3B.cred.json
+· 本地名单登记姓名     : 陈三
+
+── 步骤 27 ── 时钟=2026-12-04T13:35:00+08:00
+$ python -m workshop.cli issue --material ELEC --deadline 2026-12-31T18:00:00+08:00 --name 周四
+✅ 协会签发簿已生成资格（ISSUE 高度 #10）
+· MARKER 本期一次性标记 : MK-202612-95B1F059
+· 料类                 : ELEC 电工练习料盒
+· 截止                 : 2026-12-31T18:00:00+08:00
+· 期次                 : P202612 2026年12月申领期
+· 绑定站点             : 通用（两站可核兑）
+· 凭据文件             : /workspace/demo_workspace/tickets/MK-202612-95B1F059.cred.json
+· 本地名单登记姓名     : 周四
+  👉 同一张 M-A 资格分别在甲站、乙站打印，印出串号不同，但扫码后的 MARKER 相同：
+
+── 步骤 28 ── 时钟=2026-12-04T13:40:00+08:00
+$ python -m workshop.cli print-ticket --cred /workspace/demo_workspace/tickets/MK-202612-685E3F3B.cred.json --station A
+✅ 已打印柜面票（印出串号 PSN-A-20261204-0001）
+· 同一 MARKER MK-202612-685E3F3B 无论印多少次，兑销只认 MARKER
+· 票面文件：/workspace/demo_workspace/tickets/print_PSN-A-20261204-0001.txt
+
+── 步骤 29 ── 时钟=2026-12-04T13:41:00+08:00
+$ python -m workshop.cli print-ticket --cred /workspace/demo_workspace/tickets/MK-202612-685E3F3B.cred.json --station B
+✅ 已打印柜面票（印出串号 PSN-B-20261204-0001）
+· 同一 MARKER MK-202612-685E3F3B 无论印多少次，兑销只认 MARKER
+· 票面文件：/workspace/demo_workspace/tickets/print_PSN-B-20261204-0001.txt
+  [断言通过] 两次印出串号不同：PSN-A-20261204-0001 vs PSN-B-20261204-0001
+  [断言通过] 两张票面文件均含同一签名凭据
+  [断言通过] 两张不同串号票内的 canonical MARKER 都是 MK-202612-685E3F3B
+
+── 步骤 30 ── 时钟=2026-12-04T13:50:00+08:00
+$ python -m workshop.cli link set A offline
+✅ 甲站 链路切换为 offline，已封存签发簿快照高度 #10
+
+── 步骤 31 ── 时钟=2026-12-04T13:51:00+08:00
+$ python -m workshop.cli link status
+链路状态（模拟柜面到联账服务的连接）：
+· 甲站（A）: offline  快照高度=10
+· 乙站（B）: online  快照高度=-
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 到柜 ① 14:00 · 持 M-A 到断线的甲站
+█   甲站入口只用：协会本地签认 + 断网前签发簿快照 + 本站柜账核验；
+█   券预先绑定甲站且为离线券 → 允许离线核兑，柜门划走 BOX-A-ELEC-01，出甲站回条，事件待联账。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 32 ── 时钟=2026-12-04T14:00:00+08:00
+$ python -m workshop.cli redeem --station A --cred /workspace/demo_workspace/tickets/MK-202612-685E3F3B.cred.json --box-id BOX-A-ELEC-01 --request-id REQ-AFTER-A-VISIT1 --print-sn PSN-A-20261204-0001
+✅ 甲站 断网离线核兑成功：已从柜位 SLOT-A-ELEC-01 划走 BOX-A-ELEC-01；回条 SLIP-A-20261204-0001 已出，交料事件 EVT-A-E57AC368AA 待恢复联账后上传
+· 柜面领料号 SLIP-A-20261204-0001
+· MARKER MK-202612-685E3F3B  料盒 BOX-A-ELEC-01  模式 OFFLINE_LOCAL
+· 离线事件 EVT-A-E57AC368AA 待 sync 上传；回条文件 /workspace/demo_workspace/receipts/SLIP-A-20261204-0001.txt
+· 回条文本：/workspace/demo_workspace/receipts/SLIP-A-20261204-0001.txt
+  [断言通过] 到柜①：甲站离线真交料并出回条
+  [断言通过] 甲站电工盒 BOX-A-ELEC-01 已划走
+  [断言通过] 甲站该回条恰有 1 次划盒
+
+── 步骤 33 ── 时钟=2026-12-04T14:01:00+08:00
+$ python -m workshop.cli cabinet status --station A
+柜位与料盒实况（站点自管柜账）：
+  [A] SLOT-A-ELEC-01 ELEC 2026-12-04 开放
+      - BOX-A-ELEC-01  TAKEN 回条=SLIP-A-20261204-0001
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 到柜 ② 14:10 · 同一 M-A（印出串号已不同）到联账乙站排号
+█   乙站链簿此刻仍显示 M-A 未消耗（甲站离线事件尚未上传），且乙柜有同款盒；
+█   但凭据的 bind_station=A：乙站入口在交料前按绑站规则硬拒绝。这正是“同券两站只兑一次”的第一道闸。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 34 ── 时钟=2026-12-04T14:10:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/print_PSN-B-20261204-0001.txt --box-id BOX-B-ELEC-01 --request-id REQ-AFTER-B-VISIT2 --print-sn PSN-B-20261204-0001
+✗ 柜面拒绝 [E_BINDING_MISMATCH] 这张券预先绑定 甲站，不是 乙站 的领料入口；乙站 不得凭它交料。请回绑定站点办理，或在两站联账后由协会/库管走换站续办。
+  [断言通过] 到柜②：乙站拒绝兑甲站绑定券（E_BINDING_MISMATCH），不看纸面串号
+  [断言通过] 拒绝语给出换站续办指引（回甲站办理/联账后查询）
+  [断言通过] 乙站电工盒 BOX-B-ELEC-01 仍 READY：到柜②没有交料
+  👉 换站续办指引已在拒绝语中：回绑定甲站凭离线回条办理；联账后可凭链簿/回条查询最终消耗。
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 到柜 ③ 14:20 · 乙站另外收到一张有独立资格的领料单 M-B
+█   M-B 是独立 MARKER、通用券；乙站联账核验签发簿 → 链上无消耗、未撤销 → 划走 BOX-B-ELEC-01。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 35 ── 时钟=2026-12-04T14:20:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-95B1F059.cred.json --box-id BOX-B-ELEC-01 --request-id REQ-AFTER-B-VISIT3
+✅ 乙站 已从柜位 SLOT-B-ELEC-01 实际划走 BOX-B-ELEC-01（ELEC）
+· 柜面领料号 SLIP-B-20261204-0002
+· MARKER MK-202612-95B1F059  料盒 BOX-B-ELEC-01  模式 ONLINE
+· 已上链 REDEEM 高度 #11
+· 回条文本：/workspace/demo_workspace/receipts/SLIP-B-20261204-0002.txt
+  [断言通过] 到柜③：乙站独立资格正常交料，BOX-B-ELEC-01 划走
+  [断言通过] 乙站该独立回条恰有 1 次划盒
+  👉 对到柜③的来单做一次重输测试（柜员重复录入）：
+
+── 步骤 36 ── 时钟=2026-12-04T14:25:00+08:00
+$ python -m workshop.cli redeem --station B --cred /workspace/demo_workspace/tickets/MK-202612-95B1F059.cred.json --box-id BOX-B-ELEC-01 --request-id REQ-AFTER-B-VISIT3
+✅ 同一来单重复提交，返回原回条，未再交料
+· 幂等命中：未产生新交料、未划新盒
+· 柜面领料号 SLIP-B-20261204-0002
+· MARKER MK-202612-95B1F059  料盒 BOX-B-ELEC-01  模式 ONLINE
+· 离线事件 None 待 sync 上传；回条文件 None
+· 回条文本：None
+  [断言通过] 独立单重输幂等返回原回条
+  [断言通过] 乙站全天划盒共 2 次（上午板材 1 + 下午独立电工 1；到柜②未划）
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第五幕 · 双方恢复联系：甲站上传离线交料，按本期 MARKER 对账到底兑了几回
+█   15:00 甲站恢复联账 → sync 把 LOCAL_REDEEM 作为 OFFLINE_SYNC 的 REDEEM 入链（链上每 MARKER 唯一）；
+█   重复同步幂等；reconcile 折叠链簿+两站柜账，给出每个标记的真实交料次数。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 37 ── 时钟=2026-12-04T15:00:00+08:00
+$ python -m workshop.cli link set A online
+✅ 甲站 链路切换为 online
+
+── 步骤 38 ── 时钟=2026-12-04T15:02:00+08:00
+$ python -m workshop.cli sync --station A
+✅ 甲站 联账同步完成：上传 1 条，幂等已传 0 条
+·   上链 MK-202612-685E3F3B 回条 SLIP-A-20261204-0001 → REDEEM 高度 #12
+· 站点快照已刷新到链头高度 #12
+  [断言通过] 甲站离线交料已上传链簿
+
+── 步骤 39 ── 时钟=2026-12-04T15:03:00+08:00
+$ python -m workshop.cli sync --station A
+✅ 甲站 联账同步完成：上传 0 条，幂等已传 1 条
+· 站点快照已刷新到链头高度 #12
+  [断言通过] 再次同步无重复上链（幂等）
+
+── 步骤 40 ── 时钟=2026-12-04T15:05:00+08:00
+$ python -m workshop.cli reconcile
+本期标记兑销对账（每个 MARKER 本期到底兑了几回）
+  期次 P202612 | 链高度 #12 | 链校验 通过
+  签发标记 4 个 | 实际交料 3 盒 | 欠料记录 1 条 | 双花标记 0 个
+
+  MARKER              料类    绑站   阶段                      链兑  物理  欠料  回条/说明
+  MK-202612-5025D61B  BOARD 通用   CONSUMED_THEN_REVOKED   1     1     0     SLIP-B-20261204-0001
+  MK-202612-E009E111  BOARD 通用   BACKORDER_WAIT          0     0     1     
+  MK-202612-685E3F3B  ELEC  A    CONSUMED                1     1     0     SLIP-A-20261204-0001
+  MK-202612-95B1F059  ELEC  通用   CONSUMED                1     1     0     SLIP-B-20261204-0002
+
+· 完整报告：/workspace/demo_workspace/reports/reconcile_P202612_20261204T150500.json
+
+── 步骤 41 ── 时钟=2026-12-04T15:05:00+08:00
+$ python -m workshop.cli reconcile --period P202612 --json
+{
+  "report_file": "/workspace/demo_workspace/reports/reconcile_P202612_20261204T150500.json",
+  "report": {
+    "generated_at": "2026-12-04T15:05:00+08:00",
+    "summary": {
+      "period": "P202612",
+      "chain_height": 12,
+      "chain_ok": true,
+      "markers_issued": 4,
+      "boxes_handed": 3,
+      "backorders_open_or_recorded": 1,
+      "double_spend_markers": [],
+      "conflict_report_file": null
+    },
+    "rows": [
+      {
+        "marker": "MK-202612-5025D61B",
+        "period": "P202612",
+        "material": "BOARD",
+        "material_name": "板材练习盒",
+        "bind_station": null,
+        "offline": false,
+        "phase": "CONSUMED_THEN_REVOKED",
+        "revoked": true,
+        "revoke_height": 4,
+        "issue_height": 2,
+        "chain_redemption_count": 1,
+        "chain_redemptions": [
+          {
+            "height": 3,
+            "ts": "2026-12-04T09:00:00+08:00",
+            "station": "B",
+            "station_name": "乙站",
+            "receipt_no": "SLIP-B-20261204-0001",
+            "request_id": "REQ-MORNING-LINYI-001",
+            "box_id": "BOX-B-BOARD-01",
+            "slot_id": "SLOT-B-BOARD-01",
+            "material": "BOARD",
+            "source": "online",
+            "offline_event_id": null,
+            "print_sn": null,
+            "actor": "station_B"
+          }
+        ],
+        "pending_offline_handover": [],
+        "conflict_events": [],
+        "physical_handover_count": 1,
+        "double_spend": false,
+        "backorder_count": 0,
+        "backorders": []
+      },
+      {
+        "marker": "MK-202612-E009E111",
+        "period": "P202612",
+        "material": "BOARD",
+        "material_name": "板材练习盒",
+        "bind_station": null,
+        "offline": false,
+        "phase": "BACKORDER_WAIT",
+        "revoked": false,
+        "revoke_height": 6,
+        "issue_height": 5,
+        "chain_redemption_count": 0,
+        "chain_redemptions": [],
+        "pending_offline_handover": [],
+        "conflict_events": [],
+        "physical_handover_count": 0,
+        "double_spend": false,
+        "backorder_count": 1,
+        "backorders": [
+          {
+            "height": 8,
+            "ts": "2026-12-04T09:55:00+08:00",
+            "station": "B",
+            "backorder_no": "BO-B-20261204-0001",
+            "status": "WAIT_STOCK",
+            "reason": "当班柜位无可用料盒（库管已把当班库存调为 0）"
+          }
+        ]
+      },
+      {
+        "marker": "MK-202612-685E3F3B",
+        "period": "P202612",
+        "material": "ELEC",
+        "material_name": "电工练习料盒",
+        "bind_station": "A",
+        "offline": true,
+        "phase": "CONSUMED",
+        "revoked": false,
+        "revoke_height": null,
+        "issue_height": 9,
+        "chain_redemption_count": 1,
+        "chain_redemptions": [
+          {
+            "height": 12,
+            "ts": "2026-12-04T15:02:00+08:00",
+            "station": "A",
+            "station_name": "甲站",
+            "receipt_no": "SLIP-A-20261204-0001",
+            "request_id": "REQ-AFTER-A-VISIT1",
+            "box_id": "BOX-A-ELEC-01",
+            "slot_id": "SLOT-A-ELEC-01",
+            "material": "ELEC",
+            "source": "OFFLINE_SYNC",
+            "offline_event_id": "EVT-A-E57AC368AA",
+            "print_sn": "PSN-A-20261204-0001",
+            "actor": "station_A"
+          }
+        ],
+        "pending_offline_handover": [],
+        "conflict_events": [],
+        "physical_handover_count": 1,
+        "double_spend": false,
+        "backorder_count": 0,
+        "backorders": []
+      },
+      {
+        "marker": "MK-202612-95B1F059",
+        "period": "P202612",
+        "material": "ELEC",
+        "material_name": "电工练习料盒",
+        "bind_station": null,
+        "offline": false,
+        "phase": "CONSUMED",
+        "revoked": false,
+        "revoke_height": null,
+        "issue_height": 10,
+        "chain_redemption_count": 1,
+        "chain_redemptions": [
+          {
+            "height": 11,
+            "ts": "2026-12-04T14:20:00+08:00",
+            "station": "B",
+            "station_name": "乙站",
+            "receipt_no": "SLIP-B-20261204-0002",
+            "request_id": "REQ-AFTER-B-VISIT3",
+            "box_id": "BOX-B-ELEC-01",
+            "slot_id": "SLOT-B-ELEC-01",
+            "material": "ELEC",
+            "source": "online",
+            "offline_event_id": null,
+            "print_sn": null,
+            "actor": "station_B"
+          }
+        ],
+        "pending_offline_handover": [],
+        "conflict_events": [],
+        "physical_handover_count": 1,
+        "double_spend": false,
+        "backorder_count": 0,
+        "backorders": []
+      }
+    ]
+  }
+}
+  [断言通过] 对账覆盖本剧情全部 4 个本期标记
+  [断言通过] M1（林一/板材）：撤销前已交 1 盒，记录保留 → 物理 1 回，阶段 CONSUMED_THEN_REVOKED
+  [断言通过] M2（赵二/板材）：撤销→恢复后库存为零，0 次交料 + 1 条欠料 → 阶段 BACKORDER_WAIT
+  [断言通过] M-A（陈三/甲站绑券）：两站三次到柜后，本期到底只兑 1 回（甲站离线交料经同步入链）→ 物理 1
+  [断言通过] M-B（周四/乙站独立单）：本期兑 1 回（乙站联账交料）→ 物理 1
+  [断言通过] 全期无双花标记：[]
+  [断言通过] 全天真实交料共 3 盒（上午板材1 + 甲站电工1 + 乙站电工1），对账给出 3
+  [断言通过] 对账同时确认哈希链与签认完整
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 第六幕 · 隐私边界：公开链与站点导出不得有姓名/跨期号；名单只在本机 private
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 42 ── 时钟=2026-12-04T15:10:00+08:00
+$ python -m workshop.cli export --station B --json
+{
+  "export_file": "/workspace/demo_workspace/exports/station_B_export_20261204T151000.json",
+  "export": {
+    "schema": "workshop.station_export.v1",
+    "exported_at": "2026-12-04T15:10:00+08:00",
+    "station": "B",
+    "station_name": "乙站",
+    "privacy_notice": "匿名站点导出：仅含本期随机标记/回条号/料盒/时间；不含姓名或跨期统一识别号",
+    "receipts": [
+      {
+        "slip_no": "SLIP-B-20261204-0001",
+        "station": "B",
+        "station_name": "乙站",
+        "ts_handover": "2026-12-04T09:00:00+08:00",
+        "marker": "MK-202612-5025D61B",
+        "period": "P202612",
+        "material": "BOARD",
+        "material_name": "板材练习盒",
+        "slot_id": "SLOT-B-BOARD-01",
+        "box_id": "BOX-B-BOARD-01",
+        "request_id": "REQ-MORNING-LINYI-001",
+        "print_sn": null,
+        "mode": "ONLINE",
+        "cred_sig": "d18b940085c1380177403e667b9c32a2eba99d7dd9a05881a494e1e3f66dec26",
+        "chain_height": 3,
+        "chain_hash": "c8c0e041b191537c3f710b77131893ebb215e1584fa9b7dfa13262a1d1c8914c"
+      },
+      {
+        "slip_no": "SLIP-B-20261204-0002",
+        "station": "B",
+        "station_name": "乙站",
+        "ts_handover": "2026-12-04T14:20:00+08:00",
+        "marker": "MK-202612-95B1F059",
+        "period": "P202612",
+        "material": "ELEC",
+        "material_name": "电工练习料盒",
+        "slot_id": "SLOT-B-ELEC-01",
+        "box_id": "BOX-B-ELEC-01",
+        "request_id": "REQ-AFTER-B-VISIT3",
+        "print_sn": null,
+        "mode": "ONLINE",
+        "cred_sig": "461a2bdff651cafbcdf489931b45851d3706576cdd471342f37f4c4096a0da3e",
+        "chain_height": 11,
+        "chain_hash": "5ee64f0d0fd205cb7055b714cd2f67c87644a3b54f5b7a8b2116dd4ee8687e98"
+      }
+    ],
+    "backorders": [
+      {
+        "backorder_no": "BO-B-20261204-0001",
+        "station": "B",
+        "station_name": "乙站",
+        "marker": "MK-202612-E009E111",
+        "period": "P202612",
+        "material": "BOARD",
+        "material_name": "板材练习盒",
+        "status": "WAIT_STOCK",
+        "reason": "当班柜位无可用料盒（库管已把当班库存调为 0）",
+        "created_ts": "2026-12-04T09:55:00+08:00",
+        "trace": [
+          {
+            "ts": "2026-12-04T09:55:00+08:00",
+            "by": "station_B",
+            "event": "BACKORDER_OPEN"
+          }
+        ]
+      }
+    ],
+    "cabinet": [
+      {
+        "station": "B",
+        "slot_id": "SLOT-B-BOARD-01",
+        "material": "BOARD",
+        "date": "2026-12-04",
+        "open": true,
+        "boxes": [
+          {
+            "box_id": "BOX-B-BOARD-01",
+            "status": "TAKEN",
+            "taken_receipt": "SLIP-B-20261204-0001",
+            "taken_marker": "MK-202612-5025D61B"
+          },
+          {
+            "box_id": "BOX-B-BOARD-02",
+            "status": "WITHDRAWN",
+            "taken_receipt": null,
+            "taken_marker": null
+          }
+        ]
+      },
+      {
+        "station": "B",
+        "slot_id": "SLOT-B-ELEC-01",
+        "material": "ELEC",
+        "date": "2026-12-04",
+        "open": true,
+        "boxes": [
+          {
+            "box_id": "BOX-B-ELEC-01",
+            "status": "TAKEN",
+            "taken_receipt": "SLIP-B-20261204-0002",
+            "taken_marker": "MK-202612-95B1F059"
+          }
+        ]
+      }
+    ],
+    "cabinet_events": [
+      {
+        "event": "SLOT_ENSURE",
+        "slot_id": "SLOT-B-BOARD-01",
+        "material": "BOARD",
+        "open": true,
+        "ts": "2026-12-04T08:35:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "BOX_STOCK_IN",
+        "slot_id": "SLOT-B-BOARD-01",
+        "box_id": "BOX-B-BOARD-01",
+        "status": "READY",
+        "ts": "2026-12-04T08:35:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "BOX_STOCK_IN",
+        "slot_id": "SLOT-B-BOARD-01",
+        "box_id": "BOX-B-BOARD-02",
+        "status": "READY",
+        "ts": "2026-12-04T08:35:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "SLOT_ENSURE",
+        "slot_id": "SLOT-B-ELEC-01",
+        "material": "ELEC",
+        "open": true,
+        "ts": "2026-12-04T08:35:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "BOX_STOCK_IN",
+        "slot_id": "SLOT-B-ELEC-01",
+        "box_id": "BOX-B-ELEC-01",
+        "status": "READY",
+        "ts": "2026-12-04T08:35:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "BOX_DISPENSED",
+        "station": "B",
+        "slot_id": "SLOT-B-BOARD-01",
+        "material": "BOARD",
+        "box_id": "BOX-B-BOARD-01",
+        "receipt_no": "SLIP-B-20261204-0001",
+        "marker": "MK-202612-5025D61B",
+        "door": "UNLOCKED",
+        "motion": "SLID_OUT_FROM_CABINET",
+        "ts": "2026-12-04T09:00:00+08:00",
+        "actor": "station_B"
+      },
+      {
+        "event": "DUTY_STOCK_ADJUST",
+        "slot_id": "SLOT-B-BOARD-01",
+        "material": "BOARD",
+        "ready_count": 0,
+        "withdrawn_boxes": [
+          "BOX-B-BOARD-02"
+        ],
+        "ts": "2026-12-04T09:45:00+08:00",
+        "actor": "keeper"
+      },
+      {
+        "event": "BOX_DISPENSED",
+        "station": "B",
+        "slot_id": "SLOT-B-ELEC-01",
+        "material": "ELEC",
+        "box_id": "BOX-B-ELEC-01",
+        "receipt_no": "SLIP-B-20261204-0002",
+        "marker": "MK-202612-95B1F059",
+        "door": "UNLOCKED",
+        "motion": "SLID_OUT_FROM_CABINET",
+        "ts": "2026-12-04T14:20:00+08:00",
+        "actor": "station_B"
+      }
+    ]
+  },
+  "leaks": []
+}
+
+── 步骤 43 ── 时钟=2026-12-04T15:10:00+08:00
+$ python -m workshop.cli export --chain --json
+{
+  "export_file": "/workspace/demo_workspace/exports/chain_export_20261204T151000.jsonl",
+  "height": 12,
+  "leaks": []
+}
+  [断言通过] 链簿与乙站/链导出中扫描不到任何学徒姓名
+  [断言通过] 姓名与 MARKER 的对照只保存在 private/roster_map.json（本地制备用）
+  · private/roster_map.json（仅本机、不导出）内容摘要：
+      林一   → MK-202612-5025D61B  料类=BOARD  绑站=通用
+      赵二   → MK-202612-E009E111  料类=BOARD  绑站=通用
+      陈三   → MK-202612-685E3F3B  料类=ELEC  绑站=A
+      周四   → MK-202612-95B1F059  料类=ELEC  绑站=通用
+  · 链上/导出可见的只有 MARKER（每期随机、不跨期）、料类、截止、站点、盒号、回条号。
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 尾声 · 演练后各查一次：凭柜面领料号查标记消耗；用链簿复核
+████████████████████████████████████████████████████████████████████████████████████████████
+
+── 步骤 44 ── 时钟=2026-12-04T15:20:00+08:00
+$ python -m workshop.cli receipt query --slip SLIP-A-20261204-0001
+柜面回条查询结果：
+  领料号 SLIP-A-20261204-0001 | 甲站 | 2026-12-04T14:00:00+08:00 | 模式 OFFLINE_LOCAL
+  料类 ELEC | 料盒 BOX-A-ELEC-01 | 柜位 SLOT-A-ELEC-01
+  MARKER MK-202612-685E3F3B → 链上阶段 CONSUMED
+  链上兑销：高度 #12 甲站 回条 SLIP-A-20261204-0001 盒 BOX-A-ELEC-01 来源 OFFLINE_SYNC
+  [断言通过] 凭甲站柜面领料号 SLIP-A-20261204-0001 回查：M-A 已 CONSUMED，兑销来源 OFFLINE_SYNC
+
+── 步骤 45 ── 时钟=2026-12-04T15:21:00+08:00
+$ python -m workshop.cli chain verify
+✅ 链簿完整：12 个区块，哈希链与全部本地签认校验通过；head=2d9e0c3ec4c2a0c6…
+
+── 步骤 46 ── 时钟=2026-12-04T15:22:00+08:00
+$ python -m workshop.cli chain marker --marker MK-202612-685E3F3B
+标记 MK-202612-685E3F3B 链簿时间线（当前阶段 CONSUMED）：
+  #9    2026-12-04T13:30:00+08:00 ISSUE      actor=association material=ELEC deadline=2026-12-31T18:00:00+08:00 bind=A
+  #12   2026-12-04T15:02:00+08:00 REDEEM     actor=station_A station=A slip=SLIP-A-20261204-0001 box=BOX-A-ELEC-01 source=OFFLINE_SYNC
+  [断言通过] 链簿按 MARKER 复核：ISSUE → REDEEM(OFFLINE_SYNC) 时间线完整且唯一
+
+── 步骤 47 ── 时钟=2026-12-04T15:23:00+08:00
+$ python -m workshop.cli receipt query --slip SLIP-B-20261204-0002
+柜面回条查询结果：
+  领料号 SLIP-B-20261204-0002 | 乙站 | 2026-12-04T14:20:00+08:00 | 模式 ONLINE
+  料类 ELEC | 料盒 BOX-B-ELEC-01 | 柜位 SLOT-B-ELEC-01
+  MARKER MK-202612-95B1F059 → 链上阶段 CONSUMED
+  链上兑销：高度 #11 乙站 回条 SLIP-B-20261204-0002 盒 BOX-B-ELEC-01 来源 online
+  [断言通过] 再凭乙站独立单回条 SLIP-B-20261204-0002 查得 M-B 已消耗
+
+████████████████████████████████████████████████████████████████████████████████████████████
+█ 演练结论
+█   同一张匿名工料券在断网半班、两站场景下只兑一次的机制：
+█   1) 凭据是协会签发簿生成的本地签认合成券，只有料类/截止/本期随机 MARKER，无姓名；
+█   2) 去重只认 MARKER 不认印出串号；链簿对每个 MARKER 只接受一条 REDEEM；
+█   3) 断网站只安全受理“断网前制备+绑定本站”的离线券，本地 journal 登记交料并划盒，
+█      他站凭 bind_station 硬拒，因此不存在两站同时合法兑同券；
+█   4) 恢复联账后离线事件以 OFFLINE_SYNC 入链，重复同步幂等；若仍出现双份交料，
+█      对账/冲突报告抓到 DOUBLE_HANDOVER 且链上绝不写第二条；
+█   5) 撤销在有效高度追加、只阻断未来兑料，撤销前交料与柜门记录永久保留；
+█   6) 资格有效而库存为零时落 WAIT_STOCK 欠料单，与 MARKER 串联可追；
+█   7) 姓名仅存 private 发行名单；链与站点导出经隐私扫描，不含姓名或跨期号。
+████████████████████████████████████████████████████████████████████████████████████████████
+
+关键单号：上午板材回条 SLIP-B-20261204-0001；甲站离线回条 SLIP-A-20261204-0001；乙站独立单回条 SLIP-B-20261204-0002；欠料单 BO-B-20261204-0001
+账套与报告：/workspace/demo_workspace
+结果文件：/workspace/demo_workspace/demo_result.json
+
+✅ 演示剧本全部断言通过。
