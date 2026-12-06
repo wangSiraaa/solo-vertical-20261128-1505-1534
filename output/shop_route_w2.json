@@ -1,0 +1,167 @@
+{
+  "shop_id": "GY-RW2",
+  "name": "社区公益店",
+  "clock": "2026-12-02T12:00:00+08:00",
+  "banquets": [
+    {
+      "code": "ELDER",
+      "name": "老人餐",
+      "seats_total": 4,
+      "custom": false
+    },
+    {
+      "code": "CHILDREN",
+      "name": "儿童餐",
+      "seats_total": 4,
+      "custom": true
+    }
+  ],
+  "seats_remaining": {
+    "ELDER": 3,
+    "CHILDREN": 3
+  },
+  "devices": [
+    {
+      "device_id": "SPLIT-W2",
+      "name": "分店可拆券设备",
+      "reissue_capacity": 1,
+      "jobs_used": 1,
+      "remaining_jobs": 0
+    }
+  ],
+  "credentials": [
+    {
+      "new_no": "NV-RW2-0001",
+      "holder_id": "H-ZHOU",
+      "conversion_id": "CV-0001",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "new_voucher",
+      "parent_no": null,
+      "state": "reissued",
+      "reissue_children": [
+        "NV-RW2-0001-S1",
+        "NV-RW2-0001-S2"
+      ],
+      "note": "",
+      "lots": [
+        {
+          "lot_id": "NV-RW2-0001#P1",
+          "seq": 1,
+          "source_old_no": "OLD-S1",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": true
+        },
+        {
+          "lot_id": "NV-RW2-0001#P2",
+          "seq": 2,
+          "source_old_no": "OLD-S2",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "consumed": true
+        }
+      ]
+    },
+    {
+      "new_no": "NV-RW2-0001-S1",
+      "holder_id": "H-ZHOU",
+      "conversion_id": "CV-0001",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "split_child",
+      "parent_no": "NV-RW2-0001",
+      "state": "consumed",
+      "reissue_children": [],
+      "note": "由 NV-RW2-0001 经 SPLIT-W2 换发",
+      "lots": [
+        {
+          "lot_id": "NV-RW2-0001#P1",
+          "seq": 1,
+          "source_old_no": "OLD-S1",
+          "donation_id": "D-ELDER",
+          "scope": "ELDER",
+          "consumed": true
+        }
+      ]
+    },
+    {
+      "new_no": "NV-RW2-0001-S2",
+      "holder_id": "H-ZHOU",
+      "conversion_id": "CV-0001",
+      "issued_at": "2026-12-02T12:00:00+08:00",
+      "kind": "split_child",
+      "parent_no": "NV-RW2-0001",
+      "state": "consumed",
+      "reissue_children": [],
+      "note": "由 NV-RW2-0001 经 SPLIT-W2 换发",
+      "lots": [
+        {
+          "lot_id": "NV-RW2-0001#P2",
+          "seq": 2,
+          "source_old_no": "OLD-S2",
+          "donation_id": "D-ALL",
+          "scope": "ALL",
+          "consumed": true
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-00001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-RW2",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-RW-E",
+      "credential_no": "NV-RW2-0001-S1",
+      "lot_id": "NV-RW2-0001#P1",
+      "source_old_no": "OLD-S1",
+      "donation_id": "D-ELDER",
+      "scope": "ELDER",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00002",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-RW2",
+      "banquet_code": "CHILDREN",
+      "banquet_name": "儿童餐",
+      "order_id": "T-RW-C",
+      "credential_no": "NV-RW2-0001-S2",
+      "lot_id": "NV-RW2-0001#P2",
+      "source_old_no": "OLD-S2",
+      "donation_id": "D-ALL",
+      "scope": "ALL",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    }
+  ],
+  "pending": [],
+  "reissues": [
+    {
+      "reissue_id": "RIS-0001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "device_id": "SPLIT-W2",
+      "parent_no": "NV-RW2-0001",
+      "child_nos": [
+        "NV-RW2-0001-S1",
+        "NV-RW2-0001-S2"
+      ],
+      "source_old_nos": [
+        "OLD-S1",
+        "OLD-S2"
+      ],
+      "jobs_used_after": 1
+    }
+  ],
+  "claimed_lot_ids": [
+    "NV-RW2-0001#P1",
+    "NV-RW2-0001#P2"
+  ],
+  "seq": {
+    "claim": 2,
+    "pending": 0,
+    "reissue": 1
+  }
+}

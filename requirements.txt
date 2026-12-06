@@ -1,0 +1,3 @@
+# 仅使用 Python 3.11 标准库；无需安装任何第三方依赖。
+# 运行测试：python3 -m unittest discover -s tests -t .
+# 若环境装有 pytest，也可直接：pytest -q
