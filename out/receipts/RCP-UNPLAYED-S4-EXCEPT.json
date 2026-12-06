@@ -1,0 +1,19 @@
+{
+  "format": "sim-audit-voucher/1",
+  "seal_format": "sim-audit-seal/hmac-sha256",
+  "seal_id": "desk-main",
+  "payload": {
+    "receipt_id": "RCP-UNPLAYED-S4-EXCEPT",
+    "receipt_kind": "unplayed_team_notice",
+    "title": "未上场队受理回执（在册但本期无已登记对赛）",
+    "season_id": "S4-EXCEPT",
+    "team_ids": [
+      "u1",
+      "u2"
+    ],
+    "basis": "队伍在赛季名册内但没有任何已登记且结算的对赛；不凭空产生先后约束，排名求解时作为可自由插入的完整名次成员处理。"
+  },
+  "canonical_sha256": "7d996721836c62d9db537d3121f60011f56796d251222fd392def0481d4fae3d",
+  "signature": "c2f0cd057429423e88dc7ec57f13369747748c857205789a901dd2a581d14120",
+  "issued_at": "2026-12-01T16:00:00Z"
+}
