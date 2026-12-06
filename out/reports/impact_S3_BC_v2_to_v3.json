@@ -1,0 +1,53 @@
+{
+  "impact_id": "IMPACT-CERT-S3-CHAIN-v2-CORRECTED-TIE-TO-CERT-S3-CHAIN-v3-RESTORED",
+  "old_cert_id": "CERT-S3-CHAIN-v2-CORRECTED-TIE",
+  "new_cert_id": "CERT-S3-CHAIN-v3-RESTORED",
+  "terms_id": "TERMS-S3-T1-K2",
+  "changed_matches": [
+    {
+      "match_id": "M_BC",
+      "pair": [
+        "yi",
+        "bing"
+      ],
+      "old_verdict": "TIE",
+      "new_verdict": "WIN_A",
+      "old_tally": {
+        "wins_a": 1,
+        "wins_b": 1,
+        "tie_segments": 1,
+        "compared_segments": 3
+      },
+      "new_tally": {
+        "wins_a": 2,
+        "wins_b": 1,
+        "tie_segments": 0,
+        "compared_segments": 3
+      },
+      "old_constraint": null,
+      "new_constraint": "yi>bing"
+    }
+  ],
+  "old_conclusion": {
+    "verdict": "RETAIN_INCUMBENT",
+    "guaranteed_lead": -1,
+    "handover_authorized": false,
+    "witness_order": [
+      "bing",
+      "jia",
+      "yi"
+    ]
+  },
+  "new_conclusion": {
+    "verdict": "APPROVE_HANDOVER",
+    "guaranteed_lead": 2,
+    "handover_authorized": true,
+    "witness_order": [
+      "jia",
+      "yi",
+      "bing"
+    ]
+  },
+  "conclusion_changed": true,
+  "narrative": "对赛 M_BC（yivsbing）由 TIE （约束 None）更正为 WIN_A（约束 yi>bing）；同一任命条款下，留档结论 RETAIN_INCUMBENT（保障领先 -1）变为 APPROVE_HANDOVER（保障领先 2）。"
+}

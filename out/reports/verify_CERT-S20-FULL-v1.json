@@ -1,0 +1,10 @@
+{
+  "signature_ok": true,
+  "signature_reason": "ok",
+  "settlements_replayed": 2,
+  "settlement_failures": [],
+  "constraint_mismatches": [],
+  "graph_errors": [],
+  "cycles": [],
+  "replay_ok": true
+}

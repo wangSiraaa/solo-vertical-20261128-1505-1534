@@ -1,0 +1,65 @@
+{
+  "request_id": "REQ-S20-R1",
+  "full_route_decision": "DEC-S20-R1-JIA-FULL",
+  "pair_route_decision": "DEC-S20-R1-JIA-PAIR",
+  "checks": {
+    "same_terms": true,
+    "same_guaranteed_lead": true,
+    "same_witness_order": true,
+    "same_verdict": true,
+    "both_witnesses_legal": true,
+    "reconciled": true
+  },
+  "full": {
+    "verdict": "RETAIN_INCUMBENT",
+    "guaranteed_lead": 1,
+    "witness_order": [
+      "jia",
+      "bing",
+      "yi",
+      "ding",
+      "wu",
+      "t06",
+      "t07",
+      "t08",
+      "t09",
+      "t10",
+      "t11",
+      "t12",
+      "t13",
+      "t14",
+      "t15",
+      "t16",
+      "t17",
+      "t18",
+      "t19",
+      "t20"
+    ]
+  },
+  "pair": {
+    "verdict": "RETAIN_INCUMBENT",
+    "guaranteed_lead": 1,
+    "witness_order": [
+      "jia",
+      "bing",
+      "yi",
+      "ding",
+      "wu",
+      "t06",
+      "t07",
+      "t08",
+      "t09",
+      "t10",
+      "t11",
+      "t12",
+      "t13",
+      "t14",
+      "t15",
+      "t16",
+      "t17",
+      "t18",
+      "t19",
+      "t20"
+    ]
+  }
+}
