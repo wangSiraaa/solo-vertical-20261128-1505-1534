@@ -1,0 +1,512 @@
+{
+  "selected_plan": "stacked_whole",
+  "decision": "选择乙的同尺寸双层获准叠合，用唯一整坯时段一次定形；至少乙取得实际坯件。",
+  "chosen_order": "ORD-B",
+  "chosen_result": {
+    "order_id": "ORD-B",
+    "customer": "乙",
+    "build_id": "BUILD-B-STACK",
+    "build_name": "乙单·同尺寸双层整坯",
+    "status": "ready",
+    "checks": [
+      {
+        "code": "LOCKED_OUTER_EDGE_PRESERVED",
+        "severity": "info",
+        "message": "锁定外缘 B1-OUTER 保留在同一物理基准",
+        "details": {
+          "feature_id": "B1-OUTER",
+          "rect": [
+            0,
+            0,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "code": "OVERLAP_AUTHORIZED",
+        "severity": "info",
+        "message": "叠接区域 OV-B-STACK 已按登记授权处理",
+        "details": {
+          "overlap_id": "OV-B-STACK",
+          "region_rect": [
+            0,
+            0,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "code": "CLAY_MATERIAL_READY",
+        "severity": "info",
+        "message": "坯料 CLAY-COMMON-12 齐备，估算耗料 43200.0mm³（43.20cm³）",
+        "details": {
+          "clay_batch_id": "CLAY-COMMON-12",
+          "usage_mm3": 43200.0
+        }
+      },
+      {
+        "code": "MOLD_HEAD_READY",
+        "severity": "info",
+        "message": "模头 HEAD-GRID-12 额定坯厚 12mm，满足约定 12mm",
+        "details": {
+          "mold_head_id": "HEAD-GRID-12"
+        }
+      },
+      {
+        "code": "WHOLE_SLOT_AVAILABLE",
+        "severity": "info",
+        "message": "整坯时段 SLOT-WHOLE-01 可留给 ORD-B 一次定形",
+        "details": {
+          "slot_id": "SLOT-WHOLE-01"
+        }
+      }
+    ],
+    "geometry": {
+      "grid": {
+        "cols": 6,
+        "rows": 6,
+        "cell_mm": 10
+      },
+      "base_datum_id": "DATUM-PHYS-0",
+      "layers": [
+        {
+          "layer_id": "L-B1",
+          "drawing_id": "D-B-LAYER-1",
+          "drawing_name": "乙双层·下层",
+          "version": "B-L1-1",
+          "author": "陶模社·乙单组",
+          "role": "lower_stack",
+          "transform": [
+            0,
+            0
+          ],
+          "thickness_mm": 6,
+          "override": false,
+          "expected_drawing_id": null,
+          "features": [
+            {
+              "id": "B1-OUTER",
+              "label": "乙下层锁定外缘",
+              "type": "locked_outer",
+              "rect": [
+                0,
+                0,
+                6,
+                6
+              ],
+              "locked_outer": true,
+              "material": true,
+              "source_block_id": "B1-OUTER",
+              "layer_id": "L-B1",
+              "drawing_id": "D-B-LAYER-1",
+              "transform": [
+                0,
+                0
+              ],
+              "revised": false
+            },
+            {
+              "id": "B1-RELIEF",
+              "label": "下层格纹",
+              "type": "relief",
+              "rect": [
+                1,
+                1,
+                4,
+                4
+              ],
+              "material": true,
+              "source_block_id": "B1-RELIEF",
+              "layer_id": "L-B1",
+              "drawing_id": "D-B-LAYER-1",
+              "transform": [
+                0,
+                0
+              ],
+              "revised": false
+            }
+          ]
+        },
+        {
+          "layer_id": "L-B2",
+          "drawing_id": "D-B-LAYER-2",
+          "drawing_name": "乙双层·上层",
+          "version": "B-L2-1",
+          "author": "乙客户授权叠层",
+          "role": "upper_stack",
+          "transform": [
+            0,
+            0
+          ],
+          "thickness_mm": 6,
+          "override": false,
+          "expected_drawing_id": null,
+          "features": [
+            {
+              "id": "B2-FIELD",
+              "label": "同尺寸上层格面",
+              "type": "stack_layer",
+              "rect": [
+                0,
+                0,
+                6,
+                6
+              ],
+              "material": true,
+              "source_block_id": "B2-FIELD",
+              "layer_id": "L-B2",
+              "drawing_id": "D-B-LAYER-2",
+              "transform": [
+                0,
+                0
+              ],
+              "revised": false
+            },
+            {
+              "id": "B2-PATTERN",
+              "label": "上层叠合纹",
+              "type": "pattern",
+              "rect": [
+                1,
+                1,
+                4,
+                4
+              ],
+              "material": true,
+              "source_block_id": "B2-PATTERN",
+              "layer_id": "L-B2",
+              "drawing_id": "D-B-LAYER-2",
+              "transform": [
+                0,
+                0
+              ],
+              "revised": false
+            }
+          ]
+        }
+      ]
+    },
+    "alignment": [],
+    "layer_material": [
+      {
+        "layer_id": "L-B1",
+        "drawing_id": "D-B-LAYER-1",
+        "occupied_cells": 36,
+        "thickness_mm": 6,
+        "volume_mm3": 21600.0
+      },
+      {
+        "layer_id": "L-B2",
+        "drawing_id": "D-B-LAYER-2",
+        "occupied_cells": 36,
+        "thickness_mm": 6,
+        "volume_mm3": 21600.0
+      }
+    ],
+    "material_usage_mm3": 43200.0,
+    "material_usage_cm3": 43.2,
+    "clay_batch": {
+      "id": "CLAY-COMMON-12",
+      "name": "通用12mm约定坯料",
+      "thickness_mm": 12,
+      "available_volume_mm3": 300000,
+      "usable": true
+    },
+    "mold_head": {
+      "id": "HEAD-GRID-12",
+      "name": "12mm约定格形模头",
+      "rated_blank_thickness_mm": 12,
+      "compatible_grids": [
+        "8x6",
+        "6x6"
+      ],
+      "available": true
+    },
+    "slot": {
+      "id": "SLOT-WHOLE-01",
+      "available": true,
+      "reserved_for": "ORD-B"
+    },
+    "rework": {
+      "tasks": [],
+      "changed_block_ids": [],
+      "reusable_block_ids": [
+        "B1-OUTER",
+        "B1-RELIEF",
+        "B2-FIELD",
+        "B2-PATTERN"
+      ],
+      "incremental_clay_mm3": 0
+    },
+    "overrides": {}
+  },
+  "revision_analysis_order": "ORD-A",
+  "revision_result": {
+    "order_id": "ORD-A",
+    "customer": "甲",
+    "build_id": "BUILD-A-INSET",
+    "build_name": "甲单·可更换独立嵌片",
+    "status": "ready",
+    "checks": [
+      {
+        "code": "LOCKED_OUTER_EDGE_PRESERVED",
+        "severity": "info",
+        "message": "锁定外缘 A-BASE-BODY 保留在同一物理基准",
+        "details": {
+          "feature_id": "A-BASE-BODY",
+          "rect": [
+            0,
+            0,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "code": "OVERLAP_AUTHORIZED",
+        "severity": "info",
+        "message": "叠接区域 OV-A-INSERT 已按登记授权处理",
+        "details": {
+          "overlap_id": "OV-A-INSERT",
+          "region_rect": [
+            1,
+            1,
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "code": "CLAY_MATERIAL_READY",
+        "severity": "info",
+        "message": "坯料 CLAY-COMMON-12 齐备，估算耗料 35200.0mm³（35.20cm³）",
+        "details": {
+          "clay_batch_id": "CLAY-COMMON-12",
+          "usage_mm3": 35200.0
+        }
+      },
+      {
+        "code": "MOLD_HEAD_READY",
+        "severity": "info",
+        "message": "模头 HEAD-GRID-12 额定坯厚 12mm，满足约定 12mm",
+        "details": {
+          "mold_head_id": "HEAD-GRID-12"
+        }
+      },
+      {
+        "code": "REVISION_REWORK_BLOCK",
+        "severity": "warning",
+        "message": "修订 REV-A-01 要求重新加工块 BLK-A-PATTERN：团云纹 → 回字纹",
+        "details": {
+          "revision_id": "REV-A-01",
+          "order_id": "ORD-A",
+          "drawing_id": "D-A-INSERT",
+          "layer_id": "L-A-INSERT",
+          "block_id": "BLK-A-PATTERN",
+          "scope": "block_only",
+          "change_type": "local_pattern",
+          "old_pattern": "团云纹",
+          "new_pattern": "回字纹",
+          "approved_by": "作者·甲纹样（苏）",
+          "rework_cells": 4,
+          "rework_clay_mm3": 1600.0,
+          "action": "只重加工修订指向的局部块；独立嵌片保留更换能力"
+        }
+      },
+      {
+        "code": "REDO_SCOPE_CONFIRMED",
+        "severity": "info",
+        "message": "重加工块 BLK-A-PATTERN 属于构建登记准许范围或已有作者最新批准",
+        "details": {}
+      }
+    ],
+    "geometry": {
+      "grid": {
+        "cols": 6,
+        "rows": 6,
+        "cell_mm": 10
+      },
+      "base_datum_id": "DATUM-PHYS-0",
+      "layers": [
+        {
+          "layer_id": "L-A-BASE",
+          "drawing_id": "D-A-BASE",
+          "drawing_name": "甲单底坯",
+          "version": "A-BASE-1",
+          "author": "陶模社·甲单组",
+          "role": "bottom",
+          "transform": [
+            0,
+            0
+          ],
+          "thickness_mm": 8,
+          "override": false,
+          "expected_drawing_id": null,
+          "features": [
+            {
+              "id": "A-BASE-BODY",
+              "label": "甲底坯锁定外缘",
+              "type": "body",
+              "rect": [
+                0,
+                0,
+                6,
+                6
+              ],
+              "locked_outer": true,
+              "material": true,
+              "source_block_id": "A-BASE-BODY",
+              "layer_id": "L-A-BASE",
+              "drawing_id": "D-A-BASE",
+              "transform": [
+                0,
+                0
+              ],
+              "revised": false
+            }
+          ]
+        },
+        {
+          "layer_id": "L-A-INSERT",
+          "drawing_id": "D-A-INSERT",
+          "drawing_name": "甲单独立嵌片",
+          "version": "A-INSERT-v1",
+          "author": "作者·甲纹样（苏）",
+          "role": "replaceable_inset",
+          "transform": [
+            1,
+            1
+          ],
+          "thickness_mm": 4,
+          "override": false,
+          "expected_drawing_id": null,
+          "features": [
+            {
+              "id": "A-INSERT-FRAME",
+              "label": "可复刻嵌片框",
+              "type": "insert_frame",
+              "rect": [
+                1,
+                1,
+                4,
+                4
+              ],
+              "material": true,
+              "independent": true,
+              "replicable": true,
+              "replaceable": true,
+              "source_block_id": "A-INSERT-FRAME",
+              "layer_id": "L-A-INSERT",
+              "drawing_id": "D-A-INSERT",
+              "transform": [
+                1,
+                1
+              ],
+              "revised": false
+            },
+            {
+              "id": "BLK-A-PATTERN",
+              "label": "局部纹样·团云",
+              "type": "pattern",
+              "rect": [
+                2,
+                2,
+                2,
+                2
+              ],
+              "material": true,
+              "pattern": "回字纹",
+              "source_block_id": "BLK-A-PATTERN",
+              "layer_id": "L-A-INSERT",
+              "drawing_id": "D-A-INSERT",
+              "transform": [
+                1,
+                1
+              ],
+              "revised": true,
+              "revision_id": "REV-A-01"
+            }
+          ]
+        }
+      ]
+    },
+    "alignment": [],
+    "layer_material": [
+      {
+        "layer_id": "L-A-BASE",
+        "drawing_id": "D-A-BASE",
+        "occupied_cells": 36,
+        "thickness_mm": 8,
+        "volume_mm3": 28800.0
+      },
+      {
+        "layer_id": "L-A-INSERT",
+        "drawing_id": "D-A-INSERT",
+        "occupied_cells": 16,
+        "thickness_mm": 4,
+        "volume_mm3": 6400.0
+      }
+    ],
+    "material_usage_mm3": 35200.0,
+    "material_usage_cm3": 35.2,
+    "clay_batch": {
+      "id": "CLAY-COMMON-12",
+      "name": "通用12mm约定坯料",
+      "thickness_mm": 12,
+      "available_volume_mm3": 300000,
+      "usable": true
+    },
+    "mold_head": {
+      "id": "HEAD-GRID-12",
+      "name": "12mm约定格形模头",
+      "rated_blank_thickness_mm": 12,
+      "compatible_grids": [
+        "8x6",
+        "6x6"
+      ],
+      "available": true
+    },
+    "slot": null,
+    "rework": {
+      "tasks": [
+        {
+          "revision_id": "REV-A-01",
+          "order_id": "ORD-A",
+          "drawing_id": "D-A-INSERT",
+          "layer_id": "L-A-INSERT",
+          "block_id": "BLK-A-PATTERN",
+          "scope": "block_only",
+          "change_type": "local_pattern",
+          "old_pattern": "团云纹",
+          "new_pattern": "回字纹",
+          "approved_by": "作者·甲纹样（苏）",
+          "rework_cells": 4,
+          "rework_clay_mm3": 1600.0,
+          "action": "只重加工修订指向的局部块；独立嵌片保留更换能力"
+        }
+      ],
+      "changed_block_ids": [
+        "BLK-A-PATTERN"
+      ],
+      "reusable_block_ids": [
+        "A-BASE-BODY",
+        "A-INSERT-FRAME"
+      ],
+      "incremental_clay_mm3": 1600.0
+    },
+    "overrides": {}
+  },
+  "whole_slot_after": {
+    "id": "SLOT-WHOLE-01",
+    "name": "开窑前最后一次整坯加工时段",
+    "kind": "whole_blank_processing",
+    "available": true,
+    "used_by": "ORD-B"
+  },
+  "artifacts": {
+    "ORD-B": "output/order-b-whole-blank.html",
+    "ORD-A-diagnostic/revision": "output/order-a-revision-plan.html"
+  }
+}
