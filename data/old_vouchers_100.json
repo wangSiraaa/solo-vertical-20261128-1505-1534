@@ -1,0 +1,1259 @@
+{
+  "meta": {
+    "title": "一百张社区餐券换面额 · 批量输入信封",
+    "clock": "2026-12-02T12:00:00+08:00",
+    "rule": "每两份旧餐量组成一张面值两份新券；同持有人可混用不同捐助人份量"
+  },
+  "banquets": [
+    {
+      "code": "ELDER",
+      "name": "老人餐",
+      "seats": 30,
+      "custom": false
+    },
+    {
+      "code": "CHILDREN",
+      "name": "儿童餐",
+      "seats": 14,
+      "custom": true
+    },
+    {
+      "code": "DIABETIC",
+      "name": "低糖定制餐",
+      "seats": 7,
+      "custom": true
+    },
+    {
+      "code": "COMMUNITY",
+      "name": "社区大众宴",
+      "seats": 20,
+      "custom": true
+    }
+  ],
+  "donations": [
+    {
+      "donation_id": "D-ELDER",
+      "name": "敬老餐专项捐助",
+      "scope": "ELDER"
+    },
+    {
+      "donation_id": "D-ALL",
+      "name": "社区通用餐捐助",
+      "scope": "ALL"
+    },
+    {
+      "donation_id": "D-CHILD",
+      "name": "儿童营养捐助",
+      "scope": "CHILDREN"
+    },
+    {
+      "donation_id": "D-DIA",
+      "name": "低糖友好捐助",
+      "scope": "DIABETIC"
+    }
+  ],
+  "old_vouchers": [
+    {
+      "old_no": "OLD-0001",
+      "holder_id": "H01",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0002",
+      "holder_id": "H01",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0003",
+      "holder_id": "H01",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0004",
+      "holder_id": "H01",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0005",
+      "holder_id": "H01",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0006",
+      "holder_id": "H01",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0007",
+      "holder_id": "H01",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0008",
+      "holder_id": "H01",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0009",
+      "holder_id": "H01",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0010",
+      "holder_id": "H01",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H01 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0011",
+      "holder_id": "H02",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0012",
+      "holder_id": "H02",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0013",
+      "holder_id": "H02",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0014",
+      "holder_id": "H02",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0015",
+      "holder_id": "H02",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0016",
+      "holder_id": "H02",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0017",
+      "holder_id": "H02",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0018",
+      "holder_id": "H02",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0019",
+      "holder_id": "H02",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0020",
+      "holder_id": "H02",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H02 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0021",
+      "holder_id": "H03",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0022",
+      "holder_id": "H03",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0023",
+      "holder_id": "H03",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0024",
+      "holder_id": "H03",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0025",
+      "holder_id": "H03",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0026",
+      "holder_id": "H03",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0027",
+      "holder_id": "H03",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0028",
+      "holder_id": "H03",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0029",
+      "holder_id": "H03",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0030",
+      "holder_id": "H03",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H03 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0031",
+      "holder_id": "H04",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0032",
+      "holder_id": "H04",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0033",
+      "holder_id": "H04",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0034",
+      "holder_id": "H04",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0035",
+      "holder_id": "H04",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0036",
+      "holder_id": "H04",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0037",
+      "holder_id": "H04",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0038",
+      "holder_id": "H04",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0039",
+      "holder_id": "H04",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0040",
+      "holder_id": "H04",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H04 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0041",
+      "holder_id": "H05",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0042",
+      "holder_id": "H05",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0043",
+      "holder_id": "H05",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0044",
+      "holder_id": "H05",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0045",
+      "holder_id": "H05",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0046",
+      "holder_id": "H05",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0047",
+      "holder_id": "H05",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0048",
+      "holder_id": "H05",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0049",
+      "holder_id": "H05",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0050",
+      "holder_id": "H05",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H05 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0051",
+      "holder_id": "H06",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0052",
+      "holder_id": "H06",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0053",
+      "holder_id": "H06",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0054",
+      "holder_id": "H06",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0055",
+      "holder_id": "H06",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0056",
+      "holder_id": "H06",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0057",
+      "holder_id": "H06",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0058",
+      "holder_id": "H06",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0059",
+      "holder_id": "H06",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0060",
+      "holder_id": "H06",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H06 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0061",
+      "holder_id": "H07",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0062",
+      "holder_id": "H07",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0063",
+      "holder_id": "H07",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0064",
+      "holder_id": "H07",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0065",
+      "holder_id": "H07",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0066",
+      "holder_id": "H07",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0067",
+      "holder_id": "H07",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0068",
+      "holder_id": "H07",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0069",
+      "holder_id": "H07",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0070",
+      "holder_id": "H07",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H07 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0071",
+      "holder_id": "H08",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0072",
+      "holder_id": "H08",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0073",
+      "holder_id": "H08",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0074",
+      "holder_id": "H08",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0075",
+      "holder_id": "H08",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0076",
+      "holder_id": "H08",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0077",
+      "holder_id": "H08",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0078",
+      "holder_id": "H08",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0079",
+      "holder_id": "H08",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0080",
+      "holder_id": "H08",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H08 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0081",
+      "holder_id": "H09",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0082",
+      "holder_id": "H09",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0083",
+      "holder_id": "H09",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0084",
+      "holder_id": "H09",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0085",
+      "holder_id": "H09",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0086",
+      "holder_id": "H09",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0087",
+      "holder_id": "H09",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0088",
+      "holder_id": "H09",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0089",
+      "holder_id": "H09",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0090",
+      "holder_id": "H09",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H09 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0091",
+      "holder_id": "H10",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0092",
+      "holder_id": "H10",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0093",
+      "holder_id": "H10",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0094",
+      "holder_id": "H10",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0095",
+      "holder_id": "H10",
+      "donation_id": "D-ELDER",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ELDER）"
+    },
+    {
+      "old_no": "OLD-0096",
+      "holder_id": "H10",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ALL）"
+    },
+    {
+      "old_no": "OLD-0097",
+      "holder_id": "H10",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0098",
+      "holder_id": "H10",
+      "donation_id": "D-CHILD",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 CHILDREN）"
+    },
+    {
+      "old_no": "OLD-0099",
+      "holder_id": "H10",
+      "donation_id": "D-DIA",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 DIABETIC）"
+    },
+    {
+      "old_no": "OLD-0100",
+      "holder_id": "H10",
+      "donation_id": "D-ALL",
+      "meal_portions": 1,
+      "note": "H10 名下旧餐量（用途 ALL）"
+    }
+  ],
+  "exchange_confirmations": [
+    {
+      "confirmation_id": "CF-001",
+      "old_nos": [
+        "OLD-0001",
+        "OLD-0002"
+      ],
+      "holder_id": "H01",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-002",
+      "old_nos": [
+        "OLD-0003",
+        "OLD-0004"
+      ],
+      "holder_id": "H01",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-003",
+      "old_nos": [
+        "OLD-0005",
+        "OLD-0006"
+      ],
+      "holder_id": "H01",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-004",
+      "old_nos": [
+        "OLD-0007",
+        "OLD-0008"
+      ],
+      "holder_id": "H01",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-005",
+      "old_nos": [
+        "OLD-0009",
+        "OLD-0010"
+      ],
+      "holder_id": "H01",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-006",
+      "old_nos": [
+        "OLD-0011",
+        "OLD-0012"
+      ],
+      "holder_id": "H02",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-007",
+      "old_nos": [
+        "OLD-0013",
+        "OLD-0014"
+      ],
+      "holder_id": "H02",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-008",
+      "old_nos": [
+        "OLD-0015",
+        "OLD-0016"
+      ],
+      "holder_id": "H02",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-009",
+      "old_nos": [
+        "OLD-0017",
+        "OLD-0018"
+      ],
+      "holder_id": "H02",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-010",
+      "old_nos": [
+        "OLD-0019",
+        "OLD-0020"
+      ],
+      "holder_id": "H02",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-011",
+      "old_nos": [
+        "OLD-0021",
+        "OLD-0022"
+      ],
+      "holder_id": "H03",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-012",
+      "old_nos": [
+        "OLD-0023",
+        "OLD-0024"
+      ],
+      "holder_id": "H03",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-013",
+      "old_nos": [
+        "OLD-0025",
+        "OLD-0026"
+      ],
+      "holder_id": "H03",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-014",
+      "old_nos": [
+        "OLD-0027",
+        "OLD-0028"
+      ],
+      "holder_id": "H03",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-015",
+      "old_nos": [
+        "OLD-0029",
+        "OLD-0030"
+      ],
+      "holder_id": "H03",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-016",
+      "old_nos": [
+        "OLD-0031",
+        "OLD-0032"
+      ],
+      "holder_id": "H04",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-017",
+      "old_nos": [
+        "OLD-0033",
+        "OLD-0034"
+      ],
+      "holder_id": "H04",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-018",
+      "old_nos": [
+        "OLD-0035",
+        "OLD-0036"
+      ],
+      "holder_id": "H04",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-019",
+      "old_nos": [
+        "OLD-0037",
+        "OLD-0038"
+      ],
+      "holder_id": "H04",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-020",
+      "old_nos": [
+        "OLD-0039",
+        "OLD-0040"
+      ],
+      "holder_id": "H04",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-021",
+      "old_nos": [
+        "OLD-0041",
+        "OLD-0042"
+      ],
+      "holder_id": "H05",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-022",
+      "old_nos": [
+        "OLD-0043",
+        "OLD-0044"
+      ],
+      "holder_id": "H05",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-023",
+      "old_nos": [
+        "OLD-0045",
+        "OLD-0046"
+      ],
+      "holder_id": "H05",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-024",
+      "old_nos": [
+        "OLD-0047",
+        "OLD-0048"
+      ],
+      "holder_id": "H05",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-025",
+      "old_nos": [
+        "OLD-0049",
+        "OLD-0050"
+      ],
+      "holder_id": "H05",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-026",
+      "old_nos": [
+        "OLD-0051",
+        "OLD-0052"
+      ],
+      "holder_id": "H06",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-027",
+      "old_nos": [
+        "OLD-0053",
+        "OLD-0054"
+      ],
+      "holder_id": "H06",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-028",
+      "old_nos": [
+        "OLD-0055",
+        "OLD-0056"
+      ],
+      "holder_id": "H06",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-029",
+      "old_nos": [
+        "OLD-0057",
+        "OLD-0058"
+      ],
+      "holder_id": "H06",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-030",
+      "old_nos": [
+        "OLD-0059",
+        "OLD-0060"
+      ],
+      "holder_id": "H06",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-031",
+      "old_nos": [
+        "OLD-0061",
+        "OLD-0062"
+      ],
+      "holder_id": "H07",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-032",
+      "old_nos": [
+        "OLD-0063",
+        "OLD-0064"
+      ],
+      "holder_id": "H07",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-033",
+      "old_nos": [
+        "OLD-0065",
+        "OLD-0066"
+      ],
+      "holder_id": "H07",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-034",
+      "old_nos": [
+        "OLD-0067",
+        "OLD-0068"
+      ],
+      "holder_id": "H07",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-035",
+      "old_nos": [
+        "OLD-0069",
+        "OLD-0070"
+      ],
+      "holder_id": "H07",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-036",
+      "old_nos": [
+        "OLD-0071",
+        "OLD-0072"
+      ],
+      "holder_id": "H08",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-037",
+      "old_nos": [
+        "OLD-0073",
+        "OLD-0074"
+      ],
+      "holder_id": "H08",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-038",
+      "old_nos": [
+        "OLD-0075",
+        "OLD-0076"
+      ],
+      "holder_id": "H08",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-039",
+      "old_nos": [
+        "OLD-0077",
+        "OLD-0078"
+      ],
+      "holder_id": "H08",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-040",
+      "old_nos": [
+        "OLD-0079",
+        "OLD-0080"
+      ],
+      "holder_id": "H08",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-041",
+      "old_nos": [
+        "OLD-0081",
+        "OLD-0082"
+      ],
+      "holder_id": "H09",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-042",
+      "old_nos": [
+        "OLD-0083",
+        "OLD-0084"
+      ],
+      "holder_id": "H09",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-043",
+      "old_nos": [
+        "OLD-0085",
+        "OLD-0086"
+      ],
+      "holder_id": "H09",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-044",
+      "old_nos": [
+        "OLD-0087",
+        "OLD-0088"
+      ],
+      "holder_id": "H09",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-045",
+      "old_nos": [
+        "OLD-0089",
+        "OLD-0090"
+      ],
+      "holder_id": "H09",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-046",
+      "old_nos": [
+        "OLD-0091",
+        "OLD-0092"
+      ],
+      "holder_id": "H10",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-047",
+      "old_nos": [
+        "OLD-0093",
+        "OLD-0094"
+      ],
+      "holder_id": "H10",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-048",
+      "old_nos": [
+        "OLD-0095",
+        "OLD-0096"
+      ],
+      "holder_id": "H10",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-049",
+      "old_nos": [
+        "OLD-0097",
+        "OLD-0098"
+      ],
+      "holder_id": "H10",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    },
+    {
+      "confirmation_id": "CF-050",
+      "old_nos": [
+        "OLD-0099",
+        "OLD-0100"
+      ],
+      "holder_id": "H10",
+      "confirmed_at": "2026-12-02T12:00:00+08:00",
+      "note": "合约升级兑换确认（两份旧餐量->一张两份新券）"
+    }
+  ]
+}

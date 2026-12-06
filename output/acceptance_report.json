@@ -1,0 +1,1273 @@
+{
+  "title": "最终验收班次：混合份额 + 唯一可拆券设备",
+  "clock": "2026-12-02T12:00:00+08:00",
+  "config": {
+    "clock": "2026-12-02T12:00:00+08:00",
+    "shop": {
+      "shop_id": "GY-ACCEPT-01",
+      "name": "验收公益店"
+    },
+    "banquets": [
+      {
+        "code": "ELDER",
+        "name": "老人餐",
+        "seats": 6,
+        "custom": false
+      },
+      {
+        "code": "CHILDREN",
+        "name": "儿童餐",
+        "seats": 4,
+        "custom": true
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "SPLIT-01",
+        "name": "班次唯一可拆券设备",
+        "reissue_capacity": 1
+      }
+    ],
+    "donations": [
+      {
+        "donation_id": "D-ELDER",
+        "name": "敬老餐专项捐助",
+        "scope": "ELDER"
+      },
+      {
+        "donation_id": "D-ALL",
+        "name": "社区通用餐捐助",
+        "scope": "ALL"
+      },
+      {
+        "donation_id": "D-CHILD-2026",
+        "name": "2026新登记儿童营养捐款编号",
+        "scope": "CHILDREN"
+      }
+    ],
+    "vouchers": [
+      {
+        "key": "ACC-1",
+        "holder": "H-ACC-1",
+        "confirmation_id": "CF-ACC-1",
+        "old": [
+          {
+            "old_no": "OLD-A1",
+            "donation": "D-ELDER"
+          },
+          {
+            "old_no": "OLD-A2",
+            "donation": "D-ALL"
+          }
+        ]
+      },
+      {
+        "key": "ACC-2",
+        "holder": "H-ACC-2",
+        "confirmation_id": "CF-ACC-2",
+        "old": [
+          {
+            "old_no": "OLD-B1",
+            "donation": "D-CHILD-2026"
+          },
+          {
+            "old_no": "OLD-B2",
+            "donation": "D-ELDER"
+          }
+        ]
+      },
+      {
+        "key": "ACC-3",
+        "holder": "H-ACC-3",
+        "confirmation_id": "CF-ACC-3",
+        "old": [
+          {
+            "old_no": "OLD-C1",
+            "donation": "D-CHILD-2026"
+          },
+          {
+            "old_no": "OLD-C2",
+            "donation": "D-ELDER"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "kind": "whole_order",
+        "order_id": "T-ACC-E1",
+        "banquet": "ELDER",
+        "portions": 2,
+        "voucher": "ACC-1",
+        "equipment": "whole_reader",
+        "note": "第一张老人桌整单；两路都有足够相容份量"
+      },
+      {
+        "kind": "mixed_reissue",
+        "voucher": "ACC-2",
+        "device": "SPLIT-01",
+        "tables": [
+          {
+            "order_id": "T-ACC-E2",
+            "banquet": "ELDER",
+            "portions": 1,
+            "want_scope": "ELDER"
+          },
+          {
+            "order_id": "T-ACC-C1",
+            "banquet": "CHILDREN",
+            "portions": 1,
+            "want_scope": "CHILDREN"
+          }
+        ],
+        "note": "已混合的老人/儿童份额，各有合法需求；使用唯一可拆券设备换发"
+      },
+      {
+        "kind": "mixed_reissue",
+        "voucher": "ACC-3",
+        "device": "SPLIT-01",
+        "tables": [
+          {
+            "order_id": "T-ACC-E3",
+            "banquet": "ELDER",
+            "portions": 1,
+            "want_scope": "ELDER"
+          },
+          {
+            "order_id": "T-ACC-C2",
+            "banquet": "CHILDREN",
+            "portions": 1,
+            "want_scope": "CHILDREN"
+          }
+        ],
+        "note": "第二张混合券同样需要拆券，但本班唯一设备额度已用尽 -> 待补"
+      }
+    ]
+  },
+  "key_to_no": {
+    "ACC-1": "NV-ACC-0001",
+    "ACC-2": "NV-ACC-0002",
+    "ACC-3": "NV-ACC-0003"
+  },
+  "steps": [
+    {
+      "step": "T-ACC-E1",
+      "kind": "whole_order",
+      "note": "第一张老人桌整单；两路都有足够相容份量",
+      "voucher": "NV-ACC-0001",
+      "disposition": "真实交餐",
+      "both_routes_feasible": true,
+      "evaluation": {
+        "order_id": "T-ACC-E1",
+        "credential_no": "NV-ACC-0001",
+        "banquet_code": "ELDER",
+        "requested": 2,
+        "free_seats": 6,
+        "compatible_lot_ids": [
+          "NV-ACC-0001#P1",
+          "NV-ACC-0001#P2"
+        ],
+        "whole_feasible": true,
+        "whole_reason": "OK",
+        "split_feasible": true,
+        "split_reason": "OK",
+        "common_banquets": [
+          "ELDER"
+        ]
+      },
+      "result": {
+        "order_id": "T-ACC-E1",
+        "disposition": "真实交餐",
+        "route_used": "whole",
+        "messages": [
+          "[T-ACC-E1] 旧式整刷机签整券交餐 2 份（ELDER）"
+        ],
+        "claims": [
+          {
+            "claim_id": "CLM-00001",
+            "at": "2026-12-02T12:00:00+08:00",
+            "shop_id": "GY-ACCEPT-01",
+            "banquet_code": "ELDER",
+            "banquet_name": "老人餐",
+            "order_id": "T-ACC-E1",
+            "credential_no": "NV-ACC-0001",
+            "lot_id": "NV-ACC-0001#P1",
+            "source_old_no": "OLD-A1",
+            "donation_id": "D-ELDER",
+            "scope": "ELDER",
+            "route": "whole",
+            "device_id": "WHOLE-READER"
+          },
+          {
+            "claim_id": "CLM-00002",
+            "at": "2026-12-02T12:00:00+08:00",
+            "shop_id": "GY-ACCEPT-01",
+            "banquet_code": "ELDER",
+            "banquet_name": "老人餐",
+            "order_id": "T-ACC-E1",
+            "credential_no": "NV-ACC-0001",
+            "lot_id": "NV-ACC-0001#P2",
+            "source_old_no": "OLD-A2",
+            "donation_id": "D-ALL",
+            "scope": "ALL",
+            "route": "whole",
+            "device_id": "WHOLE-READER"
+          }
+        ],
+        "pending": null,
+        "reissue": null,
+        "evaluation": {
+          "order_id": "T-ACC-E1",
+          "credential_no": "NV-ACC-0001",
+          "banquet_code": "ELDER",
+          "requested": 2,
+          "free_seats": 6,
+          "compatible_lot_ids": [
+            "NV-ACC-0001#P1",
+            "NV-ACC-0001#P2"
+          ],
+          "whole_feasible": true,
+          "whole_reason": "OK",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": [
+            "ELDER"
+          ]
+        }
+      }
+    },
+    {
+      "step": "已混合的老人/儿童份额，各有合法需求；使用唯一可拆券设备换发",
+      "kind": "mixed_reissue",
+      "voucher": "NV-ACC-0002",
+      "pre_evaluations": [
+        {
+          "order_id": "T-ACC-E2",
+          "credential_no": "NV-ACC-0002",
+          "banquet_code": "ELDER",
+          "requested": 1,
+          "free_seats": 4,
+          "compatible_lot_ids": [
+            "NV-ACC-0002#P2"
+          ],
+          "whole_feasible": false,
+          "whole_reason": "NEED_REISSUE",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": []
+        },
+        {
+          "order_id": "T-ACC-C1",
+          "credential_no": "NV-ACC-0002",
+          "banquet_code": "CHILDREN",
+          "requested": 1,
+          "free_seats": 4,
+          "compatible_lot_ids": [
+            "NV-ACC-0002#P1"
+          ],
+          "whole_feasible": false,
+          "whole_reason": "NEED_REISSUE",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": []
+        }
+      ],
+      "reissue": {
+        "reissue_id": "RIS-0001",
+        "at": "2026-12-02T12:00:00+08:00",
+        "device_id": "SPLIT-01",
+        "parent_no": "NV-ACC-0002",
+        "child_nos": [
+          "NV-ACC-0002-S1",
+          "NV-ACC-0002-S2"
+        ],
+        "source_old_nos": [
+          "OLD-B1",
+          "OLD-B2"
+        ],
+        "jobs_used_after": 1
+      },
+      "table_results": [
+        {
+          "table": {
+            "order_id": "T-ACC-E2",
+            "banquet": "ELDER",
+            "portions": 1,
+            "want_scope": "ELDER"
+          },
+          "child_no": "NV-ACC-0002-S2",
+          "result": {
+            "order_id": "T-ACC-E2",
+            "disposition": "真实交餐",
+            "route_used": "whole",
+            "messages": [
+              "[T-ACC-E2] 旧式整刷机签整券交餐 1 份（ELDER）"
+            ],
+            "claims": [
+              {
+                "claim_id": "CLM-00003",
+                "at": "2026-12-02T12:00:00+08:00",
+                "shop_id": "GY-ACCEPT-01",
+                "banquet_code": "ELDER",
+                "banquet_name": "老人餐",
+                "order_id": "T-ACC-E2",
+                "credential_no": "NV-ACC-0002-S2",
+                "lot_id": "NV-ACC-0002#P2",
+                "source_old_no": "OLD-B2",
+                "donation_id": "D-ELDER",
+                "scope": "ELDER",
+                "route": "whole",
+                "device_id": "WHOLE-READER"
+              }
+            ],
+            "pending": null,
+            "reissue": null,
+            "evaluation": {
+              "order_id": "T-ACC-E2",
+              "credential_no": "NV-ACC-0002-S2",
+              "banquet_code": "ELDER",
+              "requested": 1,
+              "free_seats": 4,
+              "compatible_lot_ids": [
+                "NV-ACC-0002#P2"
+              ],
+              "whole_feasible": true,
+              "whole_reason": "OK",
+              "split_feasible": true,
+              "split_reason": "OK",
+              "common_banquets": [
+                "ELDER"
+              ]
+            }
+          }
+        },
+        {
+          "table": {
+            "order_id": "T-ACC-C1",
+            "banquet": "CHILDREN",
+            "portions": 1,
+            "want_scope": "CHILDREN"
+          },
+          "child_no": "NV-ACC-0002-S1",
+          "result": {
+            "order_id": "T-ACC-C1",
+            "disposition": "真实交餐",
+            "route_used": "whole",
+            "messages": [
+              "[T-ACC-C1] 旧式整刷机签整券交餐 1 份（CHILDREN）"
+            ],
+            "claims": [
+              {
+                "claim_id": "CLM-00004",
+                "at": "2026-12-02T12:00:00+08:00",
+                "shop_id": "GY-ACCEPT-01",
+                "banquet_code": "CHILDREN",
+                "banquet_name": "儿童餐",
+                "order_id": "T-ACC-C1",
+                "credential_no": "NV-ACC-0002-S1",
+                "lot_id": "NV-ACC-0002#P1",
+                "source_old_no": "OLD-B1",
+                "donation_id": "D-CHILD-2026",
+                "scope": "CHILDREN",
+                "route": "whole",
+                "device_id": "WHOLE-READER"
+              }
+            ],
+            "pending": null,
+            "reissue": null,
+            "evaluation": {
+              "order_id": "T-ACC-C1",
+              "credential_no": "NV-ACC-0002-S1",
+              "banquet_code": "CHILDREN",
+              "requested": 1,
+              "free_seats": 4,
+              "compatible_lot_ids": [
+                "NV-ACC-0002#P1"
+              ],
+              "whole_feasible": true,
+              "whole_reason": "OK",
+              "split_feasible": true,
+              "split_reason": "OK",
+              "common_banquets": [
+                "CHILDREN"
+              ]
+            }
+          }
+        }
+      ],
+      "disposition": "换发→真实交餐"
+    },
+    {
+      "step": "第二张混合券同样需要拆券，但本班唯一设备额度已用尽 -> 待补",
+      "kind": "mixed_reissue",
+      "voucher": "NV-ACC-0003",
+      "pre_evaluations": [
+        {
+          "order_id": "T-ACC-E3",
+          "credential_no": "NV-ACC-0003",
+          "banquet_code": "ELDER",
+          "requested": 1,
+          "free_seats": 3,
+          "compatible_lot_ids": [
+            "NV-ACC-0003#P2"
+          ],
+          "whole_feasible": false,
+          "whole_reason": "NEED_REISSUE",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": []
+        },
+        {
+          "order_id": "T-ACC-C2",
+          "credential_no": "NV-ACC-0003",
+          "banquet_code": "CHILDREN",
+          "requested": 1,
+          "free_seats": 3,
+          "compatible_lot_ids": [
+            "NV-ACC-0003#P1"
+          ],
+          "whole_feasible": false,
+          "whole_reason": "NEED_REISSUE",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": []
+        }
+      ],
+      "error": "DeviceCapacityError: 可拆券设备 SPLIT-01 本班次换发额度 1 单已用尽（已用 1）",
+      "pendings": [
+        {
+          "pending_id": "PEND-0001",
+          "at": "2026-12-02T12:00:00+08:00",
+          "order_id": "T-ACC-E3",
+          "banquet_code": "ELDER",
+          "requested": 1,
+          "credential_no": "NV-ACC-0003",
+          "reason": "DEVICE_CAPACITY_EXHAUSTED",
+          "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+          "detail": {
+            "device": "SPLIT-01",
+            "device_state": {
+              "device_id": "SPLIT-01",
+              "name": "班次唯一可拆券设备",
+              "reissue_capacity": 1,
+              "jobs_used": 1,
+              "remaining_jobs": 0
+            },
+            "pre_evaluations": [
+              {
+                "order_id": "T-ACC-E3",
+                "credential_no": "NV-ACC-0003",
+                "banquet_code": "ELDER",
+                "requested": 1,
+                "free_seats": 3,
+                "compatible_lot_ids": [
+                  "NV-ACC-0003#P2"
+                ],
+                "whole_feasible": false,
+                "whole_reason": "NEED_REISSUE",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": []
+              },
+              {
+                "order_id": "T-ACC-C2",
+                "credential_no": "NV-ACC-0003",
+                "banquet_code": "CHILDREN",
+                "requested": 1,
+                "free_seats": 3,
+                "compatible_lot_ids": [
+                  "NV-ACC-0003#P1"
+                ],
+                "whole_feasible": false,
+                "whole_reason": "NEED_REISSUE",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": []
+              }
+            ]
+          },
+          "status": "待补"
+        },
+        {
+          "pending_id": "PEND-0002",
+          "at": "2026-12-02T12:00:00+08:00",
+          "order_id": "T-ACC-C2",
+          "banquet_code": "CHILDREN",
+          "requested": 1,
+          "credential_no": "NV-ACC-0003",
+          "reason": "DEVICE_CAPACITY_EXHAUSTED",
+          "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+          "detail": {
+            "device": "SPLIT-01",
+            "device_state": {
+              "device_id": "SPLIT-01",
+              "name": "班次唯一可拆券设备",
+              "reissue_capacity": 1,
+              "jobs_used": 1,
+              "remaining_jobs": 0
+            },
+            "pre_evaluations": [
+              {
+                "order_id": "T-ACC-E3",
+                "credential_no": "NV-ACC-0003",
+                "banquet_code": "ELDER",
+                "requested": 1,
+                "free_seats": 3,
+                "compatible_lot_ids": [
+                  "NV-ACC-0003#P2"
+                ],
+                "whole_feasible": false,
+                "whole_reason": "NEED_REISSUE",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": []
+              },
+              {
+                "order_id": "T-ACC-C2",
+                "credential_no": "NV-ACC-0003",
+                "banquet_code": "CHILDREN",
+                "requested": 1,
+                "free_seats": 3,
+                "compatible_lot_ids": [
+                  "NV-ACC-0003#P1"
+                ],
+                "whole_feasible": false,
+                "whole_reason": "NEED_REISSUE",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": []
+              }
+            ]
+          },
+          "status": "待补"
+        }
+      ],
+      "disposition": "待补"
+    }
+  ],
+  "checks": [
+    {
+      "name": "验收首单 T-ACC-E1：两路相容且真实交餐2份",
+      "ok": true,
+      "detail": {
+        "order_id": "T-ACC-E1",
+        "disposition": "真实交餐",
+        "route_used": "whole",
+        "messages": [
+          "[T-ACC-E1] 旧式整刷机签整券交餐 2 份（ELDER）"
+        ],
+        "claims": [
+          {
+            "claim_id": "CLM-00001",
+            "at": "2026-12-02T12:00:00+08:00",
+            "shop_id": "GY-ACCEPT-01",
+            "banquet_code": "ELDER",
+            "banquet_name": "老人餐",
+            "order_id": "T-ACC-E1",
+            "credential_no": "NV-ACC-0001",
+            "lot_id": "NV-ACC-0001#P1",
+            "source_old_no": "OLD-A1",
+            "donation_id": "D-ELDER",
+            "scope": "ELDER",
+            "route": "whole",
+            "device_id": "WHOLE-READER"
+          },
+          {
+            "claim_id": "CLM-00002",
+            "at": "2026-12-02T12:00:00+08:00",
+            "shop_id": "GY-ACCEPT-01",
+            "banquet_code": "ELDER",
+            "banquet_name": "老人餐",
+            "order_id": "T-ACC-E1",
+            "credential_no": "NV-ACC-0001",
+            "lot_id": "NV-ACC-0001#P2",
+            "source_old_no": "OLD-A2",
+            "donation_id": "D-ALL",
+            "scope": "ALL",
+            "route": "whole",
+            "device_id": "WHOLE-READER"
+          }
+        ],
+        "pending": null,
+        "reissue": null,
+        "evaluation": {
+          "order_id": "T-ACC-E1",
+          "credential_no": "NV-ACC-0001",
+          "banquet_code": "ELDER",
+          "requested": 2,
+          "free_seats": 6,
+          "compatible_lot_ids": [
+            "NV-ACC-0001#P1",
+            "NV-ACC-0001#P2"
+          ],
+          "whole_feasible": true,
+          "whole_reason": "OK",
+          "split_feasible": true,
+          "split_reason": "OK",
+          "common_banquets": [
+            "ELDER"
+          ]
+        }
+      }
+    },
+    {
+      "name": "混合券 NV-ACC-0002：唯一拆券设备换发后两桌各真实交餐",
+      "ok": true,
+      "detail": {
+        "step": "已混合的老人/儿童份额，各有合法需求；使用唯一可拆券设备换发",
+        "kind": "mixed_reissue",
+        "voucher": "NV-ACC-0002",
+        "pre_evaluations": [
+          {
+            "order_id": "T-ACC-E2",
+            "credential_no": "NV-ACC-0002",
+            "banquet_code": "ELDER",
+            "requested": 1,
+            "free_seats": 4,
+            "compatible_lot_ids": [
+              "NV-ACC-0002#P2"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          },
+          {
+            "order_id": "T-ACC-C1",
+            "credential_no": "NV-ACC-0002",
+            "banquet_code": "CHILDREN",
+            "requested": 1,
+            "free_seats": 4,
+            "compatible_lot_ids": [
+              "NV-ACC-0002#P1"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          }
+        ],
+        "reissue": {
+          "reissue_id": "RIS-0001",
+          "at": "2026-12-02T12:00:00+08:00",
+          "device_id": "SPLIT-01",
+          "parent_no": "NV-ACC-0002",
+          "child_nos": [
+            "NV-ACC-0002-S1",
+            "NV-ACC-0002-S2"
+          ],
+          "source_old_nos": [
+            "OLD-B1",
+            "OLD-B2"
+          ],
+          "jobs_used_after": 1
+        },
+        "table_results": [
+          {
+            "table": {
+              "order_id": "T-ACC-E2",
+              "banquet": "ELDER",
+              "portions": 1,
+              "want_scope": "ELDER"
+            },
+            "child_no": "NV-ACC-0002-S2",
+            "result": {
+              "order_id": "T-ACC-E2",
+              "disposition": "真实交餐",
+              "route_used": "whole",
+              "messages": [
+                "[T-ACC-E2] 旧式整刷机签整券交餐 1 份（ELDER）"
+              ],
+              "claims": [
+                {
+                  "claim_id": "CLM-00003",
+                  "at": "2026-12-02T12:00:00+08:00",
+                  "shop_id": "GY-ACCEPT-01",
+                  "banquet_code": "ELDER",
+                  "banquet_name": "老人餐",
+                  "order_id": "T-ACC-E2",
+                  "credential_no": "NV-ACC-0002-S2",
+                  "lot_id": "NV-ACC-0002#P2",
+                  "source_old_no": "OLD-B2",
+                  "donation_id": "D-ELDER",
+                  "scope": "ELDER",
+                  "route": "whole",
+                  "device_id": "WHOLE-READER"
+                }
+              ],
+              "pending": null,
+              "reissue": null,
+              "evaluation": {
+                "order_id": "T-ACC-E2",
+                "credential_no": "NV-ACC-0002-S2",
+                "banquet_code": "ELDER",
+                "requested": 1,
+                "free_seats": 4,
+                "compatible_lot_ids": [
+                  "NV-ACC-0002#P2"
+                ],
+                "whole_feasible": true,
+                "whole_reason": "OK",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": [
+                  "ELDER"
+                ]
+              }
+            }
+          },
+          {
+            "table": {
+              "order_id": "T-ACC-C1",
+              "banquet": "CHILDREN",
+              "portions": 1,
+              "want_scope": "CHILDREN"
+            },
+            "child_no": "NV-ACC-0002-S1",
+            "result": {
+              "order_id": "T-ACC-C1",
+              "disposition": "真实交餐",
+              "route_used": "whole",
+              "messages": [
+                "[T-ACC-C1] 旧式整刷机签整券交餐 1 份（CHILDREN）"
+              ],
+              "claims": [
+                {
+                  "claim_id": "CLM-00004",
+                  "at": "2026-12-02T12:00:00+08:00",
+                  "shop_id": "GY-ACCEPT-01",
+                  "banquet_code": "CHILDREN",
+                  "banquet_name": "儿童餐",
+                  "order_id": "T-ACC-C1",
+                  "credential_no": "NV-ACC-0002-S1",
+                  "lot_id": "NV-ACC-0002#P1",
+                  "source_old_no": "OLD-B1",
+                  "donation_id": "D-CHILD-2026",
+                  "scope": "CHILDREN",
+                  "route": "whole",
+                  "device_id": "WHOLE-READER"
+                }
+              ],
+              "pending": null,
+              "reissue": null,
+              "evaluation": {
+                "order_id": "T-ACC-C1",
+                "credential_no": "NV-ACC-0002-S1",
+                "banquet_code": "CHILDREN",
+                "requested": 1,
+                "free_seats": 4,
+                "compatible_lot_ids": [
+                  "NV-ACC-0002#P1"
+                ],
+                "whole_feasible": true,
+                "whole_reason": "OK",
+                "split_feasible": true,
+                "split_reason": "OK",
+                "common_banquets": [
+                  "CHILDREN"
+                ]
+              }
+            }
+          }
+        ],
+        "disposition": "换发→真实交餐"
+      }
+    },
+    {
+      "name": "混合券 NV-ACC-0003：设备额度用尽 -> 两桌待补（不扣餐位）",
+      "ok": true,
+      "detail": {
+        "step": "第二张混合券同样需要拆券，但本班唯一设备额度已用尽 -> 待补",
+        "kind": "mixed_reissue",
+        "voucher": "NV-ACC-0003",
+        "pre_evaluations": [
+          {
+            "order_id": "T-ACC-E3",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "ELDER",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P2"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          },
+          {
+            "order_id": "T-ACC-C2",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "CHILDREN",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P1"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          }
+        ],
+        "error": "DeviceCapacityError: 可拆券设备 SPLIT-01 本班次换发额度 1 单已用尽（已用 1）",
+        "pendings": [
+          {
+            "pending_id": "PEND-0001",
+            "at": "2026-12-02T12:00:00+08:00",
+            "order_id": "T-ACC-E3",
+            "banquet_code": "ELDER",
+            "requested": 1,
+            "credential_no": "NV-ACC-0003",
+            "reason": "DEVICE_CAPACITY_EXHAUSTED",
+            "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+            "detail": {
+              "device": "SPLIT-01",
+              "device_state": {
+                "device_id": "SPLIT-01",
+                "name": "班次唯一可拆券设备",
+                "reissue_capacity": 1,
+                "jobs_used": 1,
+                "remaining_jobs": 0
+              },
+              "pre_evaluations": [
+                {
+                  "order_id": "T-ACC-E3",
+                  "credential_no": "NV-ACC-0003",
+                  "banquet_code": "ELDER",
+                  "requested": 1,
+                  "free_seats": 3,
+                  "compatible_lot_ids": [
+                    "NV-ACC-0003#P2"
+                  ],
+                  "whole_feasible": false,
+                  "whole_reason": "NEED_REISSUE",
+                  "split_feasible": true,
+                  "split_reason": "OK",
+                  "common_banquets": []
+                },
+                {
+                  "order_id": "T-ACC-C2",
+                  "credential_no": "NV-ACC-0003",
+                  "banquet_code": "CHILDREN",
+                  "requested": 1,
+                  "free_seats": 3,
+                  "compatible_lot_ids": [
+                    "NV-ACC-0003#P1"
+                  ],
+                  "whole_feasible": false,
+                  "whole_reason": "NEED_REISSUE",
+                  "split_feasible": true,
+                  "split_reason": "OK",
+                  "common_banquets": []
+                }
+              ]
+            },
+            "status": "待补"
+          },
+          {
+            "pending_id": "PEND-0002",
+            "at": "2026-12-02T12:00:00+08:00",
+            "order_id": "T-ACC-C2",
+            "banquet_code": "CHILDREN",
+            "requested": 1,
+            "credential_no": "NV-ACC-0003",
+            "reason": "DEVICE_CAPACITY_EXHAUSTED",
+            "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+            "detail": {
+              "device": "SPLIT-01",
+              "device_state": {
+                "device_id": "SPLIT-01",
+                "name": "班次唯一可拆券设备",
+                "reissue_capacity": 1,
+                "jobs_used": 1,
+                "remaining_jobs": 0
+              },
+              "pre_evaluations": [
+                {
+                  "order_id": "T-ACC-E3",
+                  "credential_no": "NV-ACC-0003",
+                  "banquet_code": "ELDER",
+                  "requested": 1,
+                  "free_seats": 3,
+                  "compatible_lot_ids": [
+                    "NV-ACC-0003#P2"
+                  ],
+                  "whole_feasible": false,
+                  "whole_reason": "NEED_REISSUE",
+                  "split_feasible": true,
+                  "split_reason": "OK",
+                  "common_banquets": []
+                },
+                {
+                  "order_id": "T-ACC-C2",
+                  "credential_no": "NV-ACC-0003",
+                  "banquet_code": "CHILDREN",
+                  "requested": 1,
+                  "free_seats": 3,
+                  "compatible_lot_ids": [
+                    "NV-ACC-0003#P1"
+                  ],
+                  "whole_feasible": false,
+                  "whole_reason": "NEED_REISSUE",
+                  "split_feasible": true,
+                  "split_reason": "OK",
+                  "common_banquets": []
+                }
+              ]
+            },
+            "status": "待补"
+          }
+        ],
+        "disposition": "待补"
+      }
+    }
+  ],
+  "ledger_report": {
+    "shop_id": "GY-ACCEPT-01",
+    "宴席与餐位": [
+      {
+        "code": "ELDER",
+        "名称": "老人餐",
+        "总餐位": 6,
+        "剩余餐位": 3,
+        "已交份数": 3
+      },
+      {
+        "code": "CHILDREN",
+        "名称": "儿童餐",
+        "总餐位": 4,
+        "剩余餐位": 3,
+        "已交份数": 1
+      }
+    ],
+    "已领取簿条数": 4,
+    "已交餐汇总": {
+      "ELDER": 3,
+      "CHILDREN": 1
+    },
+    "待补条数": 2,
+    "换发次数": 1,
+    "设备": [
+      {
+        "device_id": "SPLIT-01",
+        "name": "班次唯一可拆券设备",
+        "reissue_capacity": 1,
+        "jobs_used": 1,
+        "remaining_jobs": 0
+      }
+    ]
+  },
+  "holder_receipt_acc2": {
+    "凭证号": "NV-ACC-0002",
+    "持有人": "H-ACC-2",
+    "凭证类型": "新面额餐券",
+    "面值份数": 2,
+    "当前可兑份数": 0,
+    "整券可共同适用宴席": [],
+    "分份用途（不含捐款来源）": [
+      {
+        "份次": 1,
+        "可用于": "儿童餐",
+        "状态": "已交餐"
+      },
+      {
+        "份次": 2,
+        "可用于": "老人餐",
+        "状态": "已交餐"
+      }
+    ],
+    "提示": "分份来源已留存；跨宴席使用需在可拆券柜台办理或先换发。"
+  },
+  "holder_receipt_acc2_initial": {
+    "凭证号": "NV-ACC-0002",
+    "持有人": "H-ACC-2",
+    "凭证类型": "新面额餐券",
+    "面值份数": 2,
+    "当前可兑份数": 2,
+    "整券可共同适用宴席": [],
+    "分份用途（不含捐款来源）": [
+      {
+        "份次": 1,
+        "可用于": "儿童餐",
+        "状态": "可用"
+      },
+      {
+        "份次": 2,
+        "可用于": "老人餐",
+        "状态": "可用"
+      }
+    ],
+    "提示": "分份来源已留存；跨宴席使用需在可拆券柜台办理或先换发。"
+  },
+  "clerk_trace_acc2": {
+    "凭证号": "NV-ACC-0002",
+    "持有人": "H-ACC-2",
+    "凭证类型": "new_voucher",
+    "当前状态": "reissued",
+    "母券号": null,
+    "兑换记录号": "CV-0002",
+    "面值份数": 2,
+    "整券共同适用范围": [],
+    "来源链（店员可查）": [
+      {
+        "分份号": "NV-ACC-0002#P1",
+        "来源旧号": "OLD-B1",
+        "捐款编号": "D-CHILD-2026",
+        "捐款名称": "2026新登记儿童营养捐款编号",
+        "批准用途范围": "CHILDREN",
+        "实际可验用途": "儿童餐",
+        "是否已交餐": true
+      },
+      {
+        "分份号": "NV-ACC-0002#P2",
+        "来源旧号": "OLD-B2",
+        "捐款编号": "D-ELDER",
+        "捐款名称": "敬老餐专项捐助",
+        "批准用途范围": "ELDER",
+        "实际可验用途": "老人餐",
+        "是否已交餐": true
+      }
+    ],
+    "换发子券": [
+      "NV-ACC-0002-S1",
+      "NV-ACC-0002-S2"
+    ],
+    "转换记录": {
+      "conversion_id": "CV-0002",
+      "confirmation_id": "CF-ACC-2",
+      "new_no": "NV-ACC-0002",
+      "holder_id": "H-ACC-2",
+      "old_nos": [
+        "OLD-B1",
+        "OLD-B2"
+      ],
+      "donation_ids": [
+        "D-CHILD-2026",
+        "D-ELDER"
+      ],
+      "scopes": [
+        "CHILDREN",
+        "ELDER"
+      ],
+      "at": "2026-12-02T12:00:00+08:00"
+    }
+  },
+  "clerk_trace_acc2_child": {
+    "凭证号": "NV-ACC-0002-S1",
+    "持有人": "H-ACC-2",
+    "凭证类型": "split_child",
+    "当前状态": "consumed",
+    "母券号": "NV-ACC-0002",
+    "兑换记录号": "CV-0002",
+    "面值份数": 1,
+    "整券共同适用范围": [
+      "CHILDREN"
+    ],
+    "来源链（店员可查）": [
+      {
+        "分份号": "NV-ACC-0002#P1",
+        "来源旧号": "OLD-B1",
+        "捐款编号": "D-CHILD-2026",
+        "捐款名称": "2026新登记儿童营养捐款编号",
+        "批准用途范围": "CHILDREN",
+        "实际可验用途": "儿童餐",
+        "是否已交餐": true
+      }
+    ],
+    "换发子券": []
+  },
+  "claims": [
+    {
+      "claim_id": "CLM-00001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E1",
+      "credential_no": "NV-ACC-0001",
+      "lot_id": "NV-ACC-0001#P1",
+      "source_old_no": "OLD-A1",
+      "donation_id": "D-ELDER",
+      "scope": "ELDER",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00002",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E1",
+      "credential_no": "NV-ACC-0001",
+      "lot_id": "NV-ACC-0001#P2",
+      "source_old_no": "OLD-A2",
+      "donation_id": "D-ALL",
+      "scope": "ALL",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00003",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "ELDER",
+      "banquet_name": "老人餐",
+      "order_id": "T-ACC-E2",
+      "credential_no": "NV-ACC-0002-S2",
+      "lot_id": "NV-ACC-0002#P2",
+      "source_old_no": "OLD-B2",
+      "donation_id": "D-ELDER",
+      "scope": "ELDER",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    },
+    {
+      "claim_id": "CLM-00004",
+      "at": "2026-12-02T12:00:00+08:00",
+      "shop_id": "GY-ACCEPT-01",
+      "banquet_code": "CHILDREN",
+      "banquet_name": "儿童餐",
+      "order_id": "T-ACC-C1",
+      "credential_no": "NV-ACC-0002-S1",
+      "lot_id": "NV-ACC-0002#P1",
+      "source_old_no": "OLD-B1",
+      "donation_id": "D-CHILD-2026",
+      "scope": "CHILDREN",
+      "route": "whole",
+      "device_id": "WHOLE-READER"
+    }
+  ],
+  "pending": [
+    {
+      "pending_id": "PEND-0001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "order_id": "T-ACC-E3",
+      "banquet_code": "ELDER",
+      "requested": 1,
+      "credential_no": "NV-ACC-0003",
+      "reason": "DEVICE_CAPACITY_EXHAUSTED",
+      "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+      "detail": {
+        "device": "SPLIT-01",
+        "device_state": {
+          "device_id": "SPLIT-01",
+          "name": "班次唯一可拆券设备",
+          "reissue_capacity": 1,
+          "jobs_used": 1,
+          "remaining_jobs": 0
+        },
+        "pre_evaluations": [
+          {
+            "order_id": "T-ACC-E3",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "ELDER",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P2"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          },
+          {
+            "order_id": "T-ACC-C2",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "CHILDREN",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P1"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          }
+        ]
+      },
+      "status": "待补"
+    },
+    {
+      "pending_id": "PEND-0002",
+      "at": "2026-12-02T12:00:00+08:00",
+      "order_id": "T-ACC-C2",
+      "banquet_code": "CHILDREN",
+      "requested": 1,
+      "credential_no": "NV-ACC-0003",
+      "reason": "DEVICE_CAPACITY_EXHAUSTED",
+      "reason_text": "可拆券设备 SPLIT-01 本班额度已用尽，混合券无法换发；整券在不同宴席间无共同适用范围",
+      "detail": {
+        "device": "SPLIT-01",
+        "device_state": {
+          "device_id": "SPLIT-01",
+          "name": "班次唯一可拆券设备",
+          "reissue_capacity": 1,
+          "jobs_used": 1,
+          "remaining_jobs": 0
+        },
+        "pre_evaluations": [
+          {
+            "order_id": "T-ACC-E3",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "ELDER",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P2"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          },
+          {
+            "order_id": "T-ACC-C2",
+            "credential_no": "NV-ACC-0003",
+            "banquet_code": "CHILDREN",
+            "requested": 1,
+            "free_seats": 3,
+            "compatible_lot_ids": [
+              "NV-ACC-0003#P1"
+            ],
+            "whole_feasible": false,
+            "whole_reason": "NEED_REISSUE",
+            "split_feasible": true,
+            "split_reason": "OK",
+            "common_banquets": []
+          }
+        ]
+      },
+      "status": "待补"
+    }
+  ],
+  "reissues": [
+    {
+      "reissue_id": "RIS-0001",
+      "at": "2026-12-02T12:00:00+08:00",
+      "device_id": "SPLIT-01",
+      "parent_no": "NV-ACC-0002",
+      "child_nos": [
+        "NV-ACC-0002-S1",
+        "NV-ACC-0002-S2"
+      ],
+      "source_old_nos": [
+        "OLD-B1",
+        "OLD-B2"
+      ],
+      "jobs_used_after": 1
+    }
+  ],
+  "conversion_ledger_path": "/workspace/output/conversion_acceptance.json",
+  "shop_ledger_path": "/workspace/output/shop_acceptance_ledger.json"
+}
