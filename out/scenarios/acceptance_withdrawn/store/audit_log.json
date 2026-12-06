@@ -1,0 +1,11 @@
+[
+  {
+    "at": "2026-12-04T15:36:58+00:00",
+    "scenario": "acceptance_withdrawn",
+    "request_id": "PR-001",
+    "decision": "REJECTED",
+    "reason_codes": [
+      "ACCEPTANCE_NOT_QUALIFIED"
+    ]
+  }
+]

@@ -1,0 +1,323 @@
+{
+  "evaluated_at": "2026-12-04T15:36:58+00:00",
+  "policy": "conditional_boundary",
+  "candidate": {
+    "proposal_id": "P-LNW",
+    "revision": "rev-2",
+    "amends": "P-LNW@rev-1",
+    "total_quota": 7350,
+    "lines": [
+      {
+        "item_code": "DRN",
+        "role": "drainage",
+        "detail_id": "DRN-ALT",
+        "detail_name": "排水替代明细（左线范围内优化走线，同管径等级）",
+        "amount_quota": 4050,
+        "unit": "米",
+        "condition_tags": [
+          "PUB-DRN-SPEC-A",
+          "PUB-DRN-SPEC-B"
+        ]
+      },
+      {
+        "item_code": "NLT",
+        "role": "night_light",
+        "detail_id": "NLT-STD",
+        "detail_name": "LED 夜灯 30 盏（不变）",
+        "amount_quota": 1500,
+        "unit": "盏",
+        "condition_tags": []
+      },
+      {
+        "item_code": "WAL",
+        "role": "wall_repair",
+        "detail_id": "WAL-STD",
+        "detail_name": "沿街围墙修缮 50 米（不变）",
+        "amount_quota": 1800,
+        "unit": "米",
+        "condition_tags": []
+      }
+    ]
+  },
+  "prerequisite_checks": [
+    {
+      "code": "PRE-1",
+      "ok": "true",
+      "detail": "drainage plans in package: ['DRN-ALT'] (left/right alternatives are mutually exclusive, at most one)"
+    },
+    {
+      "code": "PRE-2",
+      "ok": "true",
+      "detail": "night light may only be applied together with one same-batch drainage line"
+    },
+    {
+      "code": "PRE-4-CAP",
+      "ok": "true",
+      "detail": "package total 7350 <= round budget cap 10000"
+    },
+    {
+      "code": "PRE-4-LINES",
+      "ok": "true",
+      "detail": "every approved line carries an explicit positive quota; bad=[]"
+    }
+  ],
+  "admissible_within_published_conditions": true,
+  "generic_tally": {
+    "valid_ballots": 21,
+    "majority_threshold": 11,
+    "matched_count": 5,
+    "matched_ballot_ids": [
+      "V08",
+      "V09",
+      "V10",
+      "V11",
+      "V21"
+    ],
+    "strict_fresh_majority_passes": false,
+    "trace": [
+      {
+        "ballot_id": "V01",
+        "group_id": "G01",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V02",
+        "group_id": "G02",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V03",
+        "group_id": "G03",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V04",
+        "group_id": "G04",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V05",
+        "group_id": "G05",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V06",
+        "group_id": "G06",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V07",
+        "group_id": "G07",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct signature pins revision 'rev-1'; candidate is 'rev-2' (published whole package only; a changed detail is a different revision)"
+        ]
+      },
+      {
+        "ballot_id": "V08",
+        "group_id": "G08",
+        "kind": "conditional_scope",
+        "matched": true,
+        "reasons": [
+          "all required roles present in one package",
+          "exclusive-plan rule satisfied",
+          "every line within written per-line caps",
+          "package total within cap 7500",
+          "all published condition tags satisfied",
+          "boundary match (roles/caps/conditions)"
+        ]
+      },
+      {
+        "ballot_id": "V09",
+        "group_id": "G09",
+        "kind": "conditional_scope",
+        "matched": true,
+        "reasons": [
+          "all required roles present in one package",
+          "exclusive-plan rule satisfied",
+          "every line within written per-line caps",
+          "package total within cap 7500",
+          "all published condition tags satisfied",
+          "boundary match (roles/caps/conditions)"
+        ]
+      },
+      {
+        "ballot_id": "V10",
+        "group_id": "G10",
+        "kind": "conditional_scope",
+        "matched": true,
+        "reasons": [
+          "all required roles present in one package",
+          "exclusive-plan rule satisfied",
+          "every line within written per-line caps",
+          "package total within cap 7500",
+          "all published condition tags satisfied",
+          "boundary match (roles/caps/conditions)"
+        ]
+      },
+      {
+        "ballot_id": "V11",
+        "group_id": "G11",
+        "kind": "conditional_scope",
+        "matched": true,
+        "reasons": [
+          "all required roles present in one package",
+          "exclusive-plan rule satisfied",
+          "every line within written per-line caps",
+          "package total within cap 7500",
+          "all published condition tags satisfied",
+          "boundary match (roles/caps/conditions)"
+        ]
+      },
+      {
+        "ballot_id": "V12",
+        "group_id": "G12",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-R' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V13",
+        "group_id": "G13",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-R' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V14",
+        "group_id": "G14",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-R' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V15",
+        "group_id": "G15",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-R' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V16",
+        "group_id": "G16",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-PAV' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V17",
+        "group_id": "G17",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-CAM' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V18",
+        "group_id": "G18",
+        "kind": "direct_package",
+        "matched": false,
+        "reasons": [
+          "direct pin proposal 'P-GRN' != candidate 'P-LNW'"
+        ]
+      },
+      {
+        "ballot_id": "V19",
+        "group_id": "G19",
+        "kind": "conditional_scope",
+        "matched": false,
+        "reasons": [
+          "line DRN/DRN-ALT amount 4050 exceeds boundary cap 3600 for role drainage"
+        ]
+      },
+      {
+        "ballot_id": "V20",
+        "group_id": "G20",
+        "kind": "conditional_scope",
+        "matched": false,
+        "reasons": [
+          "boundary requires role 'paving' but package lacks it (atomic combo)"
+        ]
+      },
+      {
+        "ballot_id": "V21",
+        "group_id": "G01",
+        "kind": "conditional_scope",
+        "matched": true,
+        "reasons": [
+          "all required roles present in one package",
+          "exclusive-plan rule satisfied",
+          "every line within written per-line caps",
+          "package total within cap 7500",
+          "all published condition tags satisfied",
+          "boundary match (roles/caps/conditions)"
+        ]
+      }
+    ]
+  },
+  "opinion_consumption": {
+    "still_consumable_conditional_ballot_ids": [
+      "V08",
+      "V09",
+      "V10",
+      "V11",
+      "V21"
+    ],
+    "direct_pinned_to_original_revision_not_transferable": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07"
+    ],
+    "note": "Conditional votes whose written boundary the alternative meets remain consumable; direct signatures pinned to the published rev-1 whole package do not extend to the changed detail."
+  },
+  "resign_assessment": {
+    "supplementary_signature_required": true,
+    "basis": "Treating the amended detail as a fresh package composition, strict majority needs 11 consents but generic matching currently gives 5. Under the published conditional-boundary policy the conforming substitution is carried by standing boundary consents ['B-COMBO-LNW', 'B-COMBO-LNW-REV2-CONFIRM']; one imported supplementary confirmation is still recorded to bind the post-seal detail explicitly.",
+    "strict_support": 5,
+    "strict_threshold": 11,
+    "boundary_carried_boundary_ids": [
+      "B-COMBO-LNW",
+      "B-COMBO-LNW-REV2-CONFIRM"
+    ]
+  }
+}

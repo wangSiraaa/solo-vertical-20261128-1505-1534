@@ -1,0 +1,28 @@
+{
+  "requests": [
+    {
+      "request_id": "PR-001",
+      "proposal_id": "P-LNW",
+      "work_record_id": "WR-DRN-L-01",
+      "note": "同一申请：左排水已验收且额度够款的正常付款单"
+    },
+    {
+      "request_id": "PR-002",
+      "proposal_id": "P-LNW",
+      "work_record_id": "WR-WAL-01",
+      "note": "另一已核合格工项（围墙）的独立付款单"
+    },
+    {
+      "request_id": "PR-003",
+      "proposal_id": "P-PAV",
+      "work_record_id": "WR-PAV-01",
+      "note": "路面修补虽已验收，但提案未获过半"
+    },
+    {
+      "request_id": "PR-004",
+      "proposal_id": "P-LNW",
+      "work_record_id": "WR-NLT-01",
+      "note": "夜灯已施工但验收尚未完成"
+    }
+  ]
+}
