@@ -1,0 +1,86 @@
+[
+  {
+    "work_record_id": "WR-DRN-L-01",
+    "item_code": "DRN",
+    "detail_id": "DRN-L",
+    "proposal_id": "P-LNW",
+    "payee_no": "PAYEE-001",
+    "received_qty": 140,
+    "unit": "米",
+    "unit_price": 30,
+    "amount": 4200,
+    "price_basis": "左线公示单价 30 CU/米",
+    "measured_at": "2026-11-28T16:00:00+08:00",
+    "acceptance": {
+      "acceptance_id": "ACC-DRN-L-01",
+      "status": "withdrawn",
+      "accepted_at": "2026-11-30T10:30:00+08:00",
+      "acceptance_deadline": "2026-12-10T23:59:59+08:00",
+      "inspector": "街坊联合会验收组（虚构）",
+      "note": "演练：撤回排水现场验收"
+    }
+  },
+  {
+    "work_record_id": "WR-WAL-01",
+    "item_code": "WAL",
+    "detail_id": "WAL-STD",
+    "proposal_id": "P-LNW",
+    "payee_no": "PAYEE-002",
+    "received_qty": 50,
+    "unit": "米",
+    "unit_price": 36,
+    "amount": 1800,
+    "price_basis": "围墙公示单价 36 CU/米",
+    "measured_at": "2026-11-29T15:00:00+08:00",
+    "acceptance": {
+      "acceptance_id": "ACC-WAL-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-01T11:00:00+08:00",
+      "acceptance_deadline": "2026-12-12T23:59:59+08:00",
+      "inspector": "街坊联合会验收组（虚构）",
+      "note": "现场实收修缮围墙 50 米，验收合格且在时限内"
+    }
+  },
+  {
+    "work_record_id": "WR-NLT-01",
+    "item_code": "NLT",
+    "detail_id": "NLT-STD",
+    "proposal_id": "P-LNW",
+    "payee_no": "PAYEE-004",
+    "received_qty": 30,
+    "unit": "盏",
+    "unit_price": 50,
+    "amount": 1500,
+    "price_basis": "夜灯公示单价 50 CU/盏",
+    "measured_at": "2026-12-02T17:00:00+08:00",
+    "acceptance": {
+      "acceptance_id": "ACC-NLT-01",
+      "status": "pending",
+      "accepted_at": null,
+      "acceptance_deadline": "2026-12-18T23:59:59+08:00",
+      "inspector": "街坊联合会验收组（虚构）",
+      "note": "已安装待验收，付款时仍无合格验收"
+    }
+  },
+  {
+    "work_record_id": "WR-PAV-01",
+    "item_code": "PAV",
+    "detail_id": "PAV-STD",
+    "proposal_id": "P-PAV",
+    "payee_no": "PAYEE-003",
+    "received_qty": 60,
+    "unit": "平方米",
+    "unit_price": 20,
+    "amount": 1200,
+    "price_basis": "路面修补公示单价 20 CU/平方米",
+    "measured_at": "2026-12-01T14:00:00+08:00",
+    "acceptance": {
+      "acceptance_id": "ACC-PAV-01",
+      "status": "accepted",
+      "accepted_at": "2026-12-02T10:00:00+08:00",
+      "acceptance_deadline": "2026-12-15T23:59:59+08:00",
+      "inspector": "街坊联合会验收组（虚构）",
+      "note": "工作量与验收均合格，但 P-PAV 未获过半授权"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "payee_no": "PAYEE-001",
+    "name": "城东排水工程队",
+    "account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+    "scope": [
+      "DRN"
+    ]
+  },
+  {
+    "payee_no": "PAYEE-002",
+    "name": "老街围墙修缮班",
+    "account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+    "scope": [
+      "WAL"
+    ]
+  },
+  {
+    "payee_no": "PAYEE-003",
+    "name": "城西街面修补组",
+    "account_hint": "合成链付款柜账户 FIC-2184-0003（虚构）",
+    "scope": [
+      "PAV"
+    ]
+  },
+  {
+    "payee_no": "PAYEE-004",
+    "name": "亮灯安装服务队",
+    "account_hint": "合成链付款柜账户 FIC-2184-0004（虚构）",
+    "scope": [
+      "NLT"
+    ]
+  }
+]

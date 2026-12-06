@@ -1,0 +1,1239 @@
+{
+  "round_id": "LH-2026-Q4",
+  "evaluated_at": "2026-12-04T15:36:58+00:00",
+  "valid_ballot_count": 20,
+  "withdrawn_or_invalid": [],
+  "majority_rule": "strict_more_than_half",
+  "majority_threshold": 11,
+  "threshold_basis": "strict_more_than_half_of_20_supplied_ballots",
+  "tallies": [
+    {
+      "proposal_id": "P-LNW",
+      "revision": "rev-1",
+      "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+      "count": 11,
+      "ballot_ids": [
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "V09",
+        "V10",
+        "V11"
+      ],
+      "threshold": 11,
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 7500 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ],
+      "prerequisites_ok": true,
+      "passes": true,
+      "trace": [
+        {
+          "ballot_id": "V01",
+          "group_id": "G01",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V02",
+          "group_id": "G02",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V03",
+          "group_id": "G03",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V04",
+          "group_id": "G04",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V05",
+          "group_id": "G05",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V06",
+          "group_id": "G06",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V07",
+          "group_id": "G07",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-LNW@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V08",
+          "group_id": "G08",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 7500",
+            "all published condition tags satisfied",
+            "boundary match (roles/caps/conditions)"
+          ]
+        },
+        {
+          "ballot_id": "V09",
+          "group_id": "G09",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 7500",
+            "all published condition tags satisfied",
+            "boundary match (roles/caps/conditions)"
+          ]
+        },
+        {
+          "ballot_id": "V10",
+          "group_id": "G10",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 7500",
+            "all published condition tags satisfied",
+            "boundary match (roles/caps/conditions)"
+          ]
+        },
+        {
+          "ballot_id": "V11",
+          "group_id": "G11",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 7500",
+            "all published condition tags satisfied",
+            "boundary match (roles/caps/conditions)"
+          ]
+        },
+        {
+          "ballot_id": "V12",
+          "group_id": "G12",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V13",
+          "group_id": "G13",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V14",
+          "group_id": "G14",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V15",
+          "group_id": "G15",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V16",
+          "group_id": "G16",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-PAV' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V17",
+          "group_id": "G17",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-CAM' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V18",
+          "group_id": "G18",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-GRN' != candidate 'P-LNW'"
+          ]
+        },
+        {
+          "ballot_id": "V19",
+          "group_id": "G19",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "line DRN/DRN-L amount 4200 exceeds boundary cap 3600 for role drainage"
+          ]
+        },
+        {
+          "ballot_id": "V20",
+          "group_id": "G20",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'paving' but package lacks it (atomic combo)"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "P-R",
+      "revision": "rev-1",
+      "title": "右排水单方案（只接受右线）",
+      "count": 5,
+      "ballot_ids": [
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V19"
+      ],
+      "threshold": 11,
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-R'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 3600 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ],
+      "prerequisites_ok": true,
+      "passes": false,
+      "trace": [
+        {
+          "ballot_id": "V01",
+          "group_id": "G01",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V02",
+          "group_id": "G02",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V03",
+          "group_id": "G03",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V04",
+          "group_id": "G04",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V05",
+          "group_id": "G05",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V06",
+          "group_id": "G06",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V07",
+          "group_id": "G07",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V08",
+          "group_id": "G08",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'night_light' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V09",
+          "group_id": "G09",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'night_light' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V10",
+          "group_id": "G10",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'night_light' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V11",
+          "group_id": "G11",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'night_light' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V12",
+          "group_id": "G12",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-R@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V13",
+          "group_id": "G13",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-R@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V14",
+          "group_id": "G14",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-R@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V15",
+          "group_id": "G15",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-R@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V16",
+          "group_id": "G16",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-PAV' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V17",
+          "group_id": "G17",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-CAM' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V18",
+          "group_id": "G18",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-GRN' != candidate 'P-R'"
+          ]
+        },
+        {
+          "ballot_id": "V19",
+          "group_id": "G19",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 3600",
+            "all published condition tags satisfied",
+            "boundary match (roles/caps/conditions)"
+          ]
+        },
+        {
+          "ballot_id": "V20",
+          "group_id": "G20",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'paving' but package lacks it (atomic combo)"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "P-PAV",
+      "revision": "rev-1",
+      "title": "路面修补单包",
+      "count": 2,
+      "ballot_ids": [
+        "V16",
+        "V20"
+      ],
+      "threshold": 11,
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: [] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 1200 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ],
+      "prerequisites_ok": true,
+      "passes": false,
+      "trace": [
+        {
+          "ballot_id": "V01",
+          "group_id": "G01",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V02",
+          "group_id": "G02",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V03",
+          "group_id": "G03",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V04",
+          "group_id": "G04",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V05",
+          "group_id": "G05",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V06",
+          "group_id": "G06",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V07",
+          "group_id": "G07",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V08",
+          "group_id": "G08",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V09",
+          "group_id": "G09",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V10",
+          "group_id": "G10",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V11",
+          "group_id": "G11",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V12",
+          "group_id": "G12",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V13",
+          "group_id": "G13",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V14",
+          "group_id": "G14",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V15",
+          "group_id": "G15",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V16",
+          "group_id": "G16",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-PAV@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V17",
+          "group_id": "G17",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-CAM' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V18",
+          "group_id": "G18",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-GRN' != candidate 'P-PAV'"
+          ]
+        },
+        {
+          "ballot_id": "V19",
+          "group_id": "G19",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V20",
+          "group_id": "G20",
+          "kind": "conditional_scope",
+          "matched": true,
+          "reasons": [
+            "all required roles present in one package",
+            "exclusive-plan rule satisfied",
+            "every line within written per-line caps",
+            "package total within cap 1200",
+            "boundary match (roles/caps/conditions)"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "P-CAM",
+      "revision": "rev-1",
+      "title": "监控补强单包",
+      "count": 1,
+      "ballot_ids": [
+        "V17"
+      ],
+      "threshold": 11,
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: [] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 900 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ],
+      "prerequisites_ok": true,
+      "passes": false,
+      "trace": [
+        {
+          "ballot_id": "V01",
+          "group_id": "G01",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V02",
+          "group_id": "G02",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V03",
+          "group_id": "G03",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V04",
+          "group_id": "G04",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V05",
+          "group_id": "G05",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V06",
+          "group_id": "G06",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V07",
+          "group_id": "G07",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V08",
+          "group_id": "G08",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V09",
+          "group_id": "G09",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V10",
+          "group_id": "G10",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V11",
+          "group_id": "G11",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V12",
+          "group_id": "G12",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V13",
+          "group_id": "G13",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V14",
+          "group_id": "G14",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V15",
+          "group_id": "G15",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V16",
+          "group_id": "G16",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-PAV' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V17",
+          "group_id": "G17",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-CAM@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V18",
+          "group_id": "G18",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-GRN' != candidate 'P-CAM'"
+          ]
+        },
+        {
+          "ballot_id": "V19",
+          "group_id": "G19",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V20",
+          "group_id": "G20",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'paving' but package lacks it (atomic combo)"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "P-GRN",
+      "revision": "rev-1",
+      "title": "绿化补植单包",
+      "count": 1,
+      "ballot_ids": [
+        "V18"
+      ],
+      "threshold": 11,
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: [] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 700 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ],
+      "prerequisites_ok": true,
+      "passes": false,
+      "trace": [
+        {
+          "ballot_id": "V01",
+          "group_id": "G01",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V02",
+          "group_id": "G02",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V03",
+          "group_id": "G03",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V04",
+          "group_id": "G04",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V05",
+          "group_id": "G05",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V06",
+          "group_id": "G06",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V07",
+          "group_id": "G07",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-LNW' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V08",
+          "group_id": "G08",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V09",
+          "group_id": "G09",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V10",
+          "group_id": "G10",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V11",
+          "group_id": "G11",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V12",
+          "group_id": "G12",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V13",
+          "group_id": "G13",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V14",
+          "group_id": "G14",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V15",
+          "group_id": "G15",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-R' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V16",
+          "group_id": "G16",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-PAV' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V17",
+          "group_id": "G17",
+          "kind": "direct_package",
+          "matched": false,
+          "reasons": [
+            "direct pin proposal 'P-CAM' != candidate 'P-GRN'"
+          ]
+        },
+        {
+          "ballot_id": "V18",
+          "group_id": "G18",
+          "kind": "direct_package",
+          "matched": true,
+          "reasons": [
+            "exact direct signature for P-GRN@rev-1"
+          ]
+        },
+        {
+          "ballot_id": "V19",
+          "group_id": "G19",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'drainage' but package lacks it (atomic combo)"
+          ]
+        },
+        {
+          "ballot_id": "V20",
+          "group_id": "G20",
+          "kind": "conditional_scope",
+          "matched": false,
+          "reasons": [
+            "boundary requires role 'paving' but package lacks it (atomic combo)"
+          ]
+        }
+      ]
+    }
+  ],
+  "authorizations": [
+    {
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "round_id": "LH-2026-Q4",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "revision": "rev-1",
+      "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "status": "authorized",
+      "consent_basis": {
+        "rule": "atomic whole-package strict majority; no cross-ballot item stitching",
+        "valid_ballot_count": 20,
+        "majority_threshold": 11,
+        "support_count": 11,
+        "support_ballot_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ],
+        "pivotal_ballot_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07",
+          "V08",
+          "V09",
+          "V10",
+          "V11"
+        ]
+      },
+      "approved_lines": [
+        {
+          "item_code": "DRN",
+          "role": "drainage",
+          "detail_id": "DRN-L",
+          "detail_name": "排水左线方案（左幅沟槽改造）",
+          "approved_quota": 4200,
+          "unit": "米",
+          "condition_tags": [
+            "PUB-DRN-SPEC-A"
+          ]
+        },
+        {
+          "item_code": "NLT",
+          "role": "night_light",
+          "detail_id": "NLT-STD",
+          "detail_name": "LED 夜灯 30 盏（同批排水配套）",
+          "approved_quota": 1500,
+          "unit": "盏",
+          "condition_tags": []
+        },
+        {
+          "item_code": "WAL",
+          "role": "wall_repair",
+          "detail_id": "WAL-STD",
+          "detail_name": "沿街围墙修缮 50 米",
+          "approved_quota": 1800,
+          "unit": "米",
+          "condition_tags": []
+        }
+      ],
+      "approved_total": 7500,
+      "round_budget_cap": 10000,
+      "cap_headroom_not_assigned": 2500,
+      "budget_discipline": "approved quota is allocated per item line; the round cap headroom and any unspent line balance stay tied to their line and are NOT a reassignable change pot",
+      "prerequisite_checks": [
+        {
+          "code": "PRE-1",
+          "ok": "true",
+          "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+        },
+        {
+          "code": "PRE-2",
+          "ok": "true",
+          "detail": "night light may only be applied together with one same-batch drainage line"
+        },
+        {
+          "code": "PRE-4-CAP",
+          "ok": "true",
+          "detail": "package total 7500 <= round budget cap 10000"
+        },
+        {
+          "code": "PRE-4-LINES",
+          "ok": "true",
+          "detail": "every approved line carries an explicit positive quota; bad=[]"
+        }
+      ]
+    }
+  ],
+  "authorized_proposal_keys": [
+    "P-LNW@rev-1"
+  ]
+}

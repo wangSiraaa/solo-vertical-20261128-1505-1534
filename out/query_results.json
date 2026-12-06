@@ -1,0 +1,338 @@
+{
+  "by_proposal_P-LNW": {
+    "query": {
+      "by": "proposal_no",
+      "value": "P-LNW"
+    },
+    "authorizations": [
+      {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "round_id": "LH-2026-Q4",
+        "proposal_id": "P-LNW",
+        "proposal_no": "P-LNW",
+        "revision": "rev-1",
+        "title": "左排水 + 夜灯 + 围墙修缮 成套包（封票前公布整包）",
+        "issued_at": "2026-12-04T15:36:58+00:00",
+        "status": "authorized",
+        "consent_basis": {
+          "rule": "atomic whole-package strict majority; no cross-ballot item stitching",
+          "valid_ballot_count": 20,
+          "majority_threshold": 11,
+          "support_count": 11,
+          "support_ballot_ids": [
+            "V01",
+            "V02",
+            "V03",
+            "V04",
+            "V05",
+            "V06",
+            "V07",
+            "V08",
+            "V09",
+            "V10",
+            "V11"
+          ],
+          "pivotal_ballot_ids": [
+            "V01",
+            "V02",
+            "V03",
+            "V04",
+            "V05",
+            "V06",
+            "V07",
+            "V08",
+            "V09",
+            "V10",
+            "V11"
+          ]
+        },
+        "approved_lines": [
+          {
+            "item_code": "DRN",
+            "role": "drainage",
+            "detail_id": "DRN-L",
+            "detail_name": "排水左线方案（左幅沟槽改造）",
+            "approved_quota": 4200,
+            "unit": "米",
+            "condition_tags": [
+              "PUB-DRN-SPEC-A"
+            ]
+          },
+          {
+            "item_code": "NLT",
+            "role": "night_light",
+            "detail_id": "NLT-STD",
+            "detail_name": "LED 夜灯 30 盏（同批排水配套）",
+            "approved_quota": 1500,
+            "unit": "盏",
+            "condition_tags": []
+          },
+          {
+            "item_code": "WAL",
+            "role": "wall_repair",
+            "detail_id": "WAL-STD",
+            "detail_name": "沿街围墙修缮 50 米",
+            "approved_quota": 1800,
+            "unit": "米",
+            "condition_tags": []
+          }
+        ],
+        "approved_total": 7500,
+        "round_budget_cap": 10000,
+        "cap_headroom_not_assigned": 2500,
+        "budget_discipline": "approved quota is allocated per item line; the round cap headroom and any unspent line balance stay tied to their line and are NOT a reassignable change pot",
+        "prerequisite_checks": [
+          {
+            "code": "PRE-1",
+            "ok": "true",
+            "detail": "drainage plans in package: ['DRN-L'] (left/right alternatives are mutually exclusive, at most one)"
+          },
+          {
+            "code": "PRE-2",
+            "ok": "true",
+            "detail": "night light may only be applied together with one same-batch drainage line"
+          },
+          {
+            "code": "PRE-4-CAP",
+            "ok": "true",
+            "detail": "package total 7500 <= round budget cap 10000"
+          },
+          {
+            "code": "PRE-4-LINES",
+            "ok": "true",
+            "detail": "every approved line carries an explicit positive quota; bad=[]"
+          }
+        ]
+      }
+    ],
+    "vouchers": [
+      {
+        "voucher_no": "RCPT-2026-0001",
+        "receipt_no": "RCPT-2026-0001",
+        "request_id": "PR-001",
+        "proposal_id": "P-LNW",
+        "proposal_no": "P-LNW",
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "payee_no": "PAYEE-001",
+        "payee_name": "城东排水工程队",
+        "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+        "work_record_id": "WR-DRN-L-01",
+        "item_code": "DRN",
+        "detail_id": "DRN-L",
+        "workload": {
+          "received_qty": 140,
+          "unit": "米",
+          "unit_price": 30,
+          "amount": 4200
+        },
+        "acceptance": {
+          "acceptance_id": "ACC-DRN-L-01",
+          "status": "accepted",
+          "accepted_at": "2026-11-30T10:30:00+08:00",
+          "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+        },
+        "amount": 4200,
+        "unit": "LH-2026-Q4",
+        "currency": "CU",
+        "currency_label": "虚构记账单位",
+        "budget_consumption": {
+          "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+          "proposal_id": "P-LNW",
+          "item_code": "DRN",
+          "detail_id": "DRN-L",
+          "approved_quota": 4200,
+          "consumed_before": 0,
+          "consumed": 4200,
+          "remaining_after": 0
+        },
+        "issued_at": "2026-12-04T15:36:58+00:00",
+        "cabinet_no": "PAY-CAB-2184",
+        "voucher_hash": "0b0154b114e7c8bb2832999cfa2397327d6b0b25cb1854caeb2ff5ccab4516a9",
+        "verify_code": "2afd6515d7aa886798f1"
+      },
+      {
+        "voucher_no": "RCPT-2026-0002",
+        "receipt_no": "RCPT-2026-0002",
+        "request_id": "PR-002",
+        "proposal_id": "P-LNW",
+        "proposal_no": "P-LNW",
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "payee_no": "PAYEE-002",
+        "payee_name": "老街围墙修缮班",
+        "payee_account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+        "work_record_id": "WR-WAL-01",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "workload": {
+          "received_qty": 50,
+          "unit": "米",
+          "unit_price": 36,
+          "amount": 1800
+        },
+        "acceptance": {
+          "acceptance_id": "ACC-WAL-01",
+          "status": "accepted",
+          "accepted_at": "2026-12-01T11:00:00+08:00",
+          "acceptance_deadline": "2026-12-12T23:59:59+08:00"
+        },
+        "amount": 1800,
+        "unit": "LH-2026-Q4",
+        "currency": "CU",
+        "currency_label": "虚构记账单位",
+        "budget_consumption": {
+          "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+          "proposal_id": "P-LNW",
+          "item_code": "WAL",
+          "detail_id": "WAL-STD",
+          "approved_quota": 1800,
+          "consumed_before": 0,
+          "consumed": 1800,
+          "remaining_after": 0
+        },
+        "issued_at": "2026-12-04T15:36:58+00:00",
+        "cabinet_no": "PAY-CAB-2184",
+        "voucher_hash": "2c9e0c6a6991d8beadc0dd83e78b0db31b634e7bbaf7d66e40445883873e6eb9",
+        "verify_code": "edb7f7bcec7a0b864060"
+      }
+    ],
+    "consumptions": [
+      {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "DRN",
+        "detail_id": "DRN-L",
+        "approved_quota": 4200,
+        "consumed_before": 0,
+        "consumed": 4200,
+        "remaining_after": 0
+      },
+      {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "approved_quota": 1800,
+        "consumed_before": 0,
+        "consumed": 1800,
+        "remaining_after": 0
+      }
+    ],
+    "total_paid": 6000,
+    "chain_head": "6910703f16e225e58bab8ed4f96a539bd4bc76b789108b672bdf0b49475132de"
+  },
+  "by_receipt_RCPT-2026-0001": {
+    "query": {
+      "by": "receipt_no",
+      "value": "RCPT-2026-0001"
+    },
+    "found": true,
+    "voucher": {
+      "voucher_no": "RCPT-2026-0001",
+      "receipt_no": "RCPT-2026-0001",
+      "request_id": "PR-001",
+      "proposal_id": "P-LNW",
+      "proposal_no": "P-LNW",
+      "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+      "payee_no": "PAYEE-001",
+      "payee_name": "城东排水工程队",
+      "payee_account_hint": "合成链付款柜账户 FIC-2184-0001（虚构）",
+      "work_record_id": "WR-DRN-L-01",
+      "item_code": "DRN",
+      "detail_id": "DRN-L",
+      "workload": {
+        "received_qty": 140,
+        "unit": "米",
+        "unit_price": 30,
+        "amount": 4200
+      },
+      "acceptance": {
+        "acceptance_id": "ACC-DRN-L-01",
+        "status": "accepted",
+        "accepted_at": "2026-11-30T10:30:00+08:00",
+        "acceptance_deadline": "2026-12-10T23:59:59+08:00"
+      },
+      "amount": 4200,
+      "unit": "LH-2026-Q4",
+      "currency": "CU",
+      "currency_label": "虚构记账单位",
+      "budget_consumption": {
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "proposal_id": "P-LNW",
+        "item_code": "DRN",
+        "detail_id": "DRN-L",
+        "approved_quota": 4200,
+        "consumed_before": 0,
+        "consumed": 4200,
+        "remaining_after": 0
+      },
+      "issued_at": "2026-12-04T15:36:58+00:00",
+      "cabinet_no": "PAY-CAB-2184",
+      "voucher_hash": "0b0154b114e7c8bb2832999cfa2397327d6b0b25cb1854caeb2ff5ccab4516a9",
+      "verify_code": "2afd6515d7aa886798f1"
+    },
+    "seal_verification": {
+      "ok": true,
+      "problems": []
+    }
+  },
+  "by_payee_PAYEE-002": {
+    "query": {
+      "by": "payee_no",
+      "value": "PAYEE-002"
+    },
+    "vouchers": [
+      {
+        "voucher_no": "RCPT-2026-0002",
+        "receipt_no": "RCPT-2026-0002",
+        "request_id": "PR-002",
+        "proposal_id": "P-LNW",
+        "proposal_no": "P-LNW",
+        "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+        "payee_no": "PAYEE-002",
+        "payee_name": "老街围墙修缮班",
+        "payee_account_hint": "合成链付款柜账户 FIC-2184-0002（虚构）",
+        "work_record_id": "WR-WAL-01",
+        "item_code": "WAL",
+        "detail_id": "WAL-STD",
+        "workload": {
+          "received_qty": 50,
+          "unit": "米",
+          "unit_price": 36,
+          "amount": 1800
+        },
+        "acceptance": {
+          "acceptance_id": "ACC-WAL-01",
+          "status": "accepted",
+          "accepted_at": "2026-12-01T11:00:00+08:00",
+          "acceptance_deadline": "2026-12-12T23:59:59+08:00"
+        },
+        "amount": 1800,
+        "unit": "LH-2026-Q4",
+        "currency": "CU",
+        "currency_label": "虚构记账单位",
+        "budget_consumption": {
+          "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-1",
+          "proposal_id": "P-LNW",
+          "item_code": "WAL",
+          "detail_id": "WAL-STD",
+          "approved_quota": 1800,
+          "consumed_before": 0,
+          "consumed": 1800,
+          "remaining_after": 0
+        },
+        "issued_at": "2026-12-04T15:36:58+00:00",
+        "cabinet_no": "PAY-CAB-2184",
+        "voucher_hash": "2c9e0c6a6991d8beadc0dd83e78b0db31b634e7bbaf7d66e40445883873e6eb9",
+        "verify_code": "edb7f7bcec7a0b864060"
+      }
+    ],
+    "total_paid": 1800
+  },
+  "missing_receipt": {
+    "query": {
+      "by": "receipt_no",
+      "value": "RCPT-NOPE-9999"
+    },
+    "found": false
+  }
+}

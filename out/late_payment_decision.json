@@ -1,0 +1,32 @@
+{
+  "request_id": "PR-ALT-01",
+  "decision": "PAYABLE",
+  "reason_codes": [],
+  "reasons": [],
+  "checks": {
+    "authorization_id": "AUTH-LH-2026-Q4-P-LNW@rev-2-AMEND",
+    "proposal": "P-LNW@rev-2",
+    "payee_match": true,
+    "acceptance": {
+      "ok": true,
+      "detail": [
+        "accepted 2026-12-03T11:00:00+08:00 within deadline 2026-12-10T23:59:59+08:00"
+      ]
+    },
+    "workload": {
+      "received_qty": 135,
+      "unit": "米",
+      "unit_price": 30,
+      "amount": 4050,
+      "problems": []
+    },
+    "budget_line": {
+      "item_code": "DRN",
+      "detail_id": "DRN-ALT",
+      "approved_quota": 4050,
+      "consumed_before": 0,
+      "remaining": 4050
+    }
+  },
+  "payable_amount": 4050
+}
