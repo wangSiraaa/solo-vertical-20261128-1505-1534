@@ -1,0 +1,3182 @@
+{
+  "title": "组网课堂退出登记簿：全场景运行报告",
+  "narrative_dates": {
+    "day1": "2026-12-02",
+    "day2": "2026-12-03",
+    "night1": "2026-12-02T22:00:00+08:00",
+    "night2": "2026-12-03T22:00:00+08:00",
+    "fault_at": "2026-12-02T15:10:00+08:00"
+  },
+  "queue_scenarios": {
+    "baseline_quota5": {
+      "chain": [
+        {
+          "event_id": "CHAIN-W-A-001",
+          "coord": [
+            1,
+            100,
+            0
+          ],
+          "coord_label": "B1/H100/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "weight": 2
+          }
+        },
+        {
+          "event_id": "CHAIN-X-A-001",
+          "coord": [
+            1,
+            101,
+            0
+          ],
+          "coord_label": "B1/H101/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "units": 2
+          }
+        },
+        {
+          "event_id": "CHAIN-W-B-001",
+          "coord": [
+            1,
+            102,
+            0
+          ],
+          "coord_label": "B1/H102/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "weight": 3
+          }
+        },
+        {
+          "event_id": "CHAIN-X-B-001",
+          "coord": [
+            1,
+            103,
+            0
+          ],
+          "coord_label": "B1/H103/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "units": 3
+          }
+        },
+        {
+          "event_id": "CHAIN-Q-D1-INIT",
+          "coord": [
+            1,
+            104,
+            0
+          ],
+          "coord_label": "B1/H104/T0",
+          "kind": "quota_set",
+          "payload": {
+            "date": "2026-12-02",
+            "quota": 5
+          }
+        }
+      ],
+      "plan": {
+        "start_date": "2026-12-02",
+        "default_quota": 5,
+        "queue_order": [
+          {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_coord": "B1/H101/T0",
+            "requested_units": 2
+          },
+          {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_coord": "B1/H103/T0",
+            "requested_units": 3
+          }
+        ],
+        "cases": {
+          "EXIT-A": {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "requested_units": 2,
+            "locked_weight": 2,
+            "chain_coord": "B1/H101/T0",
+            "status": "open",
+            "remaining": 0,
+            "last_effective_day": "2026-12-02",
+            "fully_effective": true,
+            "allocations": [
+              {
+                "case_id": "EXIT-A",
+                "validator_id": "A",
+                "node_id": "AST-A001",
+                "chain_coord": "B1/H101/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 1,
+                "remaining_before": 2,
+                "remaining_after": 0
+              }
+            ]
+          },
+          "EXIT-B": {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "requested_units": 3,
+            "locked_weight": 3,
+            "chain_coord": "B1/H103/T0",
+            "status": "open",
+            "remaining": 0,
+            "last_effective_day": "2026-12-02",
+            "fully_effective": true,
+            "allocations": [
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-02",
+                "units": 3,
+                "sequence": 2,
+                "remaining_before": 3,
+                "remaining_after": 0
+              }
+            ]
+          }
+        },
+        "days": [
+          {
+            "day": "2026-12-02",
+            "quota_total": 5,
+            "quota_used": 5,
+            "quota_remaining": 0,
+            "queue_head_case_id": null,
+            "allocations": [
+              {
+                "case_id": "EXIT-A",
+                "validator_id": "A",
+                "node_id": "AST-A001",
+                "chain_coord": "B1/H101/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 1,
+                "remaining_before": 2,
+                "remaining_after": 0
+              },
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-02",
+                "units": 3,
+                "sequence": 2,
+                "remaining_before": 3,
+                "remaining_after": 0
+              }
+            ],
+            "end_effective_weights": {
+              "A": 0,
+              "B": 0
+            },
+            "notes": []
+          }
+        ],
+        "detail_rows": [
+          {
+            "effective_day": "2026-12-02",
+            "sequence": 1,
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_order": "B1/H101/T0",
+            "allocated_units": 2,
+            "remaining_after": 0,
+            "day_end_effective_weight": 0
+          },
+          {
+            "effective_day": "2026-12-02",
+            "sequence": 2,
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_order": "B1/H103/T0",
+            "allocated_units": 3,
+            "remaining_after": 0,
+            "day_end_effective_weight": 0
+          }
+        ]
+      },
+      "conclusion": "首日配额5恰好依次分配甲2、乙3；乙在2026-12-02当日最后一份生效，当晚可拆。"
+    },
+    "chain_adjusted_quota4": {
+      "chain": [
+        {
+          "event_id": "CHAIN-W-A-001",
+          "coord": [
+            1,
+            100,
+            0
+          ],
+          "coord_label": "B1/H100/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "weight": 2
+          }
+        },
+        {
+          "event_id": "CHAIN-X-A-001",
+          "coord": [
+            1,
+            101,
+            0
+          ],
+          "coord_label": "B1/H101/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "units": 2
+          }
+        },
+        {
+          "event_id": "CHAIN-W-B-001",
+          "coord": [
+            1,
+            102,
+            0
+          ],
+          "coord_label": "B1/H102/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "weight": 3
+          }
+        },
+        {
+          "event_id": "CHAIN-X-B-001",
+          "coord": [
+            1,
+            103,
+            0
+          ],
+          "coord_label": "B1/H103/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "units": 3
+          }
+        },
+        {
+          "event_id": "CHAIN-Q-D1-INIT",
+          "coord": [
+            1,
+            104,
+            0
+          ],
+          "coord_label": "B1/H104/T0",
+          "kind": "quota_set",
+          "payload": {
+            "date": "2026-12-02",
+            "quota": 5
+          }
+        },
+        {
+          "event_id": "CHAIN-Q-D1-CHANGE",
+          "coord": [
+            1,
+            105,
+            1
+          ],
+          "coord_label": "B1/H105/T1",
+          "kind": "quota_changed",
+          "payload": {
+            "date": "2026-12-02",
+            "quota": 4,
+            "reason": "本地确认链确认第一天独立配额由5改为4"
+          }
+        }
+      ],
+      "plan": {
+        "start_date": "2026-12-02",
+        "default_quota": 5,
+        "queue_order": [
+          {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_coord": "B1/H101/T0",
+            "requested_units": 2
+          },
+          {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_coord": "B1/H103/T0",
+            "requested_units": 3
+          }
+        ],
+        "cases": {
+          "EXIT-A": {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "requested_units": 2,
+            "locked_weight": 2,
+            "chain_coord": "B1/H101/T0",
+            "status": "open",
+            "remaining": 0,
+            "last_effective_day": "2026-12-02",
+            "fully_effective": true,
+            "allocations": [
+              {
+                "case_id": "EXIT-A",
+                "validator_id": "A",
+                "node_id": "AST-A001",
+                "chain_coord": "B1/H101/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 1,
+                "remaining_before": 2,
+                "remaining_after": 0
+              }
+            ]
+          },
+          "EXIT-B": {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "requested_units": 3,
+            "locked_weight": 3,
+            "chain_coord": "B1/H103/T0",
+            "status": "open",
+            "remaining": 0,
+            "last_effective_day": "2026-12-03",
+            "fully_effective": true,
+            "allocations": [
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 2,
+                "remaining_before": 3,
+                "remaining_after": 1
+              },
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-03",
+                "units": 1,
+                "sequence": 3,
+                "remaining_before": 1,
+                "remaining_after": 0
+              }
+            ]
+          }
+        },
+        "days": [
+          {
+            "day": "2026-12-02",
+            "quota_total": 4,
+            "quota_used": 4,
+            "quota_remaining": 0,
+            "queue_head_case_id": "EXIT-B",
+            "allocations": [
+              {
+                "case_id": "EXIT-A",
+                "validator_id": "A",
+                "node_id": "AST-A001",
+                "chain_coord": "B1/H101/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 1,
+                "remaining_before": 2,
+                "remaining_after": 0
+              },
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 2,
+                "remaining_before": 3,
+                "remaining_after": 1
+              }
+            ],
+            "end_effective_weights": {
+              "A": 0,
+              "B": 1
+            },
+            "notes": [
+              "EXIT-B (B) is partially allocated 2/3; remainder stays at queue head"
+            ]
+          },
+          {
+            "day": "2026-12-03",
+            "quota_total": 5,
+            "quota_used": 1,
+            "quota_remaining": 4,
+            "queue_head_case_id": null,
+            "allocations": [
+              {
+                "case_id": "EXIT-B",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B1/H103/T0",
+                "day": "2026-12-03",
+                "units": 1,
+                "sequence": 3,
+                "remaining_before": 1,
+                "remaining_after": 0
+              }
+            ],
+            "end_effective_weights": {
+              "A": 0,
+              "B": 0
+            },
+            "notes": []
+          }
+        ],
+        "detail_rows": [
+          {
+            "effective_day": "2026-12-02",
+            "sequence": 1,
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_order": "B1/H101/T0",
+            "allocated_units": 2,
+            "remaining_after": 0,
+            "day_end_effective_weight": 0
+          },
+          {
+            "effective_day": "2026-12-02",
+            "sequence": 2,
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_order": "B1/H103/T0",
+            "allocated_units": 2,
+            "remaining_after": 1,
+            "day_end_effective_weight": 1
+          },
+          {
+            "effective_day": "2026-12-03",
+            "sequence": 3,
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_order": "B1/H103/T0",
+            "allocated_units": 1,
+            "remaining_after": 0,
+            "day_end_effective_weight": 0
+          }
+        ]
+      },
+      "conclusion": "确认链把首日配额改为4后，甲先占2，乙仅分到2；乙余1保留队首并在次日生效，首晚不可拆。"
+    },
+    "weight_replay": {
+      "chain": [
+        {
+          "event_id": "HIST-W-A",
+          "coord": [
+            7,
+            300,
+            0
+          ],
+          "coord_label": "B7/H300/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "weight": 2
+          }
+        },
+        {
+          "event_id": "HIST-X-A",
+          "coord": [
+            7,
+            301,
+            0
+          ],
+          "coord_label": "B7/H301/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-HA",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "units": 2
+          }
+        },
+        {
+          "event_id": "HIST-W-B-BETWEEN",
+          "coord": [
+            7,
+            302,
+            0
+          ],
+          "coord_label": "B7/H302/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "weight": 3
+          }
+        },
+        {
+          "event_id": "HIST-X-B",
+          "coord": [
+            7,
+            303,
+            0
+          ],
+          "coord_label": "B7/H303/T0",
+          "kind": "exit_submitted",
+          "payload": {
+            "case_id": "EXIT-HB",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "units": 3
+          }
+        },
+        {
+          "event_id": "HIST-Q1",
+          "coord": [
+            7,
+            304,
+            0
+          ],
+          "coord_label": "B7/H304/T0",
+          "kind": "quota_set",
+          "payload": {
+            "date": "2026-12-02",
+            "quota": 5
+          }
+        },
+        {
+          "event_id": "HIST-W-B-FINAL",
+          "coord": [
+            7,
+            305,
+            0
+          ],
+          "coord_label": "B7/H305/T0",
+          "kind": "weight_registered",
+          "payload": {
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "weight": 9
+          }
+        }
+      ],
+      "plan_summary": {
+        "start_date": "2026-12-02",
+        "default_quota": 5,
+        "queue_order": [
+          {
+            "case_id": "EXIT-HA",
+            "validator_id": "A",
+            "chain_coord": "B7/H301/T0",
+            "units": 2
+          },
+          {
+            "case_id": "EXIT-HB",
+            "validator_id": "B",
+            "chain_coord": "B7/H303/T0",
+            "units": 3
+          }
+        ],
+        "days": [
+          {
+            "day": "2026-12-02",
+            "quota_total": 5,
+            "quota_used": 5,
+            "quota_remaining": 0,
+            "queue_head_case_id": null,
+            "allocations": [
+              {
+                "case_id": "EXIT-HA",
+                "validator_id": "A",
+                "node_id": "AST-A001",
+                "chain_coord": "B7/H301/T0",
+                "day": "2026-12-02",
+                "units": 2,
+                "sequence": 1,
+                "remaining_before": 2,
+                "remaining_after": 0
+              },
+              {
+                "case_id": "EXIT-HB",
+                "validator_id": "B",
+                "node_id": "AST-B002",
+                "chain_coord": "B7/H303/T0",
+                "day": "2026-12-02",
+                "units": 3,
+                "sequence": 2,
+                "remaining_before": 3,
+                "remaining_after": 0
+              }
+            ],
+            "end_effective_weights": {
+              "A": 0,
+              "B": 0
+            },
+            "notes": []
+          }
+        ]
+      },
+      "checks": {
+        "b_weight_at_acceptance": 3,
+        "b_locked_exit_units": 3,
+        "b_day1_end_effective_weight": 0,
+        "later_final_registered_weight": 9,
+        "naive_final_snapshot_would_show": 6,
+        "rule": "夹在两笔申请之间的权重登记按链序重放；受理后锁定3，后续最终权重9不得套回历史日。"
+      }
+    }
+  },
+  "basic_success": {
+    "protected": {
+      "ok": true,
+      "strategy": "protected",
+      "conclusion": "配额5且 H 为真实健康热备时，乙机链上已全退，两种路径均在第一晚办妥乙机拆机。",
+      "plan": {
+        "night": "2026-12-02T22:00:00+08:00",
+        "candidate_ids": [
+          "AST-B002"
+        ],
+        "selected_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "prices": {
+          "AST-B002": 88
+        },
+        "mandatory_ids": [
+          "AST-B002"
+        ],
+        "tie_break": "max total recycling price; equal total -> lexicographically smallest sorted asset-no list; pickup list sorts equal prices by asset no",
+        "recycling_order": [
+          {
+            "order": 1,
+            "node_id": "AST-B002",
+            "asset_no": "AST-B002",
+            "card_no": "CARD-B002",
+            "recycling_price": 88
+          }
+        ],
+        "constraint_report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001",
+                "AST-H003"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": []
+        }
+      },
+      "reservation": {
+        "reservation_id": "RES-B-OK-PROTECTED",
+        "batch_id": "B-OK-PROTECTED",
+        "strategy": "protected",
+        "locked_node_ids": [
+          "AST-B002",
+          "AST-H003"
+        ],
+        "reason": "本批候拆乙机及唯一需要留架的健康热备 H 短期保护",
+        "created_at": "2026-12-02T21:00:00+08:00",
+        "base_version": 1,
+        "status": "committed",
+        "released_at": "2026-12-02T22:10:00+08:00"
+      },
+      "batch": {
+        "batch_id": "B-OK-PROTECTED",
+        "night": "2026-12-02T22:00:00+08:00",
+        "strategy": "protected",
+        "selected_node_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "retained_spares": {
+          "group:G-A": [],
+          "group:G1": [
+            "AST-H003"
+          ],
+          "group:G2": [
+            "AST-A001"
+          ],
+          "branch:BR-1": [
+            "AST-H003"
+          ],
+          "branch:BR-2": [
+            "AST-D005"
+          ],
+          "branch:BR-A": [
+            "AST-A001"
+          ]
+        },
+        "violations": [],
+        "version": 3,
+        "committed_at": "2026-12-02T22:10:00+08:00",
+        "price_by_node": {
+          "AST-B002": 88
+        }
+      },
+      "constraint_report": {
+        "feasible": true,
+        "checks": [
+          {
+            "scope_type": "service_group",
+            "scope_id": "G-A",
+            "scope_name": "甲机服务组",
+            "required": 0,
+            "remaining_healthy": [
+              "AST-A001"
+            ],
+            "margin": 1,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G1",
+            "scope_name": "组网课堂乙机组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G2",
+            "scope_name": "组网课堂第二共用组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-A001",
+              "AST-H003"
+            ],
+            "margin": 1,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-1",
+            "scope_name": "乙机与热备电源支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-2",
+            "scope_name": "既有故障所在支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-D005"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-A",
+            "scope_name": "甲机电源支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-A001"
+            ],
+            "margin": 0,
+            "ok": true
+          }
+        ],
+        "retained_spares": {
+          "group:G-A": [],
+          "group:G1": [
+            "AST-H003"
+          ],
+          "group:G2": [
+            "AST-A001"
+          ],
+          "branch:BR-1": [
+            "AST-H003"
+          ],
+          "branch:BR-2": [
+            "AST-D005"
+          ],
+          "branch:BR-A": [
+            "AST-A001"
+          ]
+        },
+        "violations": []
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "candidate_plan",
+          "at": "2026-12-02T21:00:00+08:00",
+          "version": 1,
+          "selected": [
+            "AST-B002"
+          ],
+          "total_price": 88,
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          }
+        },
+        {
+          "seq": 2,
+          "stage": "protection_reserved",
+          "at": "2026-12-02T21:00:00+08:00",
+          "reservation_id": "RES-B-OK-PROTECTED",
+          "locked_node_ids": [
+            "AST-B002",
+            "AST-H003"
+          ],
+          "base_version": 1
+        },
+        {
+          "seq": 3,
+          "stage": "removal_committed",
+          "at": "2026-12-02T22:10:00+08:00",
+          "batch_id": "B-OK-PROTECTED",
+          "state_version": 3,
+          "selected": [
+            "AST-B002"
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          }
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-A001",
+          "node_id": "AST-A001",
+          "asset_no": "AST-A001",
+          "name": "验证机甲",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-A",
+          "group_ids": [
+            "G-A",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙",
+          "state": "removed",
+          "duty_status": "REMOVED",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "可作本组热备的健康机 H（同时列入 G1/G2）",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-D005",
+          "node_id": "AST-D005",
+          "asset_no": "AST-D005",
+          "name": "支路常驻健康节点丁",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-2",
+          "group_ids": []
+        },
+        {
+          "card_no": "CARD-F006",
+          "node_id": "AST-F006",
+          "asset_no": "AST-F006",
+          "name": "既有故障节点戊",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-EXISTING-F006",
+            "node_id": "AST-F006",
+            "reported_at": "2026-12-01T09:20:00+08:00",
+            "reason": "既有电源支路告警，硬件故障未恢复",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-2",
+          "group_ids": []
+        }
+      ]
+    },
+    "late_confirm": {
+      "ok": true,
+      "strategy": "late",
+      "conclusion": "配额5且 H 为真实健康热备时，乙机链上已全退，两种路径均在第一晚办妥乙机拆机。",
+      "plan": {
+        "night": "2026-12-02T22:00:00+08:00",
+        "candidate_ids": [
+          "AST-B002"
+        ],
+        "selected_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "prices": {
+          "AST-B002": 88
+        },
+        "mandatory_ids": [
+          "AST-B002"
+        ],
+        "tie_break": "max total recycling price; equal total -> lexicographically smallest sorted asset-no list; pickup list sorts equal prices by asset no",
+        "recycling_order": [
+          {
+            "order": 1,
+            "node_id": "AST-B002",
+            "asset_no": "AST-B002",
+            "card_no": "CARD-B002",
+            "recycling_price": 88
+          }
+        ],
+        "constraint_report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001",
+                "AST-H003"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": []
+        }
+      },
+      "reservation": null,
+      "batch": {
+        "batch_id": "B-OK-LATE",
+        "night": "2026-12-02T22:00:00+08:00",
+        "strategy": "late-confirm",
+        "selected_node_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "retained_spares": {
+          "group:G-A": [],
+          "group:G1": [
+            "AST-H003"
+          ],
+          "group:G2": [
+            "AST-A001"
+          ],
+          "branch:BR-1": [
+            "AST-H003"
+          ],
+          "branch:BR-2": [
+            "AST-D005"
+          ],
+          "branch:BR-A": [
+            "AST-A001"
+          ]
+        },
+        "violations": [],
+        "version": 2,
+        "committed_at": "2026-12-02T22:10:00+08:00",
+        "price_by_node": {
+          "AST-B002": 88
+        }
+      },
+      "constraint_report": {
+        "feasible": true,
+        "checks": [
+          {
+            "scope_type": "service_group",
+            "scope_id": "G-A",
+            "scope_name": "甲机服务组",
+            "required": 0,
+            "remaining_healthy": [
+              "AST-A001"
+            ],
+            "margin": 1,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G1",
+            "scope_name": "组网课堂乙机组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G2",
+            "scope_name": "组网课堂第二共用组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-A001",
+              "AST-H003"
+            ],
+            "margin": 1,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-1",
+            "scope_name": "乙机与热备电源支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-2",
+            "scope_name": "既有故障所在支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-D005"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-A",
+            "scope_name": "甲机电源支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-A001"
+            ],
+            "margin": 0,
+            "ok": true
+          }
+        ],
+        "retained_spares": {
+          "group:G-A": [],
+          "group:G1": [
+            "AST-H003"
+          ],
+          "group:G2": [
+            "AST-A001"
+          ],
+          "branch:BR-1": [
+            "AST-H003"
+          ],
+          "branch:BR-2": [
+            "AST-D005"
+          ],
+          "branch:BR-A": [
+            "AST-A001"
+          ]
+        },
+        "violations": []
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "candidate_list_without_protection",
+          "at": "2026-12-02T21:00:00+08:00",
+          "version": 1,
+          "selected": [
+            "AST-B002"
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "note": "形成候拆清单时不加锁；保留候选快照但不把未来状态当成已办登记"
+        },
+        {
+          "seq": 2,
+          "stage": "late_recheck_and_commit",
+          "at": "2026-12-02T22:10:00+08:00",
+          "recomputed_selected": [
+            "AST-B002"
+          ],
+          "state_version": 2,
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "same_registration": true
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-A001",
+          "node_id": "AST-A001",
+          "asset_no": "AST-A001",
+          "name": "验证机甲",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-A",
+          "group_ids": [
+            "G-A",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙",
+          "state": "removed",
+          "duty_status": "REMOVED",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "可作本组热备的健康机 H（同时列入 G1/G2）",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-D005",
+          "node_id": "AST-D005",
+          "asset_no": "AST-D005",
+          "name": "支路常驻健康节点丁",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-2",
+          "group_ids": []
+        },
+        {
+          "card_no": "CARD-F006",
+          "node_id": "AST-F006",
+          "asset_no": "AST-F006",
+          "name": "既有故障节点戊",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-EXISTING-F006",
+            "node_id": "AST-F006",
+            "reported_at": "2026-12-01T09:20:00+08:00",
+            "reason": "既有电源支路告警，硬件故障未恢复",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-2",
+          "group_ids": []
+        }
+      ]
+    }
+  },
+  "quota_four_first_night_blocked": {
+    "ok": false,
+    "strategy": "queue_gate",
+    "b_remaining_after_day1": 1,
+    "b_last_effective_day": "2026-12-03",
+    "complete_on_first_night": false,
+    "day1_queue_head": "EXIT-B",
+    "optimization_rejection": {
+      "ok": false,
+      "error": "mandatory batch node AST-B002 is ineligible: exit case EXIT-B not effective by 2026-12-02T22:00:00+08:00",
+      "constraint_report": null
+    },
+    "cards_after": [
+      {
+        "card_no": "CARD-B002",
+        "node_id": "AST-B002",
+        "asset_no": "AST-B002",
+        "name": "验证机乙",
+        "state": "installed",
+        "duty_status": "ON_DUTY_HEALTHY",
+        "active_fault": null,
+        "branch_id": "BR-1",
+        "group_ids": [
+          "G1"
+        ]
+      },
+      {
+        "card_no": "CARD-H003",
+        "node_id": "AST-H003",
+        "asset_no": "AST-H003",
+        "name": "可作本组热备的健康机 H（同时列入 G1/G2）",
+        "state": "installed",
+        "duty_status": "ON_DUTY_HEALTHY",
+        "active_fault": null,
+        "branch_id": "BR-1",
+        "group_ids": [
+          "G1",
+          "G2"
+        ]
+      }
+    ],
+    "conclusion": "首日配额改为4后乙尚有1份未轮到，最后生效日为次日；首晚链上未全退，拆机单不得办理。"
+  },
+  "afternoon_fault_returns_order": {
+    "protected": {
+      "ok": false,
+      "strategy": "protected",
+      "fault": {
+        "fault_id": "FLT-H-AFTERNOON",
+        "node_id": "AST-H003",
+        "reported_at": "2026-12-02T15:10:00+08:00",
+        "reason": "热备机 H 当天下午实报故障，健康余量归零",
+        "active": true,
+        "resolved_at": null
+      },
+      "pre_fault_plan": {
+        "night": "2026-12-02T22:00:00+08:00",
+        "candidate_ids": [
+          "AST-B002"
+        ],
+        "selected_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "prices": {
+          "AST-B002": 88
+        },
+        "mandatory_ids": [
+          "AST-B002"
+        ],
+        "tie_break": "max total recycling price; equal total -> lexicographically smallest sorted asset-no list; pickup list sorts equal prices by asset no",
+        "recycling_order": [
+          {
+            "order": 1,
+            "node_id": "AST-B002",
+            "asset_no": "AST-B002",
+            "card_no": "CARD-B002",
+            "recycling_price": 88
+          }
+        ],
+        "constraint_report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001",
+                "AST-H003"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": []
+        }
+      },
+      "reservation": {
+        "reservation_id": "RES-B-FAULT-PROTECTED",
+        "batch_id": "B-FAULT-PROTECTED",
+        "strategy": "protected",
+        "locked_node_ids": [
+          "AST-B002",
+          "AST-H003"
+        ],
+        "reason": "候拆乙与留架热备 H 的短期保护",
+        "created_at": "2026-12-02T14:00:00+08:00",
+        "base_version": 1,
+        "status": "canceled",
+        "released_at": "2026-12-02T22:05:00+08:00"
+      },
+      "outcome": {
+        "ok": false,
+        "error": "batch B-FAULT-PROTECTED rejected at commit: redundancy margins insufficient",
+        "constraint_report": {
+          "feasible": false,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": [
+            "服务组 G1(组网课堂乙机组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-1(乙机与热备电源支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        }
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "candidate_before_afternoon_fault",
+          "at": "2026-12-02T14:00:00+08:00",
+          "selected": [
+            "AST-B002"
+          ],
+          "retained": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          }
+        },
+        {
+          "seq": 2,
+          "stage": "protection_reserved_before_fault",
+          "at": "2026-12-02T14:00:00+08:00",
+          "locked": [
+            "AST-B002",
+            "AST-H003"
+          ]
+        },
+        {
+          "seq": 3,
+          "stage": "actual_fault_recomputed",
+          "at": "2026-12-02T15:10:00+08:00",
+          "fault_id": "FLT-H-AFTERNOON",
+          "record_version": 3,
+          "feasible": false,
+          "violations": [
+            "服务组 G1(组网课堂乙机组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-1(乙机与热备电源支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        },
+        {
+          "seq": 4,
+          "stage": "order_returned_and_protection_canceled",
+          "at": "2026-12-02T22:05:00+08:00",
+          "reason": "batch B-FAULT-PROTECTED rejected at commit: redundancy margins insufficient"
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "可作本组热备的健康机 H（同时列入 G1/G2）",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-H-AFTERNOON",
+            "node_id": "AST-H003",
+            "reported_at": "2026-12-02T15:10:00+08:00",
+            "reason": "热备机 H 当天下午实报故障，健康余量归零",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-F006",
+          "node_id": "AST-F006",
+          "asset_no": "AST-F006",
+          "name": "既有故障节点戊",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-EXISTING-F006",
+            "node_id": "AST-F006",
+            "reported_at": "2026-12-01T09:20:00+08:00",
+            "reason": "既有电源支路告警，硬件故障未恢复",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-2",
+          "group_ids": []
+        }
+      ],
+      "conclusion": "配额仍为5且乙已全退，但热备 H 下午实报故障；两路在实际故障后重算均退回乙机拆机单。"
+    },
+    "late_confirm": {
+      "ok": false,
+      "strategy": "late",
+      "fault": {
+        "fault_id": "FLT-H-AFTERNOON",
+        "node_id": "AST-H003",
+        "reported_at": "2026-12-02T15:10:00+08:00",
+        "reason": "热备机 H 当天下午实报故障，健康余量归零",
+        "active": true,
+        "resolved_at": null
+      },
+      "pre_fault_plan": {
+        "night": "2026-12-02T22:00:00+08:00",
+        "candidate_ids": [
+          "AST-B002"
+        ],
+        "selected_ids": [
+          "AST-B002"
+        ],
+        "total_price": 88,
+        "prices": {
+          "AST-B002": 88
+        },
+        "mandatory_ids": [
+          "AST-B002"
+        ],
+        "tie_break": "max total recycling price; equal total -> lexicographically smallest sorted asset-no list; pickup list sorts equal prices by asset no",
+        "recycling_order": [
+          {
+            "order": 1,
+            "node_id": "AST-B002",
+            "asset_no": "AST-B002",
+            "card_no": "CARD-B002",
+            "recycling_price": 88
+          }
+        ],
+        "constraint_report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001",
+                "AST-H003"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": []
+        }
+      },
+      "reservation": null,
+      "outcome": {
+        "ok": false,
+        "error": "no feasible recycling batch contains the mandatory removal request",
+        "constraint_report": {
+          "feasible": false,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "G-A",
+              "scope_name": "甲机服务组",
+              "required": 0,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 1,
+              "ok": true
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G1",
+              "scope_name": "组网课堂乙机组",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "service_group",
+              "scope_id": "G2",
+              "scope_name": "组网课堂第二共用组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-1",
+              "scope_name": "乙机与热备电源支路",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-2",
+              "scope_name": "既有故障所在支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-D005"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-A",
+              "scope_name": "甲机电源支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-A001"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:G-A": [],
+            "group:G1": [],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          },
+          "violations": [
+            "服务组 G1(组网课堂乙机组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-1(乙机与热备电源支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        }
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "candidate_before_afternoon_fault",
+          "at": "2026-12-02T14:00:00+08:00",
+          "selected": [
+            "AST-B002"
+          ],
+          "retained": {
+            "group:G-A": [],
+            "group:G1": [
+              "AST-H003"
+            ],
+            "group:G2": [
+              "AST-A001"
+            ],
+            "branch:BR-1": [
+              "AST-H003"
+            ],
+            "branch:BR-2": [
+              "AST-D005"
+            ],
+            "branch:BR-A": [
+              "AST-A001"
+            ]
+          }
+        },
+        {
+          "seq": 2,
+          "stage": "actual_fault_recomputed",
+          "at": "2026-12-02T15:10:00+08:00",
+          "fault_id": "FLT-H-AFTERNOON",
+          "record_version": 2,
+          "feasible": false,
+          "violations": [
+            "服务组 G1(组网课堂乙机组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-1(乙机与热备电源支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        },
+        {
+          "seq": 3,
+          "stage": "late_confirm_recomputed_and_returned",
+          "at": "2026-12-02T22:05:00+08:00",
+          "reason": "no feasible recycling batch contains the mandatory removal request"
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "可作本组热备的健康机 H（同时列入 G1/G2）",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-H-AFTERNOON",
+            "node_id": "AST-H003",
+            "reported_at": "2026-12-02T15:10:00+08:00",
+            "reason": "热备机 H 当天下午实报故障，健康余量归零",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-1",
+          "group_ids": [
+            "G1",
+            "G2"
+          ]
+        },
+        {
+          "card_no": "CARD-F006",
+          "node_id": "AST-F006",
+          "asset_no": "AST-F006",
+          "name": "既有故障节点戊",
+          "state": "installed",
+          "duty_status": "ON_DUTY_FAULT",
+          "active_fault": {
+            "fault_id": "FLT-EXISTING-F006",
+            "node_id": "AST-F006",
+            "reported_at": "2026-12-01T09:20:00+08:00",
+            "reason": "既有电源支路告警，硬件故障未恢复",
+            "active": true,
+            "resolved_at": null
+          },
+          "branch_id": "BR-2",
+          "group_ids": []
+        }
+      ],
+      "conclusion": "配额仍为5且乙已全退，但热备 H 下午实报故障；两路在实际故障后重算均退回乙机拆机单。"
+    }
+  },
+  "concurrency_experiment": {
+    "protected_waits_for_first_commit": {
+      "strategy": "protected",
+      "threaded_wait_observed": true,
+      "thread_error": null,
+      "first_batch": {
+        "ok": true,
+        "batch": {
+          "batch_id": "P1-B",
+          "night": "2026-12-02T22:00:00+08:00",
+          "strategy": "protected",
+          "selected_node_ids": [
+            "AST-B002"
+          ],
+          "total_price": 90,
+          "retained_spares": {
+            "group:GC": [
+              "AST-H003"
+            ],
+            "branch:BR-CONC": [
+              "AST-H003"
+            ]
+          },
+          "violations": [],
+          "version": 3,
+          "committed_at": "2026-12-02T20:05:00+08:00",
+          "price_by_node": {
+            "AST-B002": 90
+          }
+        },
+        "report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "GC",
+              "scope_name": "并发共用冗余组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-CONC",
+              "scope_name": "并发试验支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-H003"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:GC": [
+              "AST-H003"
+            ],
+            "branch:BR-CONC": [
+              "AST-H003"
+            ]
+          },
+          "violations": []
+        },
+        "reservation": {
+          "reservation_id": "RES-P1-B",
+          "batch_id": "P1-B",
+          "strategy": "protected",
+          "locked_node_ids": [
+            "AST-B002",
+            "AST-H003"
+          ],
+          "reason": "第一案保护候拆乙及其唯一热备 H",
+          "created_at": "2026-12-02T20:00:00+08:00",
+          "base_version": 1,
+          "status": "committed",
+          "released_at": "2026-12-02T20:05:00+08:00"
+        }
+      },
+      "second_batch": {
+        "ok": false,
+        "error": "no feasible recycling batch contains the mandatory removal request",
+        "constraint_report": {
+          "feasible": false,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "GC",
+              "scope_name": "并发共用冗余组",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-CONC",
+              "scope_name": "并发试验支路",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            }
+          ],
+          "retained_spares": {
+            "group:GC": [],
+            "branch:BR-CONC": []
+          },
+          "violations": [
+            "服务组 GC(并发共用冗余组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-CONC(并发试验支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        },
+        "rearrangement": "挂起第二批 H：第一案实办后 B 已下架，H 成为该组唯一剩余节点；再拆 H 将使健康余量为0。需先补登/调入健康热备后重排。"
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "first_batch_protected",
+          "batch_id": "P1-B",
+          "locked": [
+            "AST-B002",
+            "AST-H003"
+          ],
+          "retained": {
+            "group:GC": [
+              "AST-H003"
+            ],
+            "branch:BR-CONC": [
+              "AST-H003"
+            ]
+          },
+          "version": 1
+        },
+        {
+          "seq": 2,
+          "stage": "second_batch_blocked_by_protection",
+          "batch_id": "P2-H",
+          "conflicts": [
+            {
+              "node_id": "AST-H003",
+              "reservation_id": "RES-P1-B",
+              "blocking_batch_id": "P1-B"
+            }
+          ],
+          "note": "第二批要拆的 H 是第一案受保护健康热备，等待第一案实办"
+        },
+        {
+          "seq": 3,
+          "stage": "first_batch_actual_commit",
+          "at": "2026-12-02T20:05:00+08:00",
+          "batch_id": "P1-B"
+        },
+        {
+          "seq": 4,
+          "stage": "second_batch_acquired_after_first_commit",
+          "reservation_id": "RES-P2-H",
+          "locked": [
+            "AST-H003"
+          ]
+        },
+        {
+          "seq": 5,
+          "stage": "second_batch_suspended_after_recompute",
+          "error": "no feasible recycling batch contains the mandatory removal request",
+          "violations": [
+            "服务组 GC(并发共用冗余组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-CONC(并发试验支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙（本案候拆）",
+          "state": "removed",
+          "duty_status": "REMOVED",
+          "active_fault": null,
+          "branch_id": "BR-CONC",
+          "group_ids": [
+            "GC"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "链上已全退且担任本案热备的健康机 H",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-CONC",
+          "group_ids": [
+            "GC"
+          ]
+        }
+      ],
+      "conclusion": "先保护的一路中，第二批 H 被第一案对 H 的热备保护挡住，等乙机本案实办后才继续；随后按新余量重算，H 拆机不达标而挂起。"
+    },
+    "late_confirm_second_goes_first": {
+      "strategy": "late-confirm",
+      "second_batch": {
+        "ok": true,
+        "batch": {
+          "batch_id": "P2-H",
+          "night": "2026-12-02T22:00:00+08:00",
+          "strategy": "late-confirm",
+          "selected_node_ids": [
+            "AST-H003"
+          ],
+          "total_price": 150,
+          "retained_spares": {
+            "group:GC": [
+              "AST-B002"
+            ],
+            "branch:BR-CONC": [
+              "AST-B002"
+            ]
+          },
+          "violations": [],
+          "version": 2,
+          "committed_at": "2026-12-02T20:03:00+08:00",
+          "price_by_node": {
+            "AST-H003": 150
+          }
+        },
+        "report": {
+          "feasible": true,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "GC",
+              "scope_name": "并发共用冗余组",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-B002"
+              ],
+              "margin": 0,
+              "ok": true
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-CONC",
+              "scope_name": "并发试验支路",
+              "required": 1,
+              "remaining_healthy": [
+                "AST-B002"
+              ],
+              "margin": 0,
+              "ok": true
+            }
+          ],
+          "retained_spares": {
+            "group:GC": [
+              "AST-B002"
+            ],
+            "branch:BR-CONC": [
+              "AST-B002"
+            ]
+          },
+          "violations": []
+        }
+      },
+      "first_batch": {
+        "ok": false,
+        "error": "no feasible recycling batch contains the mandatory removal request",
+        "constraint_report": {
+          "feasible": false,
+          "checks": [
+            {
+              "scope_type": "service_group",
+              "scope_id": "GC",
+              "scope_name": "并发共用冗余组",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            },
+            {
+              "scope_type": "power_branch",
+              "scope_id": "BR-CONC",
+              "scope_name": "并发试验支路",
+              "required": 1,
+              "remaining_healthy": [],
+              "margin": -1,
+              "ok": false
+            }
+          ],
+          "retained_spares": {
+            "group:GC": [],
+            "branch:BR-CONC": []
+          },
+          "violations": [
+            "服务组 GC(并发共用冗余组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-CONC(并发试验支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        },
+        "rearrangement": "第一案临办时在同一次登记中重算整批：H 已被第二批拆走，若再拆 B，GC 组健康余量为0；本批挂起，等待补入健康热备或改选批次。"
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "stage": "first_batch_candidate_formed_no_protection",
+          "batch_id": "P1-B",
+          "version": 1,
+          "selected": [
+            "AST-B002"
+          ],
+          "retained": {
+            "group:GC": [
+              "AST-H003"
+            ],
+            "branch:BR-CONC": [
+              "AST-H003"
+            ]
+          },
+          "note": "清单只作候选，不锁原机架记录"
+        },
+        {
+          "seq": 2,
+          "stage": "second_batch_committed_first",
+          "batch_id": "P2-H",
+          "state_version": 2,
+          "selected": [
+            "AST-H003"
+          ],
+          "remaining_healthy": [
+            "AST-B002"
+          ]
+        },
+        {
+          "seq": 3,
+          "stage": "first_batch_recomputed_and_suspended",
+          "batch_id": "P1-B",
+          "violations": [
+            "服务组 GC(并发共用冗余组) 余健康热备 0 < 要求 1; remaining=[]",
+            "电源支路 BR-CONC(并发试验支路) 余健康热备 0 < 要求 1; remaining=[]"
+          ]
+        }
+      ],
+      "cards_after": [
+        {
+          "card_no": "CARD-B002",
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "name": "验证机乙（本案候拆）",
+          "state": "installed",
+          "duty_status": "ON_DUTY_HEALTHY",
+          "active_fault": null,
+          "branch_id": "BR-CONC",
+          "group_ids": [
+            "GC"
+          ]
+        },
+        {
+          "card_no": "CARD-H003",
+          "node_id": "AST-H003",
+          "asset_no": "AST-H003",
+          "name": "链上已全退且担任本案热备的健康机 H",
+          "state": "removed",
+          "duty_status": "REMOVED",
+          "active_fault": null,
+          "branch_id": "BR-CONC",
+          "group_ids": [
+            "GC"
+          ]
+        }
+      ],
+      "conclusion": "临办确认一路不预先保护，第二批 H 可先办；当时 B 仍在架并计入余量。第一案随后按新真实余量重算，因 H 已下架而挂起/需重排。"
+    }
+  },
+  "final_two_group_shared_spare_night": {
+    "exit_plan": {
+      "start_date": "2026-12-02",
+      "default_quota": 5,
+      "queue_order": [
+        {
+          "case_id": "EXIT-A",
+          "validator_id": "A",
+          "node_id": "AST-A001",
+          "chain_coord": "B4/H401/T0",
+          "requested_units": 2
+        },
+        {
+          "case_id": "EXIT-B",
+          "validator_id": "B",
+          "node_id": "AST-B002",
+          "chain_coord": "B4/H403/T0",
+          "requested_units": 3
+        },
+        {
+          "case_id": "EXIT-C",
+          "validator_id": "C",
+          "node_id": "AST-C004",
+          "chain_coord": "B4/H406/T0",
+          "requested_units": 1
+        },
+        {
+          "case_id": "EXIT-E",
+          "validator_id": "E",
+          "node_id": "AST-E007",
+          "chain_coord": "B4/H408/T0",
+          "requested_units": 1
+        }
+      ],
+      "cases": {
+        "EXIT-A": {
+          "case_id": "EXIT-A",
+          "validator_id": "A",
+          "node_id": "AST-A001",
+          "requested_units": 2,
+          "locked_weight": 2,
+          "chain_coord": "B4/H401/T0",
+          "status": "open",
+          "remaining": 0,
+          "last_effective_day": "2026-12-02",
+          "fully_effective": true,
+          "allocations": [
+            {
+              "case_id": "EXIT-A",
+              "validator_id": "A",
+              "node_id": "AST-A001",
+              "chain_coord": "B4/H401/T0",
+              "day": "2026-12-02",
+              "units": 2,
+              "sequence": 1,
+              "remaining_before": 2,
+              "remaining_after": 0
+            }
+          ]
+        },
+        "EXIT-B": {
+          "case_id": "EXIT-B",
+          "validator_id": "B",
+          "node_id": "AST-B002",
+          "requested_units": 3,
+          "locked_weight": 3,
+          "chain_coord": "B4/H403/T0",
+          "status": "open",
+          "remaining": 0,
+          "last_effective_day": "2026-12-02",
+          "fully_effective": true,
+          "allocations": [
+            {
+              "case_id": "EXIT-B",
+              "validator_id": "B",
+              "node_id": "AST-B002",
+              "chain_coord": "B4/H403/T0",
+              "day": "2026-12-02",
+              "units": 3,
+              "sequence": 2,
+              "remaining_before": 3,
+              "remaining_after": 0
+            }
+          ]
+        },
+        "EXIT-C": {
+          "case_id": "EXIT-C",
+          "validator_id": "C",
+          "node_id": "AST-C004",
+          "requested_units": 1,
+          "locked_weight": 1,
+          "chain_coord": "B4/H406/T0",
+          "status": "open",
+          "remaining": 0,
+          "last_effective_day": "2026-12-03",
+          "fully_effective": true,
+          "allocations": [
+            {
+              "case_id": "EXIT-C",
+              "validator_id": "C",
+              "node_id": "AST-C004",
+              "chain_coord": "B4/H406/T0",
+              "day": "2026-12-03",
+              "units": 1,
+              "sequence": 3,
+              "remaining_before": 1,
+              "remaining_after": 0
+            }
+          ]
+        },
+        "EXIT-E": {
+          "case_id": "EXIT-E",
+          "validator_id": "E",
+          "node_id": "AST-E007",
+          "requested_units": 1,
+          "locked_weight": 1,
+          "chain_coord": "B4/H408/T0",
+          "status": "open",
+          "remaining": 0,
+          "last_effective_day": "2026-12-03",
+          "fully_effective": true,
+          "allocations": [
+            {
+              "case_id": "EXIT-E",
+              "validator_id": "E",
+              "node_id": "AST-E007",
+              "chain_coord": "B4/H408/T0",
+              "day": "2026-12-03",
+              "units": 1,
+              "sequence": 4,
+              "remaining_before": 1,
+              "remaining_after": 0
+            }
+          ]
+        }
+      },
+      "days": [
+        {
+          "day": "2026-12-02",
+          "quota_total": 5,
+          "quota_used": 5,
+          "quota_remaining": 0,
+          "queue_head_case_id": "EXIT-C",
+          "allocations": [
+            {
+              "case_id": "EXIT-A",
+              "validator_id": "A",
+              "node_id": "AST-A001",
+              "chain_coord": "B4/H401/T0",
+              "day": "2026-12-02",
+              "units": 2,
+              "sequence": 1,
+              "remaining_before": 2,
+              "remaining_after": 0
+            },
+            {
+              "case_id": "EXIT-B",
+              "validator_id": "B",
+              "node_id": "AST-B002",
+              "chain_coord": "B4/H403/T0",
+              "day": "2026-12-02",
+              "units": 3,
+              "sequence": 2,
+              "remaining_before": 3,
+              "remaining_after": 0
+            }
+          ],
+          "end_effective_weights": {
+            "A": 0,
+            "B": 0,
+            "C": 1,
+            "E": 1
+          },
+          "notes": []
+        },
+        {
+          "day": "2026-12-03",
+          "quota_total": 5,
+          "quota_used": 2,
+          "quota_remaining": 3,
+          "queue_head_case_id": null,
+          "allocations": [
+            {
+              "case_id": "EXIT-C",
+              "validator_id": "C",
+              "node_id": "AST-C004",
+              "chain_coord": "B4/H406/T0",
+              "day": "2026-12-03",
+              "units": 1,
+              "sequence": 3,
+              "remaining_before": 1,
+              "remaining_after": 0
+            },
+            {
+              "case_id": "EXIT-E",
+              "validator_id": "E",
+              "node_id": "AST-E007",
+              "chain_coord": "B4/H408/T0",
+              "day": "2026-12-03",
+              "units": 1,
+              "sequence": 4,
+              "remaining_before": 1,
+              "remaining_after": 0
+            }
+          ],
+          "end_effective_weights": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "E": 0
+          },
+          "notes": []
+        }
+      ],
+      "detail_rows": [
+        {
+          "effective_day": "2026-12-02",
+          "sequence": 1,
+          "case_id": "EXIT-A",
+          "validator_id": "A",
+          "node_id": "AST-A001",
+          "chain_order": "B4/H401/T0",
+          "allocated_units": 2,
+          "remaining_after": 0,
+          "day_end_effective_weight": 0
+        },
+        {
+          "effective_day": "2026-12-02",
+          "sequence": 2,
+          "case_id": "EXIT-B",
+          "validator_id": "B",
+          "node_id": "AST-B002",
+          "chain_order": "B4/H403/T0",
+          "allocated_units": 3,
+          "remaining_after": 0,
+          "day_end_effective_weight": 0
+        },
+        {
+          "effective_day": "2026-12-03",
+          "sequence": 3,
+          "case_id": "EXIT-C",
+          "validator_id": "C",
+          "node_id": "AST-C004",
+          "chain_order": "B4/H406/T0",
+          "allocated_units": 1,
+          "remaining_after": 0,
+          "day_end_effective_weight": 0
+        },
+        {
+          "effective_day": "2026-12-03",
+          "sequence": 4,
+          "case_id": "EXIT-E",
+          "validator_id": "E",
+          "node_id": "AST-E007",
+          "chain_order": "B4/H408/T0",
+          "allocated_units": 1,
+          "remaining_after": 0,
+          "day_end_effective_weight": 0
+        }
+      ]
+    },
+    "operator_prices": {
+      "AST-A001": 120,
+      "AST-B002": 120,
+      "AST-H003": 200,
+      "AST-C004": 150,
+      "AST-D005": 0,
+      "AST-F006": 0,
+      "AST-E007": 500
+    },
+    "candidate_optimization": {
+      "night": "2026-12-03T22:00:00+08:00",
+      "candidate_ids": [
+        "AST-A001",
+        "AST-B002",
+        "AST-C004",
+        "AST-E007"
+      ],
+      "selected_ids": [
+        "AST-A001",
+        "AST-B002",
+        "AST-C004"
+      ],
+      "total_price": 390,
+      "prices": {
+        "AST-A001": 120,
+        "AST-B002": 120,
+        "AST-C004": 150,
+        "AST-E007": 500
+      },
+      "mandatory_ids": [],
+      "tie_break": "max total recycling price; equal total -> lexicographically smallest sorted asset-no list; pickup list sorts equal prices by asset no",
+      "recycling_order": [
+        {
+          "order": 1,
+          "node_id": "AST-C004",
+          "asset_no": "AST-C004",
+          "card_no": "CARD-C004",
+          "recycling_price": 150
+        },
+        {
+          "order": 2,
+          "node_id": "AST-A001",
+          "asset_no": "AST-A001",
+          "card_no": "CARD-A001",
+          "recycling_price": 120
+        },
+        {
+          "order": 3,
+          "node_id": "AST-B002",
+          "asset_no": "AST-B002",
+          "card_no": "CARD-B002",
+          "recycling_price": 120
+        }
+      ],
+      "constraint_report": {
+        "feasible": true,
+        "checks": [
+          {
+            "scope_type": "service_group",
+            "scope_id": "G1",
+            "scope_name": "第一夜班服务组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G2",
+            "scope_name": "第二夜班服务组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "service_group",
+            "scope_id": "G3",
+            "scope_name": "戊机独占冗余组",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-E007"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-1",
+            "scope_name": "甲组乙机与共享热备支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-H003"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-2",
+            "scope_name": "丙机与既有故障支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-D005"
+            ],
+            "margin": 0,
+            "ok": true
+          },
+          {
+            "scope_type": "power_branch",
+            "scope_id": "BR-3",
+            "scope_name": "戊机独占热备支路",
+            "required": 1,
+            "remaining_healthy": [
+              "AST-E007"
+            ],
+            "margin": 0,
+            "ok": true
+          }
+        ],
+        "retained_spares": {
+          "group:G1": [
+            "AST-H003"
+          ],
+          "group:G2": [
+            "AST-H003"
+          ],
+          "group:G3": [
+            "AST-E007"
+          ],
+          "branch:BR-1": [
+            "AST-H003"
+          ],
+          "branch:BR-2": [
+            "AST-D005"
+          ],
+          "branch:BR-3": [
+            "AST-E007"
+          ]
+        },
+        "violations": []
+      }
+    },
+    "committed_optimal_batch": {
+      "batch_id": "FINAL-NIGHT-2",
+      "night": "2026-12-03T22:00:00+08:00",
+      "strategy": "late-confirm-optimal",
+      "selected_node_ids": [
+        "AST-A001",
+        "AST-B002",
+        "AST-C004"
+      ],
+      "total_price": 390,
+      "retained_spares": {
+        "group:G1": [
+          "AST-H003"
+        ],
+        "group:G2": [
+          "AST-H003"
+        ],
+        "group:G3": [
+          "AST-E007"
+        ],
+        "branch:BR-1": [
+          "AST-H003"
+        ],
+        "branch:BR-2": [
+          "AST-D005"
+        ],
+        "branch:BR-3": [
+          "AST-E007"
+        ]
+      },
+      "violations": [],
+      "version": 2,
+      "committed_at": "2026-12-03T22:30:00+08:00",
+      "price_by_node": {
+        "AST-A001": 120,
+        "AST-B002": 120,
+        "AST-C004": 150,
+        "AST-E007": 500
+      }
+    },
+    "final_constraint_report": {
+      "feasible": true,
+      "checks": [
+        {
+          "scope_type": "service_group",
+          "scope_id": "G1",
+          "scope_name": "第一夜班服务组",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-H003"
+          ],
+          "margin": 0,
+          "ok": true
+        },
+        {
+          "scope_type": "service_group",
+          "scope_id": "G2",
+          "scope_name": "第二夜班服务组",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-H003"
+          ],
+          "margin": 0,
+          "ok": true
+        },
+        {
+          "scope_type": "service_group",
+          "scope_id": "G3",
+          "scope_name": "戊机独占冗余组",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-E007"
+          ],
+          "margin": 0,
+          "ok": true
+        },
+        {
+          "scope_type": "power_branch",
+          "scope_id": "BR-1",
+          "scope_name": "甲组乙机与共享热备支路",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-H003"
+          ],
+          "margin": 0,
+          "ok": true
+        },
+        {
+          "scope_type": "power_branch",
+          "scope_id": "BR-2",
+          "scope_name": "丙机与既有故障支路",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-D005"
+          ],
+          "margin": 0,
+          "ok": true
+        },
+        {
+          "scope_type": "power_branch",
+          "scope_id": "BR-3",
+          "scope_name": "戊机独占热备支路",
+          "required": 1,
+          "remaining_healthy": [
+            "AST-E007"
+          ],
+          "margin": 0,
+          "ok": true
+        }
+      ],
+      "retained_spares": {
+        "group:G1": [
+          "AST-H003"
+        ],
+        "group:G2": [
+          "AST-H003"
+        ],
+        "group:G3": [
+          "AST-E007"
+        ],
+        "branch:BR-1": [
+          "AST-H003"
+        ],
+        "branch:BR-2": [
+          "AST-D005"
+        ],
+        "branch:BR-3": [
+          "AST-E007"
+        ]
+      },
+      "violations": []
+    },
+    "excluded_or_retained": [
+      {
+        "node_id": "AST-E007",
+        "asset_no": "AST-E007",
+        "price": 500,
+        "reason": "E 是 G3 与 BR-3 唯一要求留架的健康热备；选它会使该组/支路余量为0，故高价也不可兑现。"
+      },
+      {
+        "node_id": "AST-H003",
+        "asset_no": "AST-H003",
+        "price": 200,
+        "reason": "H 没有退出单/未进入链上全退候选；它是 G1、G2 共用热备，必须留架。"
+      }
+    ],
+    "cards_after_removal": [
+      {
+        "card_no": "CARD-A001",
+        "node_id": "AST-A001",
+        "asset_no": "AST-A001",
+        "name": "验证机甲",
+        "state": "removed",
+        "duty_status": "REMOVED",
+        "active_fault": null,
+        "branch_id": "BR-1",
+        "group_ids": [
+          "G1"
+        ]
+      },
+      {
+        "card_no": "CARD-B002",
+        "node_id": "AST-B002",
+        "asset_no": "AST-B002",
+        "name": "验证机乙",
+        "state": "removed",
+        "duty_status": "REMOVED",
+        "active_fault": null,
+        "branch_id": "BR-1",
+        "group_ids": [
+          "G1"
+        ]
+      },
+      {
+        "card_no": "CARD-H003",
+        "node_id": "AST-H003",
+        "asset_no": "AST-H003",
+        "name": "两组共用健康热备 H",
+        "state": "installed",
+        "duty_status": "ON_DUTY_HEALTHY",
+        "active_fault": null,
+        "branch_id": "BR-1",
+        "group_ids": [
+          "G1",
+          "G2"
+        ]
+      },
+      {
+        "card_no": "CARD-C004",
+        "node_id": "AST-C004",
+        "asset_no": "AST-C004",
+        "name": "验证机丙",
+        "state": "removed",
+        "duty_status": "REMOVED",
+        "active_fault": null,
+        "branch_id": "BR-2",
+        "group_ids": [
+          "G2"
+        ]
+      },
+      {
+        "card_no": "CARD-D005",
+        "node_id": "AST-D005",
+        "asset_no": "AST-D005",
+        "name": "支路常驻健康节点丁",
+        "state": "installed",
+        "duty_status": "ON_DUTY_HEALTHY",
+        "active_fault": null,
+        "branch_id": "BR-2",
+        "group_ids": []
+      },
+      {
+        "card_no": "CARD-F006",
+        "node_id": "AST-F006",
+        "asset_no": "AST-F006",
+        "name": "既有故障节点戊",
+        "state": "installed",
+        "duty_status": "ON_DUTY_FAULT",
+        "active_fault": {
+          "fault_id": "FLT-F006-FINAL",
+          "node_id": "AST-F006",
+          "reported_at": "2026-12-01T18:00:00+08:00",
+          "reason": "既有故障未恢复，不计健康余量",
+          "active": true,
+          "resolved_at": null
+        },
+        "branch_id": "BR-2",
+        "group_ids": []
+      },
+      {
+        "card_no": "CARD-E007",
+        "node_id": "AST-E007",
+        "asset_no": "AST-E007",
+        "name": "高价但独占热备的验证机戊",
+        "state": "installed",
+        "duty_status": "ON_DUTY_HEALTHY",
+        "active_fault": null,
+        "branch_id": "BR-3",
+        "group_ids": [
+          "G3"
+        ]
+      }
+    ],
+    "handover": {
+      "successor_note": "退出明细按生效日交付：2026-12-02 配额5分配甲2、乙3；2026-12-03 配额5分配丙1、戊1。最优可兑现回收单为 AST-C004(150) → AST-A001(120) → AST-B002(120)，总价390；H 同时满足 G1/G2 热备，丁满足 BR-2，戊因独占热备不拆。"
+    }
+  }
+}
