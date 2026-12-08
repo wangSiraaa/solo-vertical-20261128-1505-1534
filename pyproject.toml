@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exit-registry-classroom"
+version = "1.0.0"
+description = "组网课堂退出登记簿：确认链排队、每日配额、机架热备核算与最优回收单"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Networking Classroom" }]
+keywords = ["exit-queue", "blockchain", "rack", "redundancy", "classroom"]
+dependencies = []
+
+[project.scripts]
+exit-ledger = "exit_registry.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
