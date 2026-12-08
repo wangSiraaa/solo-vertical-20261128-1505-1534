@@ -1,0 +1,785 @@
+{
+  "decoded": {
+    "decisions": [
+      {
+        "offset": 0,
+        "loc": {
+          "block": 11,
+          "tx": 0,
+          "addr": "R",
+          "offset": 0
+        },
+        "type": 1,
+        "payload_bytes": 12,
+        "words": [
+          2,
+          7,
+          3
+        ],
+        "status": "resolved",
+        "version": "v1",
+        "fields": {
+          "owner": 2,
+          "expires": 7,
+          "shared_visits": 3
+        },
+        "frozen": true
+      },
+      {
+        "offset": 14,
+        "loc": {
+          "block": 11,
+          "tx": 2,
+          "addr": "R",
+          "offset": 14
+        },
+        "type": 1,
+        "payload_bytes": 16,
+        "words": [
+          1,
+          7,
+          1,
+          0
+        ],
+        "status": "resolved",
+        "version": "v2",
+        "fields": {
+          "owner": 1,
+          "expires": 7,
+          "single": 1,
+          "extensions": 0
+        },
+        "frozen": true
+      },
+      {
+        "offset": 32,
+        "loc": {
+          "block": 11,
+          "tx": 3,
+          "addr": "R",
+          "offset": 32
+        },
+        "type": 2,
+        "payload_bytes": 12,
+        "words": [
+          2,
+          1,
+          12
+        ],
+        "status": "resolved",
+        "version": "v2",
+        "fields": {
+          "owner": 2,
+          "count": 1,
+          "new_expiry": 12
+        },
+        "frozen": true
+      }
+    ],
+    "unresolved": []
+  },
+  "normalised": {
+    "entitlements": [
+      {
+        "owner": 2,
+        "visits": 3,
+        "valid_through": 7,
+        "extended_expiry": 12,
+        "reschedule_credits": 1,
+        "reschedule_mode": "within_expiry",
+        "sources": [
+          {
+            "block": 11,
+            "tx": 0,
+            "addr": "R",
+            "offset": 0
+          },
+          {
+            "block": 11,
+            "tx": 3,
+            "addr": "R",
+            "offset": 32
+          }
+        ],
+        "credit_sources": [
+          {
+            "block": 11,
+            "tx": 3,
+            "addr": "R",
+            "offset": 32
+          }
+        ]
+      },
+      {
+        "owner": 1,
+        "visits": 1,
+        "valid_through": 7,
+        "extended_expiry": 7,
+        "reschedule_credits": 0,
+        "reschedule_mode": "consumes_credit",
+        "sources": [
+          {
+            "block": 11,
+            "tx": 2,
+            "addr": "R",
+            "offset": 14
+          }
+        ],
+        "credit_sources": []
+      }
+    ],
+    "grants": [
+      {
+        "owner": 2,
+        "count": 1,
+        "new_expiry": 12,
+        "source": {
+          "block": 11,
+          "tx": 3,
+          "addr": "R",
+          "offset": 32
+        }
+      }
+    ]
+  },
+  "archive": {
+    "plan": {
+      "quota": 46,
+      "options": [
+        {
+          "name": "portable",
+          "cost": 12,
+          "feasible": true,
+          "detail": {
+            "per_entitlement_bytes": 6,
+            "normal_entitlements": 2,
+            "lets_old_device_continue_new_entitlements": true
+          }
+        },
+        {
+          "name": "raw_full",
+          "cost": 46,
+          "feasible": true,
+          "detail": {
+            "per_frame_prices": [
+              14,
+              18,
+              14
+            ],
+            "by_generation": {
+              "v1": 14,
+              "v2": 32
+            }
+          }
+        },
+        {
+          "name": "raw:v1",
+          "cost": 14,
+          "feasible": true,
+          "detail": {
+            "generation": "v1",
+            "old_device_can_serve": true
+          }
+        },
+        {
+          "name": "raw:v2",
+          "cost": 32,
+          "feasible": true,
+          "detail": {
+            "generation": "v2",
+            "old_device_can_serve": false
+          }
+        },
+        {
+          "name": "both_complete",
+          "cost": 58,
+          "feasible": false,
+          "detail": {
+            "portable_cost": 12,
+            "raw_full_cost": 46,
+            "charged_separately": true,
+            "note": "no free nesting: raw events may not ride inside portable coupons"
+          }
+        }
+      ],
+      "chosen": "portable",
+      "reason": "The departing phone already holds bookings from both generations. Unified entitlements normalise the v2 one-time slot (and its extension credit) into a form the old device can continue directly, and cost 12 <= 46. Keeping the raw segment for the new generation costs 32 and would strand the old device on segments it cannot interpret; handing over both complete encodings costs 58 > 46 and may not be nested for free, so exactly one encoding is chosen."
+    },
+    "portable_bundle": {
+      "encoding": "portable",
+      "bytes": 12,
+      "per_entitlement_bytes": 6,
+      "entitlements": [
+        {
+          "owner": 2,
+          "visits": 3,
+          "valid_through": 7,
+          "extended_expiry": 12,
+          "reschedule_credits": 1,
+          "reschedule_mode": "within_expiry",
+          "sources": [
+            {
+              "block": 11,
+              "tx": 0,
+              "addr": "R",
+              "offset": 0
+            },
+            {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            }
+          ],
+          "credit_sources": [
+            {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            }
+          ]
+        },
+        {
+          "owner": 1,
+          "visits": 1,
+          "valid_through": 7,
+          "extended_expiry": 7,
+          "reschedule_credits": 0,
+          "reschedule_mode": "consumes_credit",
+          "sources": [
+            {
+              "block": 11,
+              "tx": 2,
+              "addr": "R",
+              "offset": 14
+            }
+          ],
+          "credit_sources": []
+        }
+      ]
+    }
+  },
+  "scenarios": {
+    "late_dictionary": {
+      "phase1_old_dictionary_only": {
+        "resolved": [
+          {
+            "offset": 0,
+            "loc": {
+              "block": 11,
+              "tx": 0,
+              "addr": "R",
+              "offset": 0
+            },
+            "type": 1,
+            "payload_bytes": 12,
+            "words": [
+              2,
+              7,
+              3
+            ],
+            "status": "resolved",
+            "version": "v1",
+            "fields": {
+              "owner": 2,
+              "expires": 7,
+              "shared_visits": 3
+            },
+            "frozen": true
+          }
+        ],
+        "unresolved": [
+          {
+            "offset": 14,
+            "loc": {
+              "block": 11,
+              "tx": 2,
+              "addr": "R",
+              "offset": 14
+            },
+            "type": 1,
+            "payload_bytes": 16,
+            "words": [
+              1,
+              7,
+              1,
+              0
+            ],
+            "status": "unresolved",
+            "version": null,
+            "fields": null,
+            "frozen": false
+          },
+          {
+            "offset": 32,
+            "loc": {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            },
+            "type": 2,
+            "payload_bytes": 12,
+            "words": [
+              2,
+              1,
+              12
+            ],
+            "status": "unresolved",
+            "version": null,
+            "fields": null,
+            "frozen": false
+          }
+        ]
+      },
+      "phase2_v2_arrives_late": {
+        "resolved": [
+          {
+            "offset": 0,
+            "loc": {
+              "block": 11,
+              "tx": 0,
+              "addr": "R",
+              "offset": 0
+            },
+            "type": 1,
+            "payload_bytes": 12,
+            "words": [
+              2,
+              7,
+              3
+            ],
+            "status": "resolved",
+            "version": "v1",
+            "fields": {
+              "owner": 2,
+              "expires": 7,
+              "shared_visits": 3
+            },
+            "frozen": true
+          },
+          {
+            "offset": 14,
+            "loc": {
+              "block": 11,
+              "tx": 2,
+              "addr": "R",
+              "offset": 14
+            },
+            "type": 1,
+            "payload_bytes": 16,
+            "words": [
+              1,
+              7,
+              1,
+              0
+            ],
+            "status": "resolved",
+            "version": "v2",
+            "fields": {
+              "owner": 1,
+              "expires": 7,
+              "single": 1,
+              "extensions": 0
+            },
+            "frozen": true
+          },
+          {
+            "offset": 32,
+            "loc": {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            },
+            "type": 2,
+            "payload_bytes": 12,
+            "words": [
+              2,
+              1,
+              12
+            ],
+            "status": "resolved",
+            "version": "v2",
+            "fields": {
+              "owner": 2,
+              "count": 1,
+              "new_expiry": 12
+            },
+            "frozen": true
+          }
+        ],
+        "unresolved": [],
+        "newly_resolved": [
+          {
+            "offset": 14,
+            "loc": {
+              "block": 11,
+              "tx": 2,
+              "addr": "R",
+              "offset": 14
+            },
+            "type": 1,
+            "payload_bytes": 16,
+            "words": [
+              1,
+              7,
+              1,
+              0
+            ],
+            "status": "resolved",
+            "version": "v2",
+            "fields": {
+              "owner": 1,
+              "expires": 7,
+              "single": 1,
+              "extensions": 0
+            },
+            "frozen": true
+          },
+          {
+            "offset": 32,
+            "loc": {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            },
+            "type": 2,
+            "payload_bytes": 12,
+            "words": [
+              2,
+              1,
+              12
+            ],
+            "status": "resolved",
+            "version": "v2",
+            "fields": {
+              "owner": 2,
+              "count": 1,
+              "new_expiry": 12
+            },
+            "frozen": true
+          }
+        ]
+      },
+      "old_event_reinterpreted": false,
+      "tx0_frozen_unchanged": true,
+      "tx2_now_resolved_as": "v2",
+      "tx3_now_resolved_as": "v2",
+      "origin_gate_check": {
+        "v2_applies_at_tx0": false,
+        "v2_applies_at_tx2": true
+      }
+    },
+    "raw_subscription": {
+      "chosen_generation": "v2",
+      "paid_bytes_for_chosen_generation_only": 32,
+      "source_offline_after_export": true,
+      "suspended_before_dictionary": [
+        {
+          "offset": 14,
+          "tx": 2,
+          "type": 1,
+          "status": "unresolved"
+        },
+        {
+          "offset": 32,
+          "tx": 3,
+          "type": 2,
+          "status": "unresolved"
+        }
+      ],
+      "recognised_after_late_dictionary": [
+        {
+          "offset": 14,
+          "tx": 2,
+          "type": 1,
+          "status": "resolved",
+          "version": "v2",
+          "fields": {
+            "owner": 1,
+            "expires": 7,
+            "single": 1,
+            "extensions": 0
+          }
+        },
+        {
+          "offset": 32,
+          "tx": 3,
+          "type": 2,
+          "status": "resolved",
+          "version": "v2",
+          "fields": {
+            "owner": 2,
+            "count": 1,
+            "new_expiry": 12
+          }
+        }
+      ],
+      "recognised_entitlements": [
+        {
+          "owner": 1,
+          "visits": 1,
+          "valid_through": 7,
+          "extended_expiry": 7,
+          "reschedule_credits": 0,
+          "reschedule_mode": "consumes_credit",
+          "sources": [
+            {
+              "block": 11,
+              "tx": 2,
+              "addr": "R",
+              "offset": 14
+            }
+          ],
+          "credit_sources": []
+        },
+        {
+          "owner": 2,
+          "visits": 0,
+          "valid_through": 12,
+          "extended_expiry": 12,
+          "reschedule_credits": 1,
+          "reschedule_mode": "consumes_credit",
+          "sources": [
+            {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            }
+          ],
+          "credit_sources": [
+            {
+              "block": 11,
+              "tx": 3,
+              "addr": "R",
+              "offset": 32
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "desk": {
+    "attributions": [
+      {
+        "tx": 0,
+        "type": 1,
+        "version": "v1",
+        "owner": 2,
+        "fields": {
+          "owner": 2,
+          "expires": 7,
+          "shared_visits": 3
+        },
+        "attributed_holder": 2
+      },
+      {
+        "tx": 2,
+        "type": 1,
+        "version": "v2",
+        "owner": 1,
+        "fields": {
+          "owner": 1,
+          "expires": 7,
+          "single": 1,
+          "extensions": 0
+        },
+        "attributed_holder": 1
+      }
+    ],
+    "vouchers": [
+      {
+        "voucher_id": "V1",
+        "code": "67DA506D4B",
+        "owner": 2,
+        "day": 6,
+        "start": 9,
+        "end": 10,
+        "machine": "M1",
+        "room": "A",
+        "source": {
+          "block": 11,
+          "tx": 0,
+          "addr": "R",
+          "offset": 0
+        },
+        "credit_source": null,
+        "origin": "external",
+        "redeemed": true,
+        "redeemed_by": "shift:superseded",
+        "superseded_by": "day8/B"
+      },
+      {
+        "voucher_id": "V2",
+        "code": "625A3195BC",
+        "owner": 1,
+        "day": 7,
+        "start": 9,
+        "end": 10,
+        "machine": "M1",
+        "room": "A",
+        "source": {
+          "block": 11,
+          "tx": 2,
+          "addr": "R",
+          "offset": 14
+        },
+        "credit_source": null,
+        "origin": "external",
+        "redeemed": true,
+        "redeemed_by": "partner",
+        "superseded_by": null
+      },
+      {
+        "voucher_id": "V3",
+        "code": "EC190C5415",
+        "owner": 2,
+        "day": 8,
+        "start": 12,
+        "end": 13,
+        "machine": "M2",
+        "room": "B",
+        "source": {
+          "block": 11,
+          "tx": 0,
+          "addr": "R",
+          "offset": 0
+        },
+        "credit_source": {
+          "block": 11,
+          "tx": 3,
+          "addr": "R",
+          "offset": 32
+        },
+        "origin": "shift",
+        "redeemed": true,
+        "redeemed_by": "partner",
+        "superseded_by": null
+      }
+    ],
+    "calendar": {
+      "slots": [
+        {
+          "day": 6,
+          "machine": "M1",
+          "start": 9,
+          "end": 11,
+          "room": "A"
+        },
+        {
+          "day": 7,
+          "machine": "M1",
+          "start": 9,
+          "end": 10,
+          "room": "A"
+        },
+        {
+          "day": 8,
+          "machine": "M2",
+          "start": 12,
+          "end": 14,
+          "room": "B"
+        },
+        {
+          "day": 10,
+          "machine": "M2",
+          "start": 9,
+          "end": 11,
+          "room": "B"
+        }
+      ],
+      "allocated": [
+        {
+          "day": 7,
+          "machine": "M1",
+          "start": 9,
+          "end": 10,
+          "room": "A"
+        },
+        {
+          "day": 8,
+          "machine": "M2",
+          "start": 12,
+          "end": 13,
+          "room": "B"
+        }
+      ],
+      "stop_at": {
+        "M1": 7,
+        "M2": 10
+      }
+    },
+    "stop_change": {
+      "changed": {
+        "M1": [
+          10,
+          7
+        ]
+      },
+      "stop_at": {
+        "M1": 7,
+        "M2": 10
+      }
+    },
+    "entitlements_after": [
+      {
+        "owner": 2,
+        "visits": 2,
+        "valid_through": 7,
+        "extended_expiry": 12,
+        "reschedule_credits": 0,
+        "reschedule_mode": "within_expiry",
+        "sources": [
+          {
+            "block": 11,
+            "tx": 0,
+            "addr": "R",
+            "offset": 0
+          },
+          {
+            "block": 11,
+            "tx": 3,
+            "addr": "R",
+            "offset": 32
+          }
+        ],
+        "credit_sources": []
+      },
+      {
+        "owner": 1,
+        "visits": 0,
+        "valid_through": 7,
+        "extended_expiry": 7,
+        "reschedule_credits": 0,
+        "reschedule_mode": "consumes_credit",
+        "sources": [
+          {
+            "block": 11,
+            "tx": 2,
+            "addr": "R",
+            "offset": 14
+          }
+        ],
+        "credit_sources": []
+      }
+    ],
+    "external_handoff": {
+      "wallet": "partner",
+      "redeemed": [
+        {
+          "voucher_id": "V2",
+          "redeemed_via": "partner.normal"
+        },
+        {
+          "voucher_id": "V3",
+          "redeemed_via": "partner.normal"
+        }
+      ],
+      "prose_refused": true
+    }
+  }
+}
