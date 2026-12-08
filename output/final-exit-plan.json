@@ -1,0 +1,302 @@
+{
+  "exit_plan": {
+    "start_date": "2026-12-02",
+    "default_quota": 5,
+    "queue_order": [
+      {
+        "case_id": "EXIT-A",
+        "validator_id": "A",
+        "node_id": "AST-A001",
+        "chain_coord": "B4/H401/T0",
+        "requested_units": 2
+      },
+      {
+        "case_id": "EXIT-B",
+        "validator_id": "B",
+        "node_id": "AST-B002",
+        "chain_coord": "B4/H403/T0",
+        "requested_units": 3
+      },
+      {
+        "case_id": "EXIT-C",
+        "validator_id": "C",
+        "node_id": "AST-C004",
+        "chain_coord": "B4/H406/T0",
+        "requested_units": 1
+      },
+      {
+        "case_id": "EXIT-E",
+        "validator_id": "E",
+        "node_id": "AST-E007",
+        "chain_coord": "B4/H408/T0",
+        "requested_units": 1
+      }
+    ],
+    "cases": {
+      "EXIT-A": {
+        "case_id": "EXIT-A",
+        "validator_id": "A",
+        "node_id": "AST-A001",
+        "requested_units": 2,
+        "locked_weight": 2,
+        "chain_coord": "B4/H401/T0",
+        "status": "open",
+        "remaining": 0,
+        "last_effective_day": "2026-12-02",
+        "fully_effective": true,
+        "allocations": [
+          {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_coord": "B4/H401/T0",
+            "day": "2026-12-02",
+            "units": 2,
+            "sequence": 1,
+            "remaining_before": 2,
+            "remaining_after": 0
+          }
+        ]
+      },
+      "EXIT-B": {
+        "case_id": "EXIT-B",
+        "validator_id": "B",
+        "node_id": "AST-B002",
+        "requested_units": 3,
+        "locked_weight": 3,
+        "chain_coord": "B4/H403/T0",
+        "status": "open",
+        "remaining": 0,
+        "last_effective_day": "2026-12-02",
+        "fully_effective": true,
+        "allocations": [
+          {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_coord": "B4/H403/T0",
+            "day": "2026-12-02",
+            "units": 3,
+            "sequence": 2,
+            "remaining_before": 3,
+            "remaining_after": 0
+          }
+        ]
+      },
+      "EXIT-C": {
+        "case_id": "EXIT-C",
+        "validator_id": "C",
+        "node_id": "AST-C004",
+        "requested_units": 1,
+        "locked_weight": 1,
+        "chain_coord": "B4/H406/T0",
+        "status": "open",
+        "remaining": 0,
+        "last_effective_day": "2026-12-03",
+        "fully_effective": true,
+        "allocations": [
+          {
+            "case_id": "EXIT-C",
+            "validator_id": "C",
+            "node_id": "AST-C004",
+            "chain_coord": "B4/H406/T0",
+            "day": "2026-12-03",
+            "units": 1,
+            "sequence": 3,
+            "remaining_before": 1,
+            "remaining_after": 0
+          }
+        ]
+      },
+      "EXIT-E": {
+        "case_id": "EXIT-E",
+        "validator_id": "E",
+        "node_id": "AST-E007",
+        "requested_units": 1,
+        "locked_weight": 1,
+        "chain_coord": "B4/H408/T0",
+        "status": "open",
+        "remaining": 0,
+        "last_effective_day": "2026-12-03",
+        "fully_effective": true,
+        "allocations": [
+          {
+            "case_id": "EXIT-E",
+            "validator_id": "E",
+            "node_id": "AST-E007",
+            "chain_coord": "B4/H408/T0",
+            "day": "2026-12-03",
+            "units": 1,
+            "sequence": 4,
+            "remaining_before": 1,
+            "remaining_after": 0
+          }
+        ]
+      }
+    },
+    "days": [
+      {
+        "day": "2026-12-02",
+        "quota_total": 5,
+        "quota_used": 5,
+        "quota_remaining": 0,
+        "queue_head_case_id": "EXIT-C",
+        "allocations": [
+          {
+            "case_id": "EXIT-A",
+            "validator_id": "A",
+            "node_id": "AST-A001",
+            "chain_coord": "B4/H401/T0",
+            "day": "2026-12-02",
+            "units": 2,
+            "sequence": 1,
+            "remaining_before": 2,
+            "remaining_after": 0
+          },
+          {
+            "case_id": "EXIT-B",
+            "validator_id": "B",
+            "node_id": "AST-B002",
+            "chain_coord": "B4/H403/T0",
+            "day": "2026-12-02",
+            "units": 3,
+            "sequence": 2,
+            "remaining_before": 3,
+            "remaining_after": 0
+          }
+        ],
+        "end_effective_weights": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "E": 1
+        },
+        "notes": []
+      },
+      {
+        "day": "2026-12-03",
+        "quota_total": 5,
+        "quota_used": 2,
+        "quota_remaining": 3,
+        "queue_head_case_id": null,
+        "allocations": [
+          {
+            "case_id": "EXIT-C",
+            "validator_id": "C",
+            "node_id": "AST-C004",
+            "chain_coord": "B4/H406/T0",
+            "day": "2026-12-03",
+            "units": 1,
+            "sequence": 3,
+            "remaining_before": 1,
+            "remaining_after": 0
+          },
+          {
+            "case_id": "EXIT-E",
+            "validator_id": "E",
+            "node_id": "AST-E007",
+            "chain_coord": "B4/H408/T0",
+            "day": "2026-12-03",
+            "units": 1,
+            "sequence": 4,
+            "remaining_before": 1,
+            "remaining_after": 0
+          }
+        ],
+        "end_effective_weights": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "E": 0
+        },
+        "notes": []
+      }
+    ],
+    "detail_rows": [
+      {
+        "effective_day": "2026-12-02",
+        "sequence": 1,
+        "case_id": "EXIT-A",
+        "validator_id": "A",
+        "node_id": "AST-A001",
+        "chain_order": "B4/H401/T0",
+        "allocated_units": 2,
+        "remaining_after": 0,
+        "day_end_effective_weight": 0
+      },
+      {
+        "effective_day": "2026-12-02",
+        "sequence": 2,
+        "case_id": "EXIT-B",
+        "validator_id": "B",
+        "node_id": "AST-B002",
+        "chain_order": "B4/H403/T0",
+        "allocated_units": 3,
+        "remaining_after": 0,
+        "day_end_effective_weight": 0
+      },
+      {
+        "effective_day": "2026-12-03",
+        "sequence": 3,
+        "case_id": "EXIT-C",
+        "validator_id": "C",
+        "node_id": "AST-C004",
+        "chain_order": "B4/H406/T0",
+        "allocated_units": 1,
+        "remaining_after": 0,
+        "day_end_effective_weight": 0
+      },
+      {
+        "effective_day": "2026-12-03",
+        "sequence": 4,
+        "case_id": "EXIT-E",
+        "validator_id": "E",
+        "node_id": "AST-E007",
+        "chain_order": "B4/H408/T0",
+        "allocated_units": 1,
+        "remaining_after": 0,
+        "day_end_effective_weight": 0
+      }
+    ]
+  },
+  "recycling": {
+    "batch_id": "FINAL-NIGHT-2",
+    "night": "2026-12-03T22:00:00+08:00",
+    "strategy": "late-confirm-optimal",
+    "selected_node_ids": [
+      "AST-A001",
+      "AST-B002",
+      "AST-C004"
+    ],
+    "total_price": 390,
+    "retained_spares": {
+      "group:G1": [
+        "AST-H003"
+      ],
+      "group:G2": [
+        "AST-H003"
+      ],
+      "group:G3": [
+        "AST-E007"
+      ],
+      "branch:BR-1": [
+        "AST-H003"
+      ],
+      "branch:BR-2": [
+        "AST-D005"
+      ],
+      "branch:BR-3": [
+        "AST-E007"
+      ]
+    },
+    "violations": [],
+    "version": 2,
+    "committed_at": "2026-12-03T22:30:00+08:00",
+    "price_by_node": {
+      "AST-A001": 120,
+      "AST-B002": 120,
+      "AST-C004": 150,
+      "AST-E007": 500
+    }
+  }
+}
