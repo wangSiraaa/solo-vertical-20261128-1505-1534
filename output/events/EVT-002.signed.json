@@ -1,0 +1,167 @@
+{
+  "document_type": "default_event_allocation",
+  "cycle_id": "COURSE-2026-W49",
+  "event_id": "EVT-002",
+  "event_sequence": 2,
+  "name": "第二次连续违约：戊柜违约（题设第三张追缴情景）",
+  "occurred_at": "2026-12-02T09:00:00+08:00",
+  "due_at": "2026-12-02T17:00:00+08:00",
+  "defaulter_id": "WU-02",
+  "survivor_ids": [
+    "A",
+    "B"
+  ],
+  "registration": {
+    "confirmed_loss": "26",
+    "defaulter_margin_registered": "5",
+    "clearing_house_special_registered": "7",
+    "clearing_house_special_available_before": "14"
+  },
+  "allocation": {
+    "confirmed_loss": "26",
+    "layer_order": [
+      "defaulter_margin",
+      "clearing_house_special_fund",
+      "surviving_member_prepaid_balances"
+    ],
+    "defaulter_margin": {
+      "available": "5",
+      "applied": "5",
+      "unused": "0",
+      "remaining_loss_after": "21"
+    },
+    "clearing_house_special_fund": {
+      "available": "7",
+      "applied": "7",
+      "unused": "0",
+      "remaining_loss_after": "14"
+    },
+    "prepay_layer": {
+      "total_balance_before": "6",
+      "consumed_total": "6",
+      "remaining_total_after": "0",
+      "shares": [
+        {
+          "member_id": "A",
+          "balance_before": "4",
+          "prepay_share_weight": "4",
+          "consumed": "4",
+          "balance_after": "0"
+        },
+        {
+          "member_id": "B",
+          "balance_before": "2",
+          "prepay_share_weight": "2",
+          "consumed": "2",
+          "balance_after": "0"
+        }
+      ]
+    },
+    "assessment_gap": "8"
+  },
+  "assessment": {
+    "gap": "8",
+    "method": "positive_pre_registered_weights_with_iterative_cap_redistribution",
+    "weights": {
+      "A": "1",
+      "B": "1"
+    },
+    "cap_remaining_before": {
+      "A": "3",
+      "B": "9"
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "active": [
+          "A",
+          "B"
+        ],
+        "remaining_gap_before": "8",
+        "weight_sum": "2",
+        "provisional_shares": {
+          "A": "4",
+          "B": "4"
+        },
+        "cap_remaining_before_round": {
+          "A": "3",
+          "B": "9"
+        },
+        "capped": [
+          "A"
+        ],
+        "assigned_now": {
+          "A": "3"
+        },
+        "remaining_gap_after": "5",
+        "outcome": "cap_hit_redistribute"
+      },
+      {
+        "round": 2,
+        "active": [
+          "B"
+        ],
+        "remaining_gap_before": "5",
+        "weight_sum": "1",
+        "provisional_shares": {
+          "B": "5"
+        },
+        "cap_remaining_before_round": {
+          "B": "9"
+        },
+        "capped": [],
+        "assigned_now": {
+          "B": "5"
+        },
+        "remaining_gap_after": "0",
+        "outcome": "proportional_final"
+      }
+    ],
+    "orders": [
+      {
+        "member_id": "A",
+        "weight": "1",
+        "cap_remaining_before": "3",
+        "allocated_amount": "3",
+        "cap_remaining_after": "0",
+        "cap_binding": true
+      },
+      {
+        "member_id": "B",
+        "weight": "1",
+        "cap_remaining_before": "9",
+        "allocated_amount": "5",
+        "cap_remaining_after": "4",
+        "cap_binding": false
+      }
+    ],
+    "unissued_shortfall": "0",
+    "fully_allocated": true
+  },
+  "issued_call_ids": [
+    "CALL-002-A",
+    "CALL-002-B"
+  ],
+  "cap_state_after": {
+    "A": {
+      "cap_total": "8",
+      "cap_used": "8",
+      "cap_remaining": "0",
+      "prepay_balance": "0"
+    },
+    "B": {
+      "cap_total": "14",
+      "cap_used": "10",
+      "cap_remaining": "4",
+      "prepay_balance": "0"
+    }
+  },
+  "notes": "保证金5与本级专款7恰好覆盖12，残余损失14；预付层4/2耗尽后缺口8。",
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "signer": "CLEARING-HOUSE-LOCAL",
+    "key_id": "clearing-drill-hmac",
+    "canonical_sha256": "06300c2c041e9d5e4be0eb53f09fb0ec8c8e7eeedf45bfcf3a436259ae048dcf",
+    "hmac_sha256": "467364234bf03bb32ccc13beaa424ab676e7bad4815c687400883f799f3cd2d4"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "document_type": "clearing_house_signed_daily_member_account",
+  "statement_id": "DAY-STMT-20261201",
+  "cycle_id": "COURSE-2026-W49",
+  "date": "2026-12-01",
+  "receipt_cutoff": "2026-12-01T17:00:00+08:00",
+  "generated_at": "2026-12-01T17:30:00+08:00",
+  "signer_software": "CLEARING-HOUSE-LOCAL-DAY-CLOSER",
+  "reconciliation_rule": "Daily scope is bounded by receipt cutoff; later actual arrivals are posted to their own arrival-date account. Cap-shortfall unissued and issued-but-unpaid are kept as separate categories.",
+  "members": [
+    {
+      "member_id": "A",
+      "display_name": "甲",
+      "date": "2026-12-01",
+      "day_confirmed_collected": "5",
+      "day_returns": "0",
+      "day_net_confirmed_collected": "5",
+      "day_in_transit_reported": "0",
+      "day_arrival_event_ids": [
+        "ARR-RCP-APR-20261201-A-001"
+      ],
+      "cycle_call_total_issued": "5",
+      "cycle_confirmed_paid": "5",
+      "cycle_in_transit": "0",
+      "issued_but_unpaid": "0",
+      "cycle_cap_total": "8",
+      "cycle_cap_used_including_unpaid_orders": "5",
+      "cycle_cap_remaining": "3",
+      "prepay_balance_now": "0",
+      "call_ids": [
+        "CALL-001-A"
+      ]
+    },
+    {
+      "member_id": "B",
+      "display_name": "乙",
+      "date": "2026-12-01",
+      "day_confirmed_collected": "5",
+      "day_returns": "0",
+      "day_net_confirmed_collected": "5",
+      "day_in_transit_reported": "0",
+      "day_arrival_event_ids": [
+        "ARR-RCP-APR-20261201-B-001"
+      ],
+      "cycle_call_total_issued": "5",
+      "cycle_confirmed_paid": "5",
+      "cycle_in_transit": "0",
+      "issued_but_unpaid": "0",
+      "cycle_cap_total": "14",
+      "cycle_cap_used_including_unpaid_orders": "5",
+      "cycle_cap_remaining": "9",
+      "prepay_balance_now": "0",
+      "call_ids": [
+        "CALL-001-B"
+      ]
+    }
+  ],
+  "totals": {
+    "day_confirmed_collected": "10",
+    "day_returns": "0",
+    "day_net_confirmed_collected": "10",
+    "day_in_transit_reported": "0",
+    "cycle_issued_but_unpaid": "0",
+    "cycle_cap_shortfall_unissued": "0"
+  },
+  "cap_shortfall_unissued": [],
+  "fund": {
+    "currency": "CNY",
+    "caliber": "actual confirmed balances only; in-transit, unpaid calls and unissued cap shortfall are excluded",
+    "clearing_house_special_balance": "14",
+    "surviving_prepaid_layer_balance": "0",
+    "prepaid_balance_by_member": {
+      "A": "0",
+      "B": "0"
+    },
+    "confirmed_assessment_cash_received": "10",
+    "fund_true_liquid_available": "24",
+    "assessment_in_transit_not_yet_arrived": "0",
+    "assessment_issued_total": "10",
+    "issued_but_unpaid_total": "0",
+    "cap_shortfall_unissued_total": "0",
+    "not_counted_as_usable": {
+      "in_transit": "0",
+      "issued_but_unpaid": "0",
+      "cap_insufficient_unissued": "0"
+    }
+  },
+  "imported_manifests": [
+    {
+      "manifest_id": "MF-TREASURY-A-20261201",
+      "cabinet_id": "TREASURY-A",
+      "report_date": "2026-12-01",
+      "verified_signature": true,
+      "duplicate_receipts": 0,
+      "arrivals_posted": 1
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261201",
+      "cabinet_id": "TREASURY-B",
+      "report_date": "2026-12-01",
+      "verified_signature": true,
+      "duplicate_receipts": 0,
+      "arrivals_posted": 1
+    }
+  ],
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "signer": "CLEARING-HOUSE-LOCAL-DAY-CLOSER",
+    "key_id": "clearing-daily-hmac",
+    "canonical_sha256": "75baf37519148820a687c49cdb208a6beb5201e0d554d866b8a5d0c20cede521",
+    "hmac_sha256": "87fadde0dffaa938dae00d34b40e9ec39648a204c2e57f74ec4a2106af84ea04"
+  }
+}

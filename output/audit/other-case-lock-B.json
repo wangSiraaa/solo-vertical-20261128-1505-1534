@@ -1,0 +1,10 @@
+{
+  "lock_id": "LOCK-OTHER-ALPHA-01",
+  "cabinet_id": "TREASURY-B",
+  "member_id": "B",
+  "case_id": "OTHER-CASE-ALPHA",
+  "amount": "2",
+  "created_at": "2026-12-02T08:20:00+08:00",
+  "status": "locked",
+  "reason": "cash previously earmarked for another case"
+}

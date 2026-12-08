@@ -1,0 +1,131 @@
+{
+  "document_type": "clearing_house_signed_daily_member_account",
+  "statement_id": "DAY-STMT-20261202",
+  "cycle_id": "COURSE-2026-W49",
+  "date": "2026-12-02",
+  "receipt_cutoff": "2026-12-02T17:00:00+08:00",
+  "generated_at": "2026-12-02T17:30:00+08:00",
+  "signer_software": "CLEARING-HOUSE-LOCAL-DAY-CLOSER",
+  "reconciliation_rule": "Daily scope is bounded by receipt cutoff; later actual arrivals are posted to their own arrival-date account. Cap-shortfall unissued and issued-but-unpaid are kept as separate categories.",
+  "members": [
+    {
+      "member_id": "A",
+      "display_name": "甲",
+      "date": "2026-12-02",
+      "day_confirmed_collected": "3",
+      "day_returns": "0",
+      "day_net_confirmed_collected": "3",
+      "day_in_transit_reported": "0",
+      "day_arrival_event_ids": [
+        "ARR-RCP-APR-20261202-A-001"
+      ],
+      "cycle_call_total_issued": "8",
+      "cycle_confirmed_paid": "8",
+      "cycle_in_transit": "0",
+      "issued_but_unpaid": "0",
+      "cycle_cap_total": "8",
+      "cycle_cap_used_including_unpaid_orders": "8",
+      "cycle_cap_remaining": "0",
+      "prepay_balance_now": "0",
+      "call_ids": [
+        "CALL-001-A",
+        "CALL-002-A"
+      ]
+    },
+    {
+      "member_id": "B",
+      "display_name": "乙",
+      "date": "2026-12-02",
+      "day_confirmed_collected": "3",
+      "day_returns": "0",
+      "day_net_confirmed_collected": "3",
+      "day_in_transit_reported": "0",
+      "day_arrival_event_ids": [
+        "ARR-RCP-APR-20261202-B-001"
+      ],
+      "cycle_call_total_issued": "10",
+      "cycle_confirmed_paid": "8",
+      "cycle_in_transit": "0",
+      "issued_but_unpaid": "2",
+      "cycle_cap_total": "14",
+      "cycle_cap_used_including_unpaid_orders": "10",
+      "cycle_cap_remaining": "4",
+      "prepay_balance_now": "0",
+      "call_ids": [
+        "CALL-001-B",
+        "CALL-002-B"
+      ]
+    }
+  ],
+  "totals": {
+    "day_confirmed_collected": "6",
+    "day_returns": "0",
+    "day_net_confirmed_collected": "6",
+    "day_in_transit_reported": "0",
+    "cycle_issued_but_unpaid": "2",
+    "cycle_cap_shortfall_unissued": "0"
+  },
+  "cap_shortfall_unissued": [],
+  "fund": {
+    "currency": "CNY",
+    "caliber": "actual confirmed balances only; in-transit, unpaid calls and unissued cap shortfall are excluded",
+    "clearing_house_special_balance": "7",
+    "surviving_prepaid_layer_balance": "0",
+    "prepaid_balance_by_member": {
+      "A": "0",
+      "B": "0"
+    },
+    "confirmed_assessment_cash_received": "16",
+    "fund_true_liquid_available": "23",
+    "assessment_in_transit_not_yet_arrived": "0",
+    "assessment_issued_total": "18",
+    "issued_but_unpaid_total": "2",
+    "cap_shortfall_unissued_total": "0",
+    "not_counted_as_usable": {
+      "in_transit": "0",
+      "issued_but_unpaid": "2",
+      "cap_insufficient_unissued": "0"
+    }
+  },
+  "imported_manifests": [
+    {
+      "manifest_id": "MF-TREASURY-A-20261202",
+      "cabinet_id": "TREASURY-A",
+      "report_date": "2026-12-02",
+      "verified_signature": true,
+      "duplicate_receipts": 0,
+      "arrivals_posted": 1
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261202",
+      "cabinet_id": "TREASURY-B",
+      "report_date": "2026-12-02",
+      "verified_signature": true,
+      "duplicate_receipts": 0,
+      "arrivals_posted": 1
+    },
+    {
+      "manifest_id": "MF-TREASURY-A-20261202",
+      "cabinet_id": "TREASURY-A",
+      "report_date": "2026-12-02",
+      "verified_signature": true,
+      "duplicate_receipts": 1,
+      "arrivals_posted": 0
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261202",
+      "cabinet_id": "TREASURY-B",
+      "report_date": "2026-12-02",
+      "verified_signature": true,
+      "duplicate_receipts": 1,
+      "arrivals_posted": 0
+    }
+  ],
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "signer": "CLEARING-HOUSE-LOCAL-DAY-CLOSER",
+    "key_id": "clearing-daily-hmac",
+    "canonical_sha256": "1733dd462c36a4f347cacada2683d2bc30a42d1b56adb023a2e7908387bcc58d",
+    "hmac_sha256": "f516f096978e833692a48ba6bbb1a3216e04edb5fc1a849a7be8aa59b17fa0d7"
+  }
+}

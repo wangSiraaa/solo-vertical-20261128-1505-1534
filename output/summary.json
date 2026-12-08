@@ -1,0 +1,234 @@
+{
+  "cycle_id": "COURSE-2026-W49",
+  "output_dir": "/workspace/output",
+  "expected_canonical_orders": {
+    "base": [
+      [
+        "A",
+        "3"
+      ],
+      [
+        "B",
+        "5"
+      ]
+    ],
+    "loss_two_less": [
+      [
+        "A",
+        "3"
+      ],
+      [
+        "B",
+        "3"
+      ]
+    ]
+  },
+  "events": [
+    {
+      "event_id": "EVT-001",
+      "name": "第一次连续违约：丁柜违约",
+      "issued_call_ids": [
+        "CALL-001-A",
+        "CALL-001-B"
+      ],
+      "unissued_shortfall": "0"
+    },
+    {
+      "event_id": "EVT-002",
+      "name": "第二次连续违约：戊柜违约（题设第三张追缴情景）",
+      "issued_call_ids": [
+        "CALL-002-A",
+        "CALL-002-B"
+      ],
+      "unissued_shortfall": "0"
+    }
+  ],
+  "final_call_status": {
+    "CALL-001-A": {
+      "member_id": "A",
+      "amount": "5",
+      "paid_confirmed": "5",
+      "in_transit": "0",
+      "status": "paid"
+    },
+    "CALL-001-B": {
+      "member_id": "B",
+      "amount": "5",
+      "paid_confirmed": "5",
+      "in_transit": "0",
+      "status": "paid"
+    },
+    "CALL-002-A": {
+      "member_id": "A",
+      "amount": "3",
+      "paid_confirmed": "3",
+      "in_transit": "0",
+      "status": "paid"
+    },
+    "CALL-002-B": {
+      "member_id": "B",
+      "amount": "5",
+      "paid_confirmed": "5",
+      "in_transit": "0",
+      "status": "paid"
+    }
+  },
+  "final_fund": {
+    "house_special_balance": "7",
+    "prepay_balances": {
+      "A": "0",
+      "B": "0"
+    },
+    "cap_used": {
+      "A": "8",
+      "B": "10"
+    },
+    "cap_total": {
+      "A": "8",
+      "B": "14"
+    }
+  },
+  "import_batches": [
+    {
+      "manifest_id": "MF-TREASURY-A-20261201",
+      "report_date": "2026-12-01",
+      "cabinet_id": "TREASURY-A",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 1,
+      "duplicate_receipts": 0,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 1,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261201",
+      "report_date": "2026-12-01",
+      "cabinet_id": "TREASURY-B",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 1,
+      "duplicate_receipts": 0,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 1,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-A-20261202",
+      "report_date": "2026-12-02",
+      "cabinet_id": "TREASURY-A",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 1,
+      "duplicate_receipts": 0,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 1,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261202",
+      "report_date": "2026-12-02",
+      "cabinet_id": "TREASURY-B",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 1,
+      "duplicate_receipts": 0,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 1,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-A-20261202",
+      "report_date": "2026-12-02",
+      "cabinet_id": "TREASURY-A",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 0,
+      "duplicate_receipts": 1,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 0,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261202",
+      "report_date": "2026-12-02",
+      "cabinet_id": "TREASURY-B",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 0,
+      "duplicate_receipts": 1,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 0,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    },
+    {
+      "manifest_id": "MF-TREASURY-B-20261203",
+      "report_date": "2026-12-03",
+      "cabinet_id": "TREASURY-B",
+      "verified_signature": true,
+      "receipt_count": 1,
+      "new_receipts": 1,
+      "duplicate_receipts": 0,
+      "duplicate_appropriation_deliveries": 0,
+      "arrivals_posted": 1,
+      "returns_posted": 0,
+      "in_transit_records": 0,
+      "stale_transit_after_arrival": 0,
+      "conflicts": []
+    }
+  ],
+  "live_request_blocked": {
+    "cabinet_id": "TREASURY-A",
+    "member_id": "A",
+    "date": "2026-12-02",
+    "request_route": "clearing_house_daily_receipt_request",
+    "error": "TREASURY-A cannot answer receipt request at close; a previously delivered signed daily manifest remains usable",
+    "delivered_manifest_before_disconnect": "MF-TREASURY-A-20261202",
+    "same_day_reconciliation": "use_imported_signed_manifest",
+    "rule": "live request waits for cabinet response; delivered manifest remains valid"
+  },
+  "statements": [
+    {
+      "statement_id": "DAY-STMT-20261201",
+      "date": "2026-12-01",
+      "signature_present": true
+    },
+    {
+      "statement_id": "DAY-STMT-20261202",
+      "date": "2026-12-02",
+      "signature_present": true
+    },
+    {
+      "statement_id": "DAY-STMT-20261203",
+      "date": "2026-12-03",
+      "signature_present": true
+    }
+  ],
+  "assertions_passed": [
+    "canonical base allocates A=3 B=5",
+    "loss-minus-two allocates A=3 B=3",
+    "E2 B day-one confirmed paid=3 and unpaid=2",
+    "duplicate manifest import does not double-post",
+    "Dec3 makeup APR=2 closes CALL-002-B",
+    "all-cap boundary records 6 unissued shortfall without next-cycle cap",
+    "all three daily statements are HMAC-signed"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "document_type": "treasury_daily_signed_manifest",
+  "manifest_id": "MF-TREASURY-A-20261202",
+  "cycle_id": "COURSE-2026-W49",
+  "cabinet_id": "TREASURY-A",
+  "member_id": "A",
+  "report_date": "2026-12-02",
+  "receipt_cutoff": "2026-12-02T17:00:00+08:00",
+  "signer_software": "TREASURY-A-LOCAL-SIGNER",
+  "receipts": [
+    {
+      "receipt_id": "RCP-APR-20261202-A-001",
+      "appropriation_id": "APR-20261202-A-001",
+      "cabinet_id": "TREASURY-A",
+      "member_id": "A",
+      "call_id": "CALL-002-A",
+      "event_id": "EVT-002",
+      "amount": "3",
+      "status": "arrived",
+      "receipt_time": "2026-12-02T10:15:00+08:00",
+      "arrival_date": "2026-12-02",
+      "report_date": "2026-12-02",
+      "source": "treasury_local_receipt"
+    }
+  ],
+  "manifest_note": "Contains confirmed arrivals and in-transit receipts bounded by cutoff.",
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "signer": "TREASURY-A-LOCAL-SIGNER",
+    "key_id": "TREASURY-A",
+    "canonical_sha256": "fa58ac4146d3348a72edf6d5a91b50c4a47c4d64499c953fb1e24bcd75cc5684",
+    "hmac_sha256": "0439d1bc395d8bf75ea34a4331f5ae4ad485d3a408e86ceba19c32488b16c4b8"
+  }
+}
