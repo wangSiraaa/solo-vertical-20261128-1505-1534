@@ -1,0 +1,30 @@
+{
+  "corrections": [
+    {
+      "correction_id": "CORR-PRICE-X-5",
+      "kind": "price",
+      "target_instrument": "SYN-X",
+      "field": "net_unit",
+      "old_value": 6,
+      "value": 5,
+      "source_file": "source_files/verified_pressure_update_20261202.json",
+      "source_title": "已核压力表更正单：X 净回款 6→5",
+      "recorded_at": "2026-12-02T09:10:00+08:00",
+      "authority": "SOURCE_FILE",
+      "reason": "来源文件对已核压力表中 X 的净回款作更正，仅 X 下调为 5；Y 仍为 4。"
+    },
+    {
+      "correction_id": "CORR-LIAB-C1-7",
+      "kind": "obligation",
+      "target_id": "O-C1-1",
+      "field": "amount",
+      "old_value": 6,
+      "value": 7,
+      "source_file": "source_files/liability_correction_20261202.json",
+      "source_title": "来源付款更正函：已批准负债数 6→7",
+      "recorded_at": "2026-12-02T09:20:00+08:00",
+      "authority": "SOURCE_FILE",
+      "reason": "来源文件可对已经批准的负债数更正：O-C1-1 由 6 元更正为 7 元，批准原值保留可回查。"
+    }
+  ]
+}

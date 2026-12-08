@@ -1,0 +1,5 @@
+{
+  "note": "复核员另录的新价格与新质押记录追加于此（CLI review 命令写入；测试使用临时路径）。批准数据永不被就地改写。",
+  "price_overrides": [],
+  "pledge_records": []
+}

@@ -1,0 +1,17 @@
+{
+  "table_id": "PP-APPROVED-2026-12",
+  "title": "批准的合成单价压力表（强制退仓压力情景）",
+  "approved_at": "2026-12-01T18:00:00+08:00",
+  "currency": "CNY",
+  "unit": "元/单位（已为批准口径的单位净回款）",
+  "note": "本表为研究员获批准使用的合成单价压力表；任何更正必须经 corrections 或复核员留痕覆盖，不得就地改写批准值。",
+  "rows": [
+    {"instrument": "SYN-X", "name": "合成头寸 X", "net_unit": 6},
+    {"instrument": "SYN-Y", "name": "合成头寸 Y", "net_unit": 4},
+    {"instrument": "SYN-P", "name": "成对归还腿 P", "net_unit": 3},
+    {"instrument": "SYN-Q", "name": "成对归还腿 Q", "net_unit": 5},
+    {"instrument": "SYN-A", "name": "时序独立腿 A", "net_unit": 4},
+    {"instrument": "SYN-B", "name": "时序独立腿 B", "net_unit": 4},
+    {"instrument": "SYN-Z", "name": "互抵合成券 Z（多/空同券）", "net_unit": 6}
+  ]
+}
