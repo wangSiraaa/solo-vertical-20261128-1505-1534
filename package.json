@@ -1,0 +1,14 @@
+{
+  "name": "closed-fund-distribution-ledger",
+  "version": "1.0.0",
+  "description": "虚构封闭基金：现金分配（普通收益/资本返还）、构成更正与处置收益联",
+  "type": "module",
+  "scripts": {
+    "start": "node scenarios/main.js",
+    "acceptance": "node scenarios/acceptance.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
