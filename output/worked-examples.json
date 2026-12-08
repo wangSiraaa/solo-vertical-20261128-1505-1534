@@ -1,0 +1,543 @@
+{
+  "base_full_payment": {
+    "title": "题设标准算例：损失14、预付4/2、剩余上限3/9",
+    "loss": "14",
+    "prepay": {
+      "A": "4",
+      "B": "2"
+    },
+    "residual_loss_after_first_two_layers": "14",
+    "prepay_input": {
+      "A": "4",
+      "B": "2"
+    },
+    "cap_remaining_input": {
+      "A": "3",
+      "B": "9"
+    },
+    "allocation": {
+      "confirmed_loss": "14",
+      "layer_order": [
+        "defaulter_margin",
+        "clearing_house_special_fund",
+        "surviving_member_prepaid_balances"
+      ],
+      "defaulter_margin": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "14"
+      },
+      "clearing_house_special_fund": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "14"
+      },
+      "prepay_layer": {
+        "total_balance_before": "6",
+        "consumed_total": "6",
+        "remaining_total_after": "0",
+        "shares": [
+          {
+            "member_id": "A",
+            "balance_before": "4",
+            "prepay_share_weight": "4",
+            "consumed": "4",
+            "balance_after": "0"
+          },
+          {
+            "member_id": "B",
+            "balance_before": "2",
+            "prepay_share_weight": "2",
+            "consumed": "2",
+            "balance_after": "0"
+          }
+        ]
+      },
+      "assessment_gap": "8",
+      "assessment": {
+        "gap": "8",
+        "method": "positive_pre_registered_weights_with_iterative_cap_redistribution",
+        "weights": {
+          "A": "1",
+          "B": "1"
+        },
+        "cap_remaining_before": {
+          "A": "3",
+          "B": "9"
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "active": [
+              "A",
+              "B"
+            ],
+            "remaining_gap_before": "8",
+            "weight_sum": "2",
+            "provisional_shares": {
+              "A": "4",
+              "B": "4"
+            },
+            "cap_remaining_before_round": {
+              "A": "3",
+              "B": "9"
+            },
+            "capped": [
+              "A"
+            ],
+            "assigned_now": {
+              "A": "3"
+            },
+            "remaining_gap_after": "5",
+            "outcome": "cap_hit_redistribute"
+          },
+          {
+            "round": 2,
+            "active": [
+              "B"
+            ],
+            "remaining_gap_before": "5",
+            "weight_sum": "1",
+            "provisional_shares": {
+              "B": "5"
+            },
+            "cap_remaining_before_round": {
+              "B": "9"
+            },
+            "capped": [],
+            "assigned_now": {
+              "B": "5"
+            },
+            "remaining_gap_after": "0",
+            "outcome": "proportional_final"
+          }
+        ],
+        "orders": [
+          {
+            "member_id": "A",
+            "weight": "1",
+            "cap_remaining_before": "3",
+            "allocated_amount": "3",
+            "cap_remaining_after": "0",
+            "cap_binding": true
+          },
+          {
+            "member_id": "B",
+            "weight": "1",
+            "cap_remaining_before": "9",
+            "allocated_amount": "5",
+            "cap_remaining_after": "4",
+            "cap_binding": false
+          }
+        ],
+        "unissued_shortfall": "0",
+        "fully_allocated": true
+      }
+    }
+  },
+  "loss_two_less": {
+    "title": "确认损失少2：残余12，追加改为甲3乙3",
+    "loss": "12",
+    "prepay": {
+      "A": "4",
+      "B": "2"
+    },
+    "residual_loss_after_first_two_layers": "12",
+    "prepay_input": {
+      "A": "4",
+      "B": "2"
+    },
+    "cap_remaining_input": {
+      "A": "3",
+      "B": "9"
+    },
+    "allocation": {
+      "confirmed_loss": "12",
+      "layer_order": [
+        "defaulter_margin",
+        "clearing_house_special_fund",
+        "surviving_member_prepaid_balances"
+      ],
+      "defaulter_margin": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "12"
+      },
+      "clearing_house_special_fund": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "12"
+      },
+      "prepay_layer": {
+        "total_balance_before": "6",
+        "consumed_total": "6",
+        "remaining_total_after": "0",
+        "shares": [
+          {
+            "member_id": "A",
+            "balance_before": "4",
+            "prepay_share_weight": "4",
+            "consumed": "4",
+            "balance_after": "0"
+          },
+          {
+            "member_id": "B",
+            "balance_before": "2",
+            "prepay_share_weight": "2",
+            "consumed": "2",
+            "balance_after": "0"
+          }
+        ]
+      },
+      "assessment_gap": "6",
+      "assessment": {
+        "gap": "6",
+        "method": "positive_pre_registered_weights_with_iterative_cap_redistribution",
+        "weights": {
+          "A": "1",
+          "B": "1"
+        },
+        "cap_remaining_before": {
+          "A": "3",
+          "B": "9"
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "active": [
+              "A",
+              "B"
+            ],
+            "remaining_gap_before": "6",
+            "weight_sum": "2",
+            "provisional_shares": {
+              "A": "3",
+              "B": "3"
+            },
+            "cap_remaining_before_round": {
+              "A": "3",
+              "B": "9"
+            },
+            "capped": [
+              "A"
+            ],
+            "assigned_now": {
+              "A": "3"
+            },
+            "remaining_gap_after": "3",
+            "outcome": "cap_hit_redistribute"
+          },
+          {
+            "round": 2,
+            "active": [
+              "B"
+            ],
+            "remaining_gap_before": "3",
+            "weight_sum": "1",
+            "provisional_shares": {
+              "B": "3"
+            },
+            "cap_remaining_before_round": {
+              "B": "9"
+            },
+            "capped": [],
+            "assigned_now": {
+              "B": "3"
+            },
+            "remaining_gap_after": "0",
+            "outcome": "proportional_final"
+          }
+        ],
+        "orders": [
+          {
+            "member_id": "A",
+            "weight": "1",
+            "cap_remaining_before": "3",
+            "allocated_amount": "3",
+            "cap_remaining_after": "0",
+            "cap_binding": true
+          },
+          {
+            "member_id": "B",
+            "weight": "1",
+            "cap_remaining_before": "9",
+            "allocated_amount": "3",
+            "cap_remaining_after": "6",
+            "cap_binding": false
+          }
+        ],
+        "unissued_shortfall": "0",
+        "fully_allocated": true
+      }
+    }
+  },
+  "b_lock_partial_then_makeup": {
+    "title": "乙柜5元被别案先锁2：当日实收3、次日补交2",
+    "loss": "14",
+    "prepay": {
+      "A": "4",
+      "B": "2"
+    },
+    "residual_loss_after_first_two_layers": "14",
+    "prepay_input": {
+      "A": "4",
+      "B": "2"
+    },
+    "cap_remaining_input": {
+      "A": "3",
+      "B": "9"
+    },
+    "allocation": {
+      "confirmed_loss": "14",
+      "layer_order": [
+        "defaulter_margin",
+        "clearing_house_special_fund",
+        "surviving_member_prepaid_balances"
+      ],
+      "defaulter_margin": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "14"
+      },
+      "clearing_house_special_fund": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "14"
+      },
+      "prepay_layer": {
+        "total_balance_before": "6",
+        "consumed_total": "6",
+        "remaining_total_after": "0",
+        "shares": [
+          {
+            "member_id": "A",
+            "balance_before": "4",
+            "prepay_share_weight": "4",
+            "consumed": "4",
+            "balance_after": "0"
+          },
+          {
+            "member_id": "B",
+            "balance_before": "2",
+            "prepay_share_weight": "2",
+            "consumed": "2",
+            "balance_after": "0"
+          }
+        ]
+      },
+      "assessment_gap": "8",
+      "assessment": {
+        "gap": "8",
+        "method": "positive_pre_registered_weights_with_iterative_cap_redistribution",
+        "weights": {
+          "A": "1",
+          "B": "1"
+        },
+        "cap_remaining_before": {
+          "A": "3",
+          "B": "9"
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "active": [
+              "A",
+              "B"
+            ],
+            "remaining_gap_before": "8",
+            "weight_sum": "2",
+            "provisional_shares": {
+              "A": "4",
+              "B": "4"
+            },
+            "cap_remaining_before_round": {
+              "A": "3",
+              "B": "9"
+            },
+            "capped": [
+              "A"
+            ],
+            "assigned_now": {
+              "A": "3"
+            },
+            "remaining_gap_after": "5",
+            "outcome": "cap_hit_redistribute"
+          },
+          {
+            "round": 2,
+            "active": [
+              "B"
+            ],
+            "remaining_gap_before": "5",
+            "weight_sum": "1",
+            "provisional_shares": {
+              "B": "5"
+            },
+            "cap_remaining_before_round": {
+              "B": "9"
+            },
+            "capped": [],
+            "assigned_now": {
+              "B": "5"
+            },
+            "remaining_gap_after": "0",
+            "outcome": "proportional_final"
+          }
+        ],
+        "orders": [
+          {
+            "member_id": "A",
+            "weight": "1",
+            "cap_remaining_before": "3",
+            "allocated_amount": "3",
+            "cap_remaining_after": "0",
+            "cap_binding": true
+          },
+          {
+            "member_id": "B",
+            "weight": "1",
+            "cap_remaining_before": "9",
+            "allocated_amount": "5",
+            "cap_remaining_after": "4",
+            "cap_binding": false
+          }
+        ],
+        "unissued_shortfall": "0",
+        "fully_allocated": true
+      }
+    },
+    "payment": {
+      "cabinet_cash": 5,
+      "other_case_prior_lock": 2,
+      "day_one_confirmed_paid": 3,
+      "day_one_unpaid": 2,
+      "next_day_makeup_paid": 2
+    }
+  },
+  "all_caps_boundary": {
+    "title": "边界演练：两户剩余上限均为2，签发4后仍缺6，记上限不足未开",
+    "loss": "12",
+    "prepay": {
+      "A": "1",
+      "B": "1"
+    },
+    "residual_loss_after_first_two_layers": "12",
+    "prepay_input": {
+      "A": "1",
+      "B": "1"
+    },
+    "cap_remaining_input": {
+      "A": "2",
+      "B": "2"
+    },
+    "allocation": {
+      "confirmed_loss": "12",
+      "layer_order": [
+        "defaulter_margin",
+        "clearing_house_special_fund",
+        "surviving_member_prepaid_balances"
+      ],
+      "defaulter_margin": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "12"
+      },
+      "clearing_house_special_fund": {
+        "available": "0",
+        "applied": "0",
+        "unused": "0",
+        "remaining_loss_after": "12"
+      },
+      "prepay_layer": {
+        "total_balance_before": "2",
+        "consumed_total": "2",
+        "remaining_total_after": "0",
+        "shares": [
+          {
+            "member_id": "A",
+            "balance_before": "1",
+            "prepay_share_weight": "1",
+            "consumed": "1",
+            "balance_after": "0"
+          },
+          {
+            "member_id": "B",
+            "balance_before": "1",
+            "prepay_share_weight": "1",
+            "consumed": "1",
+            "balance_after": "0"
+          }
+        ]
+      },
+      "assessment_gap": "10",
+      "assessment": {
+        "gap": "10",
+        "method": "positive_pre_registered_weights_with_iterative_cap_redistribution",
+        "weights": {
+          "A": "1",
+          "B": "1"
+        },
+        "cap_remaining_before": {
+          "A": "2",
+          "B": "2"
+        },
+        "rounds": [
+          {
+            "round": 1,
+            "active": [
+              "A",
+              "B"
+            ],
+            "remaining_gap_before": "10",
+            "weight_sum": "2",
+            "provisional_shares": {
+              "A": "5",
+              "B": "5"
+            },
+            "cap_remaining_before_round": {
+              "A": "2",
+              "B": "2"
+            },
+            "capped": [
+              "A",
+              "B"
+            ],
+            "assigned_now": {
+              "A": "2",
+              "B": "2"
+            },
+            "remaining_gap_after": "6",
+            "outcome": "cap_hit_redistribute"
+          }
+        ],
+        "orders": [
+          {
+            "member_id": "A",
+            "weight": "1",
+            "cap_remaining_before": "2",
+            "allocated_amount": "2",
+            "cap_remaining_after": "0",
+            "cap_binding": true
+          },
+          {
+            "member_id": "B",
+            "weight": "1",
+            "cap_remaining_before": "2",
+            "allocated_amount": "2",
+            "cap_remaining_after": "0",
+            "cap_binding": true
+          }
+        ],
+        "unissued_shortfall": "6",
+        "fully_allocated": false
+      }
+    }
+  }
+}

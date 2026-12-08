@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "TOPUP-20261201-A",
+    "cycle_id": "COURSE-2026-W49",
+    "member_id": "A",
+    "amount": "4",
+    "date": "2026-12-01",
+    "source": "第一次违约后成员补足预付层（课程演练凭证）",
+    "prepay_balance_after": "4"
+  },
+  {
+    "document_id": "TOPUP-20261201-B",
+    "cycle_id": "COURSE-2026-W49",
+    "member_id": "B",
+    "amount": "2",
+    "date": "2026-12-01",
+    "source": "第一次违约后成员补足预付层（课程演练凭证）",
+    "prepay_balance_after": "2"
+  }
+]
