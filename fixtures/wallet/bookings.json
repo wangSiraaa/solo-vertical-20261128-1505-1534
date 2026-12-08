@@ -1,0 +1,23 @@
+{
+  "external": [
+    {
+      "owner": 2,
+      "day": 6,
+      "hours": 1,
+      "room": "A"
+    },
+    {
+      "owner": 1,
+      "day": 7,
+      "hours": 1,
+      "room": "A"
+    }
+  ],
+  "shift": {
+    "owner": 2,
+    "from_day": 6,
+    "to_day": 8,
+    "to_room": "B"
+  },
+  "visit_hours": 1
+}
