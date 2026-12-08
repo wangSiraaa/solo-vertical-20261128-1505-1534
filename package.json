@@ -1,0 +1,11 @@
+{
+  "name": "dao-delegation-fee-drill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "教学 DAO：委托治理快照表决 + 商户收费服务升级演练",
+  "scripts": {
+    "test": "node --test test/",
+    "run": "node src/run.js"
+  }
+}

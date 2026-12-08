@@ -1,0 +1,9 @@
+height,op,owner,target,value,scope
+0,mint,A,,3,
+0,mint,B,,2,
+0,mint,C,,1,
+1,delegate,A,B,,all
+2,delegate,A,C,,P
+4,move,A,B,2,
+5,vote,B,no,,P
+5,vote,C,yes,,P

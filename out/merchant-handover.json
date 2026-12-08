@@ -1,0 +1,94 @@
+{
+  "schema": "merchant-ledger-v1",
+  "terms": {
+    "day_ends": [
+      7,
+      8,
+      9
+    ],
+    "prebooked": {
+      "s3": {
+        "rate_bps": 150,
+        "cap": 10
+      }
+    },
+    "method": "per-order rounded down in cents; partial refund releases difference between fee before and after remaining gross"
+  },
+  "ledger": {
+    "instruction": {
+      "proposalId": "P",
+      "rate_bps": 500,
+      "cap": 20,
+      "effective_day": 8
+    },
+    "entries": [
+      {
+        "day": 7,
+        "kind": "sale",
+        "id": "s1",
+        "gross": 300,
+        "table": {
+          "rate_bps": 200,
+          "cap": 12
+        },
+        "source": "current",
+        "fee": 6
+      },
+      {
+        "day": 8,
+        "kind": "sale",
+        "id": "s2",
+        "gross": 700,
+        "table": {
+          "rate_bps": 500,
+          "cap": 20
+        },
+        "source": "instruction:P",
+        "fee": 20
+      },
+      {
+        "day": 9,
+        "kind": "refund",
+        "id": "r1",
+        "ref": "s1",
+        "gross": 100,
+        "table": {
+          "rate_bps": 200,
+          "cap": 12
+        },
+        "source": "receipt:s1",
+        "release": 2
+      },
+      {
+        "day": 9,
+        "kind": "sale",
+        "id": "s3",
+        "gross": 420,
+        "table": {
+          "rate_bps": 150,
+          "cap": 10
+        },
+        "source": "prebooked-lock",
+        "fee": 6
+      }
+    ],
+    "invoices": [
+      {
+        "period_end_day": 7,
+        "receivable_cents": 6,
+        "settled": false
+      },
+      {
+        "period_end_day": 8,
+        "receivable_cents": 20,
+        "settled": false
+      },
+      {
+        "period_end_day": 9,
+        "receivable_cents": 4,
+        "settled": false
+      }
+    ],
+    "total_receivable_cents": 30
+  }
+}

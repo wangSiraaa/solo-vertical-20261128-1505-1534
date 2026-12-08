@@ -1,0 +1,14 @@
+{
+  "id": "P",
+  "snapshot": 3,
+  "quorum": 4,
+  "effective_day": 8,
+  "current": {
+    "rate_bps": 200,
+    "cap": 12
+  },
+  "proposed": {
+    "rate_bps": 500,
+    "cap": 20
+  }
+}
