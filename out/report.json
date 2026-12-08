@@ -1,0 +1,544 @@
+{
+  "regime_selected": "snapshot",
+  "base": {
+    "tally": {
+      "proposalId": "P",
+      "snapshotHeight": 3,
+      "yes": 4,
+      "no": 2,
+      "expressed": 6,
+      "quorum": 4,
+      "passed": true,
+      "reason": "赞成超过反对，且表态权重达到法定数",
+      "breakdown": [
+        {
+          "voter": "C",
+          "choice": "yes",
+          "weight": 4
+        },
+        {
+          "voter": "B",
+          "choice": "no",
+          "weight": 2
+        }
+      ],
+      "abstained": []
+    },
+    "move_checks": [
+      {
+        "event": {
+          "height": 4,
+          "op": "move",
+          "owner": "A",
+          "target": "B",
+          "value": 2,
+          "scope": ""
+        },
+        "ok": true,
+        "note": "快照制：代币未锁，转账放行；买方拿不到该封存快照的票，票力不变"
+      }
+    ],
+    "shop": {
+      "instruction": {
+        "proposalId": "P",
+        "rate_bps": 500,
+        "cap": 20,
+        "effective_day": 8
+      },
+      "entries": [
+        {
+          "day": 7,
+          "kind": "sale",
+          "id": "s1",
+          "gross": 300,
+          "table": {
+            "rate_bps": 200,
+            "cap": 12
+          },
+          "source": "current",
+          "fee": 6
+        },
+        {
+          "day": 8,
+          "kind": "sale",
+          "id": "s2",
+          "gross": 700,
+          "table": {
+            "rate_bps": 500,
+            "cap": 20
+          },
+          "source": "instruction:P",
+          "fee": 20
+        },
+        {
+          "day": 8,
+          "kind": "refund",
+          "id": "r1",
+          "ref": "s1",
+          "gross": 100,
+          "table": {
+            "rate_bps": 200,
+            "cap": 12
+          },
+          "source": "receipt:s1",
+          "release": 2
+        },
+        {
+          "day": 9,
+          "kind": "sale",
+          "id": "s3",
+          "gross": 420,
+          "table": {
+            "rate_bps": 150,
+            "cap": 10
+          },
+          "source": "prebooked-lock",
+          "fee": 6
+        }
+      ],
+      "invoices": [
+        {
+          "period_end_day": 7,
+          "receivable_cents": 6,
+          "settled": false
+        },
+        {
+          "period_end_day": 8,
+          "receivable_cents": 18,
+          "settled": false
+        },
+        {
+          "period_end_day": 9,
+          "receivable_cents": 6,
+          "settled": false
+        }
+      ],
+      "total_receivable_cents": 30
+    }
+  },
+  "locking_comparison": {
+    "move_checks": [
+      {
+        "event": {
+          "height": 4,
+          "op": "move",
+          "owner": "A",
+          "target": "B",
+          "value": 2,
+          "scope": ""
+        },
+        "ok": false,
+        "note": "锁仓制：表决结束高度 5 前代币不可卖出，h4 的转账被拒绝"
+      }
+    ],
+    "tally": true
+  },
+  "mutation_1_delegate_moved_to_snapshot_plus_1": {
+    "retained_snapshot_view": {
+      "tally": {
+        "proposalId": "P",
+        "snapshotHeight": 3,
+        "yes": 4,
+        "no": 2,
+        "expressed": 6,
+        "quorum": 4,
+        "passed": true,
+        "reason": "赞成超过反对，且表态权重达到法定数",
+        "breakdown": [
+          {
+            "voter": "C",
+            "choice": "yes",
+            "weight": 4
+          },
+          {
+            "voter": "B",
+            "choice": "no",
+            "weight": 2
+          }
+        ],
+        "abstained": []
+      },
+      "instruction": {
+        "proposalId": "P",
+        "rate_bps": 500,
+        "cap": 20,
+        "effective_day": 8
+      }
+    },
+    "naive_recompute_view": {
+      "tally": {
+        "proposalId": "P",
+        "snapshotHeight": 3,
+        "yes": 1,
+        "no": 5,
+        "expressed": 6,
+        "quorum": 4,
+        "passed": false,
+        "reason": "反对票不少于赞成票",
+        "breakdown": [
+          {
+            "voter": "B",
+            "choice": "no",
+            "weight": 5
+          },
+          {
+            "voter": "C",
+            "choice": "yes",
+            "weight": 1
+          }
+        ],
+        "abstained": []
+      },
+      "instruction": null
+    },
+    "governance_diff": {
+      "tally": {
+        "from": {
+          "passed": true,
+          "yes": 4,
+          "no": 2,
+          "expressed": 6,
+          "reason": "赞成超过反对，且表态权重达到法定数"
+        },
+        "to": {
+          "passed": false,
+          "yes": 1,
+          "no": 5,
+          "expressed": 6,
+          "reason": "反对票不少于赞成票"
+        }
+      },
+      "instruction": {
+        "from": "P:500bps/cap20@day8",
+        "to": null
+      }
+    }
+  },
+  "mutation_2_refund_crossed_settlement_day": {
+    "ledger_diff_vs_base": {
+      "entryChanges": [
+        {
+          "id": "r1",
+          "kind": "refund",
+          "day": {
+            "from": 8,
+            "to": 9
+          },
+          "periodImpact": {
+            "before": -2,
+            "after": -2
+          },
+          "tableChanged": false
+        }
+      ],
+      "invoiceChanges": [
+        {
+          "period_end_day": 8,
+          "receivable_cents": {
+            "from": 18,
+            "to": 20
+          }
+        },
+        {
+          "period_end_day": 9,
+          "receivable_cents": {
+            "from": 6,
+            "to": 4
+          }
+        }
+      ],
+      "unchanged_periods": [
+        7
+      ],
+      "totalChanged": false,
+      "total": {
+        "from": 30,
+        "to": 30
+      }
+    }
+  },
+  "combined": {
+    "retained_snapshot_view": {
+      "tally": {
+        "proposalId": "P",
+        "snapshotHeight": 3,
+        "yes": 4,
+        "no": 2,
+        "expressed": 6,
+        "quorum": 4,
+        "passed": true,
+        "reason": "赞成超过反对，且表态权重达到法定数",
+        "breakdown": [
+          {
+            "voter": "C",
+            "choice": "yes",
+            "weight": 4
+          },
+          {
+            "voter": "B",
+            "choice": "no",
+            "weight": 2
+          }
+        ],
+        "abstained": []
+      },
+      "shop": {
+        "instruction": {
+          "proposalId": "P",
+          "rate_bps": 500,
+          "cap": 20,
+          "effective_day": 8
+        },
+        "entries": [
+          {
+            "day": 7,
+            "kind": "sale",
+            "id": "s1",
+            "gross": 300,
+            "table": {
+              "rate_bps": 200,
+              "cap": 12
+            },
+            "source": "current",
+            "fee": 6
+          },
+          {
+            "day": 8,
+            "kind": "sale",
+            "id": "s2",
+            "gross": 700,
+            "table": {
+              "rate_bps": 500,
+              "cap": 20
+            },
+            "source": "instruction:P",
+            "fee": 20
+          },
+          {
+            "day": 9,
+            "kind": "refund",
+            "id": "r1",
+            "ref": "s1",
+            "gross": 100,
+            "table": {
+              "rate_bps": 200,
+              "cap": 12
+            },
+            "source": "receipt:s1",
+            "release": 2
+          },
+          {
+            "day": 9,
+            "kind": "sale",
+            "id": "s3",
+            "gross": 420,
+            "table": {
+              "rate_bps": 150,
+              "cap": 10
+            },
+            "source": "prebooked-lock",
+            "fee": 6
+          }
+        ],
+        "invoices": [
+          {
+            "period_end_day": 7,
+            "receivable_cents": 6,
+            "settled": false
+          },
+          {
+            "period_end_day": 8,
+            "receivable_cents": 20,
+            "settled": false
+          },
+          {
+            "period_end_day": 9,
+            "receivable_cents": 4,
+            "settled": false
+          }
+        ],
+        "total_receivable_cents": 30
+      }
+    },
+    "naive_recompute_view": {
+      "tally": {
+        "proposalId": "P",
+        "snapshotHeight": 3,
+        "yes": 1,
+        "no": 5,
+        "expressed": 6,
+        "quorum": 4,
+        "passed": false,
+        "reason": "反对票不少于赞成票",
+        "breakdown": [
+          {
+            "voter": "B",
+            "choice": "no",
+            "weight": 5
+          },
+          {
+            "voter": "C",
+            "choice": "yes",
+            "weight": 1
+          }
+        ],
+        "abstained": []
+      },
+      "shop": {
+        "instruction": null,
+        "entries": [
+          {
+            "day": 7,
+            "kind": "sale",
+            "id": "s1",
+            "gross": 300,
+            "table": {
+              "rate_bps": 200,
+              "cap": 12
+            },
+            "source": "current",
+            "fee": 6
+          },
+          {
+            "day": 8,
+            "kind": "sale",
+            "id": "s2",
+            "gross": 700,
+            "table": {
+              "rate_bps": 200,
+              "cap": 12
+            },
+            "source": "current",
+            "fee": 12
+          },
+          {
+            "day": 9,
+            "kind": "refund",
+            "id": "r1",
+            "ref": "s1",
+            "gross": 100,
+            "table": {
+              "rate_bps": 200,
+              "cap": 12
+            },
+            "source": "receipt:s1",
+            "release": 2
+          },
+          {
+            "day": 9,
+            "kind": "sale",
+            "id": "s3",
+            "gross": 420,
+            "table": {
+              "rate_bps": 150,
+              "cap": 10
+            },
+            "source": "prebooked-lock",
+            "fee": 6
+          }
+        ],
+        "invoices": [
+          {
+            "period_end_day": 7,
+            "receivable_cents": 6,
+            "settled": false
+          },
+          {
+            "period_end_day": 8,
+            "receivable_cents": 12,
+            "settled": false
+          },
+          {
+            "period_end_day": 9,
+            "receivable_cents": 4,
+            "settled": false
+          }
+        ],
+        "total_receivable_cents": 22
+      }
+    },
+    "holder_side_answer": {
+      "tally": {
+        "from": {
+          "passed": true,
+          "yes": 4,
+          "no": 2,
+          "expressed": 6,
+          "reason": "赞成超过反对，且表态权重达到法定数"
+        },
+        "to": {
+          "passed": false,
+          "yes": 1,
+          "no": 5,
+          "expressed": 6,
+          "reason": "反对票不少于赞成票"
+        }
+      },
+      "instruction": {
+        "from": "P:500bps/cap20@day8",
+        "to": null
+      }
+    },
+    "merchant_side_answer": {
+      "entryChanges": [
+        {
+          "id": "r1",
+          "kind": "refund",
+          "day": {
+            "from": 8,
+            "to": 9
+          },
+          "periodImpact": {
+            "before": -2,
+            "after": -2
+          },
+          "tableChanged": false
+        }
+      ],
+      "invoiceChanges": [
+        {
+          "period_end_day": 8,
+          "receivable_cents": {
+            "from": 18,
+            "to": 20
+          }
+        },
+        {
+          "period_end_day": 9,
+          "receivable_cents": {
+            "from": 6,
+            "to": 4
+          }
+        }
+      ],
+      "unchanged_periods": [
+        7
+      ],
+      "totalChanged": false,
+      "total": {
+        "from": 30,
+        "to": 30
+      }
+    }
+  },
+  "handover": {
+    "outstanding_invoices": [
+      {
+        "period_end_day": 7,
+        "receivable_cents": 6,
+        "settled": false
+      },
+      {
+        "period_end_day": 8,
+        "receivable_cents": 20,
+        "settled": false
+      },
+      {
+        "period_end_day": 9,
+        "receivable_cents": 4,
+        "settled": false
+      }
+    ],
+    "roundtrip_ok": true
+  }
+}
