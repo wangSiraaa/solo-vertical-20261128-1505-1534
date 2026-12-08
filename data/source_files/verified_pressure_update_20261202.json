@@ -1,0 +1,10 @@
+{
+  "source_file": "verified_pressure_update_20261202.json",
+  "issued_by": "压力模型核验组（来源文件）",
+  "issued_at": "2026-12-02T09:10:00+08:00",
+  "applies_to": "PP-APPROVED-2026-12",
+  "corrections": [
+    {"instrument": "SYN-X", "field": "net_unit", "approved_value": 6, "corrected_value": 5, "reason": "换托管行前的复核重估：X 合成单价压力净回款下调"}
+  ],
+  "integrity_note": "本文件是对已批准压力表的来源更正，不删除批准原值；编排程序须同时保留 old_value 与更正来源。"
+}

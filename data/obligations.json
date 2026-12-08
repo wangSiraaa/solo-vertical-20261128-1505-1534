@@ -1,0 +1,40 @@
+{
+  "obligations": [
+    {
+      "obligation_id": "O-C1-1",
+      "customer_id": "C1",
+      "title": "当班截止需凑足 6 元",
+      "amount": 6,
+      "due_cell": 0,
+      "deferrable": false,
+      "source": "approved-payment-order"
+    },
+    {
+      "obligation_id": "O-C2-1",
+      "customer_id": "C2",
+      "title": "成对归还客户当班义务 6 元",
+      "amount": 6,
+      "due_cell": 0,
+      "deferrable": false,
+      "source": "approved-payment-order"
+    },
+    {
+      "obligation_id": "O-C3-1",
+      "customer_id": "C3",
+      "title": "第1格截止付款单 2 元",
+      "amount": 2,
+      "due_cell": 1,
+      "deferrable": false,
+      "source": "approved-payment-order"
+    },
+    {
+      "obligation_id": "O-C3-2",
+      "customer_id": "C3",
+      "title": "第2格截止付款单 4 元",
+      "amount": 4,
+      "due_cell": 2,
+      "deferrable": false,
+      "source": "approved-payment-order"
+    }
+  ]
+}

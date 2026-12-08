@@ -1,0 +1,58 @@
+{
+  "custodians": [
+    {
+      "custodian_id": "CUST-OLD",
+      "name": "原托管结算柜（切换前）",
+      "desk_note": "独立持有账户可用持仓凭据、真正走到账页的交割回款与各客户付款截止。",
+      "credentials": [
+        {"leg_id": "C1-X", "account_ref": "ACC-OLD-C1", "available": true, "note": "X 持仓凭据在柜、可释放"},
+        {"leg_id": "C1-Y", "account_ref": "ACC-OLD-C1", "available": true, "note": "Y 持仓凭据在柜、可释放"},
+        {"leg_id": "C2-P", "account_ref": "ACC-OLD-C2", "available": true, "note": "成对腿 P 凭据在柜"},
+        {"leg_id": "C2-Q", "account_ref": "ACC-OLD-C2", "available": true, "note": "成对腿 Q 凭据在柜（但独立到账回执缺失，见 receipts）"},
+        {"leg_id": "C3-A", "account_ref": "ACC-OLD-C3", "available": true, "note": "A 凭据在柜"},
+        {"leg_id": "C3-B", "account_ref": "ACC-OLD-C3", "available": true, "note": "B 凭据在柜"},
+        {"leg_id": "C4-ZL", "account_ref": "ACC-OLD-C4", "available": true, "note": "Z 多头凭据在柜"},
+        {"leg_id": "C4-ZS", "account_ref": "ACC-OLD-C4", "available": true, "note": "Z 空头凭据在柜"}
+      ],
+      "pledges": [],
+      "receipts": [
+        {"receipt_id": "RCPT-C1-X", "leg_id": "C1-X", "cell": 0, "amount": 6, "state": "CONFIRMED", "receipt_no": "OLD-RX-C1-X-0001", "note": "本窗实退 X 可实落 6"},
+        {"receipt_id": "RCPT-C1-Y", "leg_id": "C1-Y", "cell": 0, "amount": 4, "state": "CONFIRMED", "receipt_no": "OLD-RX-C1-Y-0002", "note": "本窗实退 Y 可实落 4"},
+        {"receipt_id": "RCPT-C2-P", "leg_id": "C2-P", "cell": 0, "amount": 3, "state": "CONFIRMED", "receipt_no": "OLD-RX-C2-P-0101", "note": "成对腿 P 独立到账回执已到"},
+        {"receipt_id": "RCPT-C2-Q-GAP", "leg_id": "C2-Q", "cell": 0, "amount": 5, "state": "MISSING", "expected_receipt_no": "OLD-RX-C2-Q-0102", "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"},
+        {"receipt_id": "RCPT-C3-A", "leg_id": "C3-A", "cell": 1, "amount": 4, "state": "CONFIRMED", "receipt_no": "OLD-RX-C3-A-G1", "note": "第一项第1格到账 4"},
+        {"receipt_id": "RCPT-C3-B", "leg_id": "C3-B", "cell": 2, "amount": 4, "state": "CONFIRMED", "receipt_no": "OLD-RX-C3-B-G2", "note": "第二项第2格到账 4"},
+        {"receipt_id": "RCPT-C4-ZL", "leg_id": "C4-ZL", "cell": 0, "amount": 6, "state": "CONFIRMED", "receipt_no": "OLD-RX-C4-ZL-0201", "note": "Z 多头平仓回款 6"},
+        {"receipt_id": "RCPT-C4-ZS", "leg_id": "C4-ZS", "cell": 0, "amount": 6, "state": "CONFIRMED", "receipt_no": "OLD-RX-C4-ZS-0202", "note": "Z 空头平仓需付 6（同场景抵消）"}
+      ]
+    },
+    {
+      "custodian_id": "CUST-NEW",
+      "name": "新托管结算柜（换托管行后）",
+      "desk_note": "同一份批准压力模型与具名仓簿；托管柜独立核验凭据与质押，结论与旧柜不同。",
+      "credentials": [
+        {"leg_id": "C1-X", "account_ref": "ACC-NEW-C1", "available": true, "note": "X 持仓凭据虽在柜，但已质押冻结，不能释放（见 pledges）"},
+        {"leg_id": "C1-Y", "account_ref": "ACC-NEW-C1", "available": true, "note": "Y 凭据在柜、可释放"},
+        {"leg_id": "C2-P", "account_ref": "ACC-NEW-C2", "available": true, "note": "成对腿 P 凭据在柜"},
+        {"leg_id": "C2-Q", "account_ref": "ACC-NEW-C2", "available": true, "note": "成对腿 Q 凭据在柜"}
+      ],
+      "pledges": [
+        {
+          "pledge_id": "PL-C1-X-001",
+          "leg_id": "C1-X",
+          "pledgee": "质押权人 PLD-2026-0441",
+          "since": "2026-05-11",
+          "releasable": false,
+          "source": "CUSTODIAN",
+          "recorded_by": "新托管结算柜",
+          "note": "客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。"
+        }
+      ],
+      "receipts": [
+        {"receipt_id": "RCPT-NEW-C1-Y", "leg_id": "C1-Y", "cell": 0, "amount": 4, "state": "CONFIRMED", "receipt_no": "NEW-RX-C1-Y-9002", "note": "新柜 Y 本窗真正可退 4"},
+        {"receipt_id": "RCPT-NEW-C2-P", "leg_id": "C2-P", "cell": 0, "amount": 3, "state": "CONFIRMED", "receipt_no": "NEW-RX-C2-P-9101", "note": "新柜成对腿 P 回执已到"},
+        {"receipt_id": "RCPT-NEW-C2-Q-GAP", "leg_id": "C2-Q", "cell": 0, "amount": 5, "state": "MISSING", "expected_receipt_no": "NEW-RX-C2-Q-9102", "note": "新柜同样缺 Q 的独立到账回执"}
+      ]
+    }
+  ]
+}

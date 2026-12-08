@@ -1,0 +1,151 @@
+{
+  "scenarios": [
+    {
+      "id": "c1_baseline",
+      "title": "小例基线：当班凑 6 元，X 本窗实退 6、Y 实退 4，均非依存且两柜可用",
+      "customer_id": "C1",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "note": "正常退 X、留 Y；同一时点多个足额方案时优先少动仓位。"
+    },
+    {
+      "id": "c1_price_x5",
+      "title": "仅把已核压力表中 X 净回款降为 5：最少须 X、Y 都退才够 6",
+      "customer_id": "C1",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": ["CORR-PRICE-X-5"],
+      "combo_overlay": [],
+      "note": "压力表更正只改估值口径；托管柜实到账仍为 X6/Y4，但出清请求以更正后的压力净回款重排最小仓位集合。"
+    },
+    {
+      "id": "c1_liability_7",
+      "title": "来源文件更正已批准负债数：O-C1-1 由 6 更正为 7，须 X+Y",
+      "customer_id": "C1",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": ["CORR-LIAB-C1-7"],
+      "combo_overlay": [],
+      "note": "批准负债数可被来源文件更正，原值与更正留痕。"
+    },
+    {
+      "id": "c1_pledge_new_custodian",
+      "title": "恢复 X=6，换新托管柜后证明 X 早已质押不能释放：真实最多退 4，留 2 欠款",
+      "customer_id": "C1",
+      "custodian_id": "CUST-NEW",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "note": "压力模型一份未改；变化全部来自托管柜独立凭据/质押核验。"
+    },
+    {
+      "id": "switch_c1_compare",
+      "title": "同一份压力模型换托管行：C1 在旧柜 vs 新柜的强制退出清单对比",
+      "customer_id": "C1",
+      "custodian_id": "CUST-OLD",
+      "compare_custodian_ids": ["CUST-OLD", "CUST-NEW"],
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "note": "回答标题问题：清单为何随托管行变化。"
+    },
+    {
+      "id": "c2_pair_missing_receipt",
+      "title": "新客户两腿成对归还：独立到账回执缺一边，不得记全额已办",
+      "customer_id": "C2",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "note": "PAIR-C2 为合同不可拆组合；C2-P 回执 3 已到，C2-Q 回执缺失。"
+    },
+    {
+      "id": "c2_pair_recovery",
+      "title": "C2 缺边回执在第1格补到：成对组合齐腿后联合核销、付清 6",
+      "customer_id": "C2",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 1,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "recovery": {
+        "post_after_cell": 0,
+        "arrivals": [
+          {"leg_id": "C2-Q", "cell": 1, "amount": 5, "receipt_no": "OLD-RX-C2-Q-0102-LATE", "note": "缺边回执补到"}
+        ],
+        "run_to_cell": 1
+      },
+      "note": "原待确认记录可回查并转为已办。"
+    },
+    {
+      "id": "c3_item_independent",
+      "title": "双格时序·逐项承诺：第1格真实 4 到账先付 2，第2格再付 4",
+      "customer_id": "C3",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 2,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "note": "每出一腿后重算，已入账现金按到期付款单先冲不可延义务。"
+    },
+    {
+      "id": "c3_batch_independent",
+      "title": "双格时序·整批预授权：第一批腿第1格到账也不拆批释放，首笔 2 标实欠到第2格补付",
+      "customer_id": "C3",
+      "custodian_id": "CUST-OLD",
+      "mode": "BATCH",
+      "horizon_cell": 2,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "batch_id": "BATCH-C3-PREAUTH-001",
+      "note": "批次所有腿能一起核销才释放现金；晚一腿卡住整批，但欠款按承诺可补付。"
+    },
+    {
+      "id": "c3_pair_locked_item",
+      "title": "同一对改成不可拆成对归还合同：逐项方式也要等两腿齐",
+      "customer_id": "C3",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 2,
+      "correction_ids": [],
+      "combo_overlay": [
+        {"combo_id": "PAIR-C3-LOCKED", "contract_id": "CTR-PAIR-RET-C3", "title": "C3 同一对改为不可拆成对归还合同", "splittable": false, "leg_ids": ["C3-A", "C3-B"]}
+      ],
+      "note": "即使选逐项承诺，不可拆组合也必须两腿齐才核销；第1格不得先付 O-C3-1。"
+    },
+    {
+      "id": "c3_pair_locked_batch",
+      "title": "不可拆成对合同 + 整批承诺：同样等两腿齐，第1格记欠、第2格补付",
+      "customer_id": "C3",
+      "custodian_id": "CUST-OLD",
+      "mode": "BATCH",
+      "horizon_cell": 2,
+      "correction_ids": [],
+      "combo_overlay": [
+        {"combo_id": "PAIR-C3-LOCKED", "contract_id": "CTR-PAIR-RET-C3", "title": "C3 同一对改为不可拆成对归还合同", "splittable": false, "leg_ids": ["C3-A", "C3-B"]}
+      ],
+      "batch_id": "BATCH-C3-PAIR-002",
+      "note": "与逐项+锁组合结果在付款时点上一致。"
+    },
+    {
+      "id": "c4_netting_same_scenario",
+      "title": "同场景互抵腿估值：Z 多空各一，同一压力表下净回款为 0，不得把分开估值的最好净回款相加",
+      "customer_id": "C4",
+      "custodian_id": "CUST-OLD",
+      "mode": "ITEM",
+      "horizon_cell": 0,
+      "correction_ids": [],
+      "combo_overlay": [],
+      "valuation_only": true,
+      "note": "估值出清请求必须在同一场景快照内对组合内互相抵消的腿净额化。"
+    }
+  ]
+}

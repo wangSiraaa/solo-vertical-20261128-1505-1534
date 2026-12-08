@@ -1,0 +1,65 @@
+{
+  "book_id": "NB-2026-12-02",
+  "title": "具名仓簿（按客户具名）",
+  "as_of": "2026-12-02T08:30:00+08:00",
+  "customers": [
+    {
+      "customer_id": "C1",
+      "customer_name": "当班凑 6 元客户",
+      "positions": [
+        {"leg_id": "C1-X", "instrument": "SYN-X", "name": "X 一单位", "quantity": 1, "side": "LONG"},
+        {"leg_id": "C1-Y", "instrument": "SYN-Y", "name": "Y 一单位", "quantity": 1, "side": "LONG"}
+      ],
+      "portfolios": [],
+      "combos": []
+    },
+    {
+      "customer_id": "C2",
+      "customer_name": "新客户（成对归还合同）",
+      "positions": [
+        {"leg_id": "C2-P", "instrument": "SYN-P", "name": "成对腿 P", "quantity": 1, "side": "LONG"},
+        {"leg_id": "C2-Q", "instrument": "SYN-Q", "name": "成对腿 Q", "quantity": 1, "side": "LONG"}
+      ],
+      "portfolios": [],
+      "combos": [
+        {
+          "combo_id": "PAIR-C2",
+          "contract_id": "CTR-RET-PAIR-C2",
+          "title": "需要成对归还的两腿合同",
+          "splittable": false,
+          "leg_ids": ["C2-P", "C2-Q"]
+        }
+      ]
+    },
+    {
+      "customer_id": "C3",
+      "customer_name": "双格付款时序客户",
+      "positions": [
+        {"leg_id": "C3-A", "instrument": "SYN-A", "name": "第一项头寸（第1格到账）", "quantity": 1, "side": "LONG"},
+        {"leg_id": "C3-B", "instrument": "SYN-B", "name": "第二项头寸（第2格到账）", "quantity": 1, "side": "LONG"}
+      ],
+      "portfolios": [],
+      "combos": []
+    },
+    {
+      "customer_id": "C4",
+      "customer_name": "同场景互抵组合客户",
+      "positions": [
+        {"leg_id": "C4-ZL", "instrument": "SYN-Z", "name": "Z 多头一单位", "quantity": 1, "side": "LONG"},
+        {"leg_id": "C4-ZS", "instrument": "SYN-Z", "name": "Z 空头一单位（平仓为现金流出）", "quantity": 1, "side": "SHORT"}
+      ],
+      "portfolios": [
+        {"portfolio_id": "PORT-SPREAD-Z", "title": "同券多空互抵组合", "leg_ids": ["C4-ZL", "C4-ZS"], "offsetting": true}
+      ],
+      "combos": [
+        {
+          "combo_id": "SPREAD-C4",
+          "contract_id": "CTR-SPREAD-Z",
+          "title": "同场景互抵的合成价差组合（估值单元）",
+          "splittable": true,
+          "leg_ids": ["C4-ZL", "C4-ZS"]
+        }
+      ]
+    }
+  ]
+}

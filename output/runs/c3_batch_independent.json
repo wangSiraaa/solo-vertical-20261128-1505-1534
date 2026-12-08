@@ -1,0 +1,980 @@
+{
+  "report_kind": "round",
+  "scenario_id": "c3_batch_independent",
+  "title": "双格时序·整批预授权：第一批腿第1格到账也不拆批释放，首笔 2 标实欠到第2格补付",
+  "customer_id": "C3",
+  "customer_name": "双格付款时序客户",
+  "custodian_id": "CUST-OLD",
+  "custodian_name": "原托管结算柜（切换前）",
+  "mode": "BATCH",
+  "horizon_cell": 2,
+  "correction_ids": [],
+  "review_summary": {
+    "price_overrides": [],
+    "pledge_records": []
+  },
+  "snapshot": [
+    {
+      "instrument": "SYN-X",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 X"
+    },
+    {
+      "instrument": "SYN-Y",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 Y"
+    },
+    {
+      "instrument": "SYN-P",
+      "net_unit": 3.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 P"
+    },
+    {
+      "instrument": "SYN-Q",
+      "net_unit": 5.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 Q"
+    },
+    {
+      "instrument": "SYN-A",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 A"
+    },
+    {
+      "instrument": "SYN-B",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 B"
+    },
+    {
+      "instrument": "SYN-Z",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "互抵合成券 Z（多/空同券）"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "O-C3-1",
+      "customer_id": "C3",
+      "title": "第1格截止付款单 2 元",
+      "amount": 2.0,
+      "due_cell": 1,
+      "deferrable": false,
+      "source": "approved-payment-order",
+      "corrected_from": null,
+      "correction_id": null
+    },
+    {
+      "obligation_id": "O-C3-2",
+      "customer_id": "C3",
+      "title": "第2格截止付款单 4 元",
+      "amount": 4.0,
+      "due_cell": 2,
+      "deferrable": false,
+      "source": "approved-payment-order",
+      "corrected_from": null,
+      "correction_id": null
+    }
+  ],
+  "valuation_request": {
+    "request_id": "VR-c3_batch_independent",
+    "customer_id": "C3",
+    "customer_name": "双格付款时序客户",
+    "custodian_id": "CUST-OLD",
+    "custodian_name": "原托管结算柜（切换前）",
+    "correction_ids": [],
+    "review_summary": {
+      "price_overrides": [],
+      "pledge_records": []
+    },
+    "snapshot": [
+      {
+        "instrument": "SYN-X",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 X"
+      },
+      {
+        "instrument": "SYN-Y",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 Y"
+      },
+      {
+        "instrument": "SYN-P",
+        "net_unit": 3.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 P"
+      },
+      {
+        "instrument": "SYN-Q",
+        "net_unit": 5.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 Q"
+      },
+      {
+        "instrument": "SYN-A",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 A"
+      },
+      {
+        "instrument": "SYN-B",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 B"
+      },
+      {
+        "instrument": "SYN-Z",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "互抵合成券 Z（多/空同券）"
+      }
+    ],
+    "obligations": [
+      {
+        "obligation_id": "O-C3-1",
+        "customer_id": "C3",
+        "title": "第1格截止付款单 2 元",
+        "amount": 2.0,
+        "due_cell": 1,
+        "deferrable": false,
+        "source": "approved-payment-order",
+        "corrected_from": null,
+        "correction_id": null
+      },
+      {
+        "obligation_id": "O-C3-2",
+        "customer_id": "C3",
+        "title": "第2格截止付款单 4 元",
+        "amount": 4.0,
+        "due_cell": 2,
+        "deferrable": false,
+        "source": "approved-payment-order",
+        "corrected_from": null,
+        "correction_id": null
+      }
+    ],
+    "units": [
+      {
+        "unit_id": "C3-A",
+        "kind": "SINGLE",
+        "title": "第一项头寸（第1格到账）",
+        "leg_ids": [
+          "C3-A"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C3-A",
+          "unit_kind": "SINGLE",
+          "title": "第一项头寸（第1格到账）",
+          "leg_ids": [
+            "C3-A"
+          ],
+          "splittable": true,
+          "net_valued": 4.0,
+          "legs": [
+            {
+              "leg_id": "C3-A",
+              "instrument": "SYN-A",
+              "name": "第一项头寸（第1格到账）",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 4.0,
+              "signed_cash": 4.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 4.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      },
+      {
+        "unit_id": "C3-B",
+        "kind": "SINGLE",
+        "title": "第二项头寸（第2格到账）",
+        "leg_ids": [
+          "C3-B"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C3-B",
+          "unit_kind": "SINGLE",
+          "title": "第二项头寸（第2格到账）",
+          "leg_ids": [
+            "C3-B"
+          ],
+          "splittable": true,
+          "net_valued": 4.0,
+          "legs": [
+            {
+              "leg_id": "C3-B",
+              "instrument": "SYN-B",
+              "name": "第二项头寸（第2格到账）",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 4.0,
+              "signed_cash": 4.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 4.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      }
+    ],
+    "custody_views": {
+      "C3-A": {
+        "unit_id": "C3-A",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 1,
+        "window_realizable": 0,
+        "missing_legs": [],
+        "legs": {
+          "C3-A": {
+            "leg_id": "C3-A",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 0,
+            "confirmed_path": [
+              {
+                "cell": 1,
+                "amount": 4.0,
+                "receipt_no": "OLD-RX-C3-A-G1",
+                "receipt_id": "RCPT-C3-A"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      },
+      "C3-B": {
+        "unit_id": "C3-B",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 2,
+        "window_realizable": 0,
+        "missing_legs": [],
+        "legs": {
+          "C3-B": {
+            "leg_id": "C3-B",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 0,
+            "confirmed_path": [
+              {
+                "cell": 2,
+                "amount": 4.0,
+                "receipt_no": "OLD-RX-C3-B-G2",
+                "receipt_id": "RCPT-C3-B"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    },
+    "buckets": {
+      "IMMEDIATE": [],
+      "NEXT_WINDOW": [
+        "C3-A",
+        "C3-B"
+      ],
+      "LOCKED_COMBO": [],
+      "BLOCKED": []
+    },
+    "window_class": {
+      "C3-A": "NEXT_WINDOW",
+      "C3-B": "NEXT_WINDOW"
+    },
+    "valuation_plan": {
+      "route_id": "ROUTE-C3-A+C3-B",
+      "unit_ids": [
+        "C3-A",
+        "C3-B"
+      ],
+      "valuation_cover": 8.0,
+      "target_total": 6.0,
+      "move_leg_count": 2,
+      "note": "仅按批准/更正后压力表在同一场景净额计算的最小清单；未施加托管凭据硬约束。"
+    }
+  },
+  "route_evaluations": [
+    {
+      "route": {
+        "route_id": "ROUTE-C3-A+C3-B",
+        "mode": "BATCH",
+        "unit_ids": [
+          "C3-A",
+          "C3-B"
+        ],
+        "batch_id": "BATCH-C3-PREAUTH-001"
+      },
+      "valuation_cover": 8.0,
+      "target_total": 6.0,
+      "valuation_feasible": true,
+      "move_leg_count": 2,
+      "all_paid": true,
+      "total_paid": 6.0,
+      "open_shortfall_amount": 0,
+      "payment_status": {
+        "O-C3-1": "PAID",
+        "O-C3-2": "PAID"
+      },
+      "rank_key": [
+        0,
+        0,
+        0.0,
+        2,
+        2,
+        "ROUTE-C3-A+C3-B"
+      ],
+      "rank": 1
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-C3-A",
+        "mode": "BATCH",
+        "unit_ids": [
+          "C3-A"
+        ],
+        "batch_id": "BATCH-C3-PREAUTH-001"
+      },
+      "valuation_cover": 4.0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 1,
+      "all_paid": false,
+      "total_paid": 4.0,
+      "open_shortfall_amount": 2.0,
+      "payment_status": {
+        "O-C3-1": "PAID",
+        "O-C3-2": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        2.0,
+        1,
+        1,
+        "ROUTE-C3-A"
+      ],
+      "rank": 2
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-C3-B",
+        "mode": "BATCH",
+        "unit_ids": [
+          "C3-B"
+        ],
+        "batch_id": "BATCH-C3-PREAUTH-001"
+      },
+      "valuation_cover": 4.0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 1,
+      "all_paid": false,
+      "total_paid": 4.0,
+      "open_shortfall_amount": 2.0,
+      "payment_status": {
+        "O-C3-1": "PAID",
+        "O-C3-2": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        2.0,
+        1,
+        1,
+        "ROUTE-C3-B"
+      ],
+      "rank": 3
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-EMPTY",
+        "mode": "BATCH",
+        "unit_ids": [],
+        "batch_id": "BATCH-C3-PREAUTH-001"
+      },
+      "valuation_cover": 0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 0,
+      "all_paid": false,
+      "total_paid": 0.0,
+      "open_shortfall_amount": 6.0,
+      "payment_status": {
+        "O-C3-1": "ARREARS",
+        "O-C3-2": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        6.0,
+        0,
+        0,
+        "ROUTE-EMPTY"
+      ],
+      "rank": 4
+    }
+  ],
+  "chosen_route": {
+    "route_id": "ROUTE-C3-A+C3-B",
+    "mode": "BATCH",
+    "unit_ids": [
+      "C3-A",
+      "C3-B"
+    ],
+    "batch_id": "BATCH-C3-PREAUTH-001"
+  },
+  "execution": {
+    "customer_id": "C3",
+    "route_id": "ROUTE-C3-A+C3-B",
+    "mode": "BATCH",
+    "batch_id": "BATCH-C3-PREAUTH-001",
+    "horizon_cell": 2,
+    "total_due": 6.0,
+    "total_paid": 6.0,
+    "ending_free_cash": 2.0,
+    "ending_held_cash": 0.0,
+    "all_paid": true,
+    "open_shortfall_amount": 0,
+    "arrears_open": [],
+    "pending_open": [],
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C3-1",
+        "obligation_id": "O-C3-1",
+        "customer_id": "C3",
+        "amount": 2.0,
+        "kind": "ARREARS",
+        "status": "CURED",
+        "opened_cell": 1,
+        "expected_cure_cell": 2,
+        "cured_cell": 2,
+        "cured_amount": 2.0,
+        "reason": "付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "commitment": "按整批预授权批次 BATCH-C3-PREAUTH-001 承诺：齐批后补付欠款",
+        "history": [
+          {
+            "cell": 1,
+            "detail": "付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。"
+          },
+          {
+            "cell": 2,
+            "detail": "第 2 格实落账款补付，ARREARS 结清"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C3-1": {
+        "obligation_id": "O-C3-1",
+        "due_cell": 1,
+        "amount_due": 2.0,
+        "amount_paid": 2.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 2,
+            "amount": 2.0,
+            "order_ref": "ROUTE-C3-A+C3-B",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 2,
+        "late": true,
+        "shortfall_id": "SF-001-O-C3-1",
+        "balance": 0.0
+      },
+      "O-C3-2": {
+        "obligation_id": "O-C3-2",
+        "due_cell": 2,
+        "amount_due": 4.0,
+        "amount_paid": 4.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 2,
+            "amount": 4.0,
+            "order_ref": "ROUTE-C3-A+C3-B",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 2,
+        "late": false,
+        "shortfall_id": null,
+        "balance": 0.0
+      }
+    },
+    "orders": {
+      "C3-A": {
+        "order_id": "ORD-C3-A",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "unit_id": "C3-A",
+        "unit_kind": "SINGLE",
+        "title": "第一项头寸（第1格到账）",
+        "leg_ids": [
+          "C3-A"
+        ],
+        "mode": "BATCH",
+        "batch_id": "BATCH-C3-PREAUTH-001",
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 1,
+        "written_off_cell": 2,
+        "receipt_refs": {
+          "C3-A": "OLD-RX-C3-A-G1"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "waiting_legs",
+            "detail": "等待腿回执齐备：C3-A"
+          },
+          {
+            "cell": 1,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C3-A-G1 到账 4"
+          },
+          {
+            "cell": 1,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 2,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      },
+      "C3-B": {
+        "order_id": "ORD-C3-B",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "unit_id": "C3-B",
+        "unit_kind": "SINGLE",
+        "title": "第二项头寸（第2格到账）",
+        "leg_ids": [
+          "C3-B"
+        ],
+        "mode": "BATCH",
+        "batch_id": "BATCH-C3-PREAUTH-001",
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 2,
+        "written_off_cell": 2,
+        "receipt_refs": {
+          "C3-B": "OLD-RX-C3-B-G2"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "waiting_legs",
+            "detail": "等待腿回执齐备：C3-B"
+          },
+          {
+            "cell": 2,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C3-B-G2 到账 4"
+          },
+          {
+            "cell": 2,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 2,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    },
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 1,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 4.0,
+        "ref": "RCPT-C3-A",
+        "note": "交割回款已走到账页；整批齐腿联合核销前冻结（不释放）"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 2,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 8.0,
+        "ref": "RCPT-C3-B",
+        "note": "交割回款已走到账页；整批齐腿联合核销前冻结（不释放）"
+      },
+      {
+        "entry_id": "LE-0003",
+        "cell": 2,
+        "kind": "RELEASE",
+        "amount": 8.0,
+        "free_balance": 8.0,
+        "held_balance": 0.0,
+        "ref": "BATCH-C3-PREAUTH-001",
+        "note": "整批所有腿齐，一起核销并释放批次现金"
+      },
+      {
+        "entry_id": "LE-0004",
+        "cell": 2,
+        "kind": "APPLY",
+        "amount": 2.0,
+        "free_balance": 6.0,
+        "held_balance": 0.0,
+        "ref": "O-C3-1",
+        "note": "冲减付款单 O-C3-1（第 1 格截止 2）"
+      },
+      {
+        "entry_id": "LE-0005",
+        "cell": 2,
+        "kind": "APPLY",
+        "amount": 4.0,
+        "free_balance": 2.0,
+        "held_balance": 0.0,
+        "ref": "O-C3-2",
+        "note": "冲减付款单 O-C3-2（第 2 格截止 4）"
+      }
+    ],
+    "gaps": [],
+    "timeline": [
+      {
+        "cell": 0,
+        "phase": "cell_start",
+        "detail": "第 0 格开始"
+      },
+      {
+        "cell": 0,
+        "phase": "cell_end",
+        "detail": "可用现金 0，冻结/在途批次款 0"
+      },
+      {
+        "cell": 1,
+        "phase": "cell_start",
+        "detail": "第 1 格开始"
+      },
+      {
+        "cell": 1,
+        "phase": "unit_delivered",
+        "detail": "C3-A 全部腿交付"
+      },
+      {
+        "cell": 1,
+        "phase": "shortfall_recorded",
+        "detail": "SF-001-O-C3-1 ARREARS 2：付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。"
+      },
+      {
+        "cell": 1,
+        "phase": "cell_end",
+        "detail": "可用现金 0，冻结/在途批次款 4"
+      },
+      {
+        "cell": 2,
+        "phase": "cell_start",
+        "detail": "第 2 格开始"
+      },
+      {
+        "cell": 2,
+        "phase": "unit_delivered",
+        "detail": "C3-B 全部腿交付"
+      },
+      {
+        "cell": 2,
+        "phase": "unit_written_off",
+        "detail": "C3-A 已退出核销"
+      },
+      {
+        "cell": 2,
+        "phase": "unit_written_off",
+        "detail": "C3-B 已退出核销"
+      },
+      {
+        "cell": 2,
+        "phase": "batch_written_off",
+        "detail": "批次 BATCH-C3-PREAUTH-001 全部腿一起核销，释放 8"
+      },
+      {
+        "cell": 2,
+        "phase": "shortfall_resolved",
+        "detail": "SF-001-O-C3-1 于第 2 格结清"
+      },
+      {
+        "cell": 2,
+        "phase": "cell_end",
+        "detail": "可用现金 2，冻结/在途批次款 0"
+      }
+    ]
+  },
+  "residuals": [],
+  "residual_trace": {
+    "residuals": [],
+    "exit_orders": [
+      {
+        "order_id": "ORD-C3-A",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "unit_id": "C3-A",
+        "unit_kind": "SINGLE",
+        "title": "第一项头寸（第1格到账）",
+        "leg_ids": [
+          "C3-A"
+        ],
+        "mode": "BATCH",
+        "batch_id": "BATCH-C3-PREAUTH-001",
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 1,
+        "written_off_cell": 2,
+        "receipt_refs": {
+          "C3-A": "OLD-RX-C3-A-G1"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "waiting_legs",
+            "detail": "等待腿回执齐备：C3-A"
+          },
+          {
+            "cell": 1,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C3-A-G1 到账 4"
+          },
+          {
+            "cell": 1,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 2,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      },
+      {
+        "order_id": "ORD-C3-B",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "unit_id": "C3-B",
+        "unit_kind": "SINGLE",
+        "title": "第二项头寸（第2格到账）",
+        "leg_ids": [
+          "C3-B"
+        ],
+        "mode": "BATCH",
+        "batch_id": "BATCH-C3-PREAUTH-001",
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 2,
+        "written_off_cell": 2,
+        "receipt_refs": {
+          "C3-B": "OLD-RX-C3-B-G2"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "waiting_legs",
+            "detail": "等待腿回执齐备：C3-B"
+          },
+          {
+            "cell": 2,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C3-B-G2 到账 4"
+          },
+          {
+            "cell": 2,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 2,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C3-1": {
+        "obligation_id": "O-C3-1",
+        "due_cell": 1,
+        "amount_due": 2.0,
+        "amount_paid": 2.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 2,
+            "amount": 2.0,
+            "order_ref": "ROUTE-C3-A+C3-B",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 2,
+        "late": true,
+        "shortfall_id": "SF-001-O-C3-1",
+        "balance": 0.0
+      },
+      "O-C3-2": {
+        "obligation_id": "O-C3-2",
+        "due_cell": 2,
+        "amount_due": 4.0,
+        "amount_paid": 4.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 2,
+            "amount": 4.0,
+            "order_ref": "ROUTE-C3-A+C3-B",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 2,
+        "late": false,
+        "shortfall_id": null,
+        "balance": 0.0
+      }
+    },
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C3-1",
+        "obligation_id": "O-C3-1",
+        "customer_id": "C3",
+        "amount": 2.0,
+        "kind": "ARREARS",
+        "status": "CURED",
+        "opened_cell": 1,
+        "expected_cure_cell": 2,
+        "cured_cell": 2,
+        "cured_amount": 2.0,
+        "reason": "付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。",
+        "route_id": "ROUTE-C3-A+C3-B",
+        "commitment": "按整批预授权批次 BATCH-C3-PREAUTH-001 承诺：齐批后补付欠款",
+        "history": [
+          {
+            "cell": 1,
+            "detail": "付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。"
+          },
+          {
+            "cell": 2,
+            "detail": "第 2 格实落账款补付，ARREARS 结清"
+          }
+        ]
+      }
+    ],
+    "receipt_gaps": [],
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 1,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 4.0,
+        "ref": "RCPT-C3-A",
+        "note": "交割回款已走到账页；整批齐腿联合核销前冻结（不释放）"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 2,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 8.0,
+        "ref": "RCPT-C3-B",
+        "note": "交割回款已走到账页；整批齐腿联合核销前冻结（不释放）"
+      },
+      {
+        "entry_id": "LE-0003",
+        "cell": 2,
+        "kind": "RELEASE",
+        "amount": 8.0,
+        "free_balance": 8.0,
+        "held_balance": 0.0,
+        "ref": "BATCH-C3-PREAUTH-001",
+        "note": "整批所有腿齐，一起核销并释放批次现金"
+      },
+      {
+        "entry_id": "LE-0004",
+        "cell": 2,
+        "kind": "APPLY",
+        "amount": 2.0,
+        "free_balance": 6.0,
+        "held_balance": 0.0,
+        "ref": "O-C3-1",
+        "note": "冲减付款单 O-C3-1（第 1 格截止 2）"
+      },
+      {
+        "entry_id": "LE-0005",
+        "cell": 2,
+        "kind": "APPLY",
+        "amount": 4.0,
+        "free_balance": 2.0,
+        "held_balance": 0.0,
+        "ref": "O-C3-2",
+        "note": "冲减付款单 O-C3-2（第 2 格截止 4）"
+      }
+    ],
+    "original_order_trace": {
+      "note": "所有退出单、回执号、付款单与欠款/待确认记录均带稳定 id，可按 route_id/order_id/obligation_id/receipt_no 原单回查。",
+      "route_id": "ROUTE-C3-A+C3-B",
+      "batch_id": "BATCH-C3-PREAUTH-001",
+      "obligation_ids": [
+        "O-C3-1",
+        "O-C3-2"
+      ],
+      "receipt_numbers": [
+        "OLD-RX-C3-A-G1",
+        "OLD-RX-C3-B-G2"
+      ]
+    }
+  },
+  "explanations": [
+    "估值口径：请求 VR-c3_batch_independent 使用同一场景快照（批准压力表 PP-APPROVED-2026-12；更正 无；复核覆盖 0 条价格、0 条质押），组合内互抵腿已净额化，未把分开估值的最好净回款相加。",
+    "纯估值最小清单为 ['C3-A', 'C3-B']，估值净覆盖 8 vs 目标 6（动 2 条腿）。",
+    "托管行 CUST-OLD（原托管结算柜（切换前））独立核验后，本轮选定路线 ROUTE-C3-A+C3-B（BATCH，批次 BATCH-C3-PREAUTH-001）：第一项头寸（第1格到账）、第二项头寸（第2格到账）；择优次序为估值覆盖足额 → 托管实到账付清 → 缺口最小 → 少动仓位。",
+    "结算结果：目标款 6 已由真实到账账款冲减付清（付款发生格：[2]）；期末账面可用现金 2。",
+    "尾部/缺口留痕：付款单 O-C3-1 第 1 格截止未足额付款 2；整批承诺下批次尚未齐腿核销，按承诺记实欠，待批次齐腿到第2格补付。（记录 SF-001-O-C3-1，状态 CURED，原路线 ROUTE-C3-A+C3-B 可回查）。"
+  ],
+  "headline": "整批预授权下第 1 格虽有 A 的 4 到账但批次未齐不释放，首笔 2 元标实欠；第 2 格 B 到账、整批核销后补付。",
+  "recovery": null
+}

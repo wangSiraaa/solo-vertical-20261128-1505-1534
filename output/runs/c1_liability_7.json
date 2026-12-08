@@ -1,0 +1,771 @@
+{
+  "report_kind": "round",
+  "scenario_id": "c1_liability_7",
+  "title": "来源文件更正已批准负债数：O-C1-1 由 6 更正为 7，须 X+Y",
+  "customer_id": "C1",
+  "customer_name": "当班凑 6 元客户",
+  "custodian_id": "CUST-OLD",
+  "custodian_name": "原托管结算柜（切换前）",
+  "mode": "ITEM",
+  "horizon_cell": 0,
+  "correction_ids": [
+    "CORR-LIAB-C1-7"
+  ],
+  "review_summary": {
+    "price_overrides": [],
+    "pledge_records": []
+  },
+  "snapshot": [
+    {
+      "instrument": "SYN-X",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 X"
+    },
+    {
+      "instrument": "SYN-Y",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 Y"
+    },
+    {
+      "instrument": "SYN-P",
+      "net_unit": 3.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 P"
+    },
+    {
+      "instrument": "SYN-Q",
+      "net_unit": 5.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 Q"
+    },
+    {
+      "instrument": "SYN-A",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 A"
+    },
+    {
+      "instrument": "SYN-B",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 B"
+    },
+    {
+      "instrument": "SYN-Z",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "互抵合成券 Z（多/空同券）"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "O-C1-1",
+      "customer_id": "C1",
+      "title": "当班截止需凑足 6 元",
+      "amount": 7.0,
+      "due_cell": 0,
+      "deferrable": false,
+      "source": "source-correction:CORR-LIAB-C1-7",
+      "corrected_from": 6.0,
+      "correction_id": "CORR-LIAB-C1-7"
+    }
+  ],
+  "valuation_request": {
+    "request_id": "VR-c1_liability_7",
+    "customer_id": "C1",
+    "customer_name": "当班凑 6 元客户",
+    "custodian_id": "CUST-OLD",
+    "custodian_name": "原托管结算柜（切换前）",
+    "correction_ids": [
+      "CORR-LIAB-C1-7"
+    ],
+    "review_summary": {
+      "price_overrides": [],
+      "pledge_records": []
+    },
+    "snapshot": [
+      {
+        "instrument": "SYN-X",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 X"
+      },
+      {
+        "instrument": "SYN-Y",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 Y"
+      },
+      {
+        "instrument": "SYN-P",
+        "net_unit": 3.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 P"
+      },
+      {
+        "instrument": "SYN-Q",
+        "net_unit": 5.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 Q"
+      },
+      {
+        "instrument": "SYN-A",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 A"
+      },
+      {
+        "instrument": "SYN-B",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 B"
+      },
+      {
+        "instrument": "SYN-Z",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "互抵合成券 Z（多/空同券）"
+      }
+    ],
+    "obligations": [
+      {
+        "obligation_id": "O-C1-1",
+        "customer_id": "C1",
+        "title": "当班截止需凑足 6 元",
+        "amount": 7.0,
+        "due_cell": 0,
+        "deferrable": false,
+        "source": "source-correction:CORR-LIAB-C1-7",
+        "corrected_from": 6.0,
+        "correction_id": "CORR-LIAB-C1-7"
+      }
+    ],
+    "units": [
+      {
+        "unit_id": "C1-X",
+        "kind": "SINGLE",
+        "title": "X 一单位",
+        "leg_ids": [
+          "C1-X"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C1-X",
+          "unit_kind": "SINGLE",
+          "title": "X 一单位",
+          "leg_ids": [
+            "C1-X"
+          ],
+          "splittable": true,
+          "net_valued": 6.0,
+          "legs": [
+            {
+              "leg_id": "C1-X",
+              "instrument": "SYN-X",
+              "name": "X 一单位",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 6.0,
+              "signed_cash": 6.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 6.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      },
+      {
+        "unit_id": "C1-Y",
+        "kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C1-Y",
+          "unit_kind": "SINGLE",
+          "title": "Y 一单位",
+          "leg_ids": [
+            "C1-Y"
+          ],
+          "splittable": true,
+          "net_valued": 4.0,
+          "legs": [
+            {
+              "leg_id": "C1-Y",
+              "instrument": "SYN-Y",
+              "name": "Y 一单位",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 4.0,
+              "signed_cash": 4.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 4.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      }
+    ],
+    "custody_views": {
+      "C1-X": {
+        "unit_id": "C1-X",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 6.0,
+        "missing_legs": [],
+        "legs": {
+          "C1-X": {
+            "leg_id": "C1-X",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C1-X-0001",
+                "receipt_id": "RCPT-C1-X"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      },
+      "C1-Y": {
+        "unit_id": "C1-Y",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 4.0,
+        "missing_legs": [],
+        "legs": {
+          "C1-Y": {
+            "leg_id": "C1-Y",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 4.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 4.0,
+                "receipt_no": "OLD-RX-C1-Y-0002",
+                "receipt_id": "RCPT-C1-Y"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    },
+    "buckets": {
+      "IMMEDIATE": [
+        "C1-X",
+        "C1-Y"
+      ],
+      "NEXT_WINDOW": [],
+      "LOCKED_COMBO": [],
+      "BLOCKED": []
+    },
+    "window_class": {
+      "C1-X": "IMMEDIATE",
+      "C1-Y": "IMMEDIATE"
+    },
+    "valuation_plan": {
+      "route_id": "ROUTE-C1-X+C1-Y",
+      "unit_ids": [
+        "C1-X",
+        "C1-Y"
+      ],
+      "valuation_cover": 10.0,
+      "target_total": 7.0,
+      "move_leg_count": 2,
+      "note": "仅按批准/更正后压力表在同一场景净额计算的最小清单；未施加托管凭据硬约束。"
+    }
+  },
+  "route_evaluations": [
+    {
+      "route": {
+        "route_id": "ROUTE-C1-X+C1-Y",
+        "mode": "ITEM",
+        "unit_ids": [
+          "C1-X",
+          "C1-Y"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 10.0,
+      "target_total": 7.0,
+      "valuation_feasible": true,
+      "move_leg_count": 2,
+      "all_paid": true,
+      "total_paid": 7.0,
+      "open_shortfall_amount": 0,
+      "payment_status": {
+        "O-C1-1": "PAID"
+      },
+      "rank_key": [
+        0,
+        0,
+        0.0,
+        2,
+        2,
+        "ROUTE-C1-X+C1-Y"
+      ],
+      "rank": 1
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-C1-X",
+        "mode": "ITEM",
+        "unit_ids": [
+          "C1-X"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 6.0,
+      "target_total": 7.0,
+      "valuation_feasible": false,
+      "move_leg_count": 1,
+      "all_paid": false,
+      "total_paid": 6.0,
+      "open_shortfall_amount": 1.0,
+      "payment_status": {
+        "O-C1-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        1.0,
+        1,
+        1,
+        "ROUTE-C1-X"
+      ],
+      "rank": 2
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-C1-Y",
+        "mode": "ITEM",
+        "unit_ids": [
+          "C1-Y"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 4.0,
+      "target_total": 7.0,
+      "valuation_feasible": false,
+      "move_leg_count": 1,
+      "all_paid": false,
+      "total_paid": 4.0,
+      "open_shortfall_amount": 3.0,
+      "payment_status": {
+        "O-C1-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        3.0,
+        1,
+        1,
+        "ROUTE-C1-Y"
+      ],
+      "rank": 3
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-EMPTY",
+        "mode": "ITEM",
+        "unit_ids": [],
+        "batch_id": null
+      },
+      "valuation_cover": 0,
+      "target_total": 7.0,
+      "valuation_feasible": false,
+      "move_leg_count": 0,
+      "all_paid": false,
+      "total_paid": 0.0,
+      "open_shortfall_amount": 7.0,
+      "payment_status": {
+        "O-C1-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        7.0,
+        0,
+        0,
+        "ROUTE-EMPTY"
+      ],
+      "rank": 4
+    }
+  ],
+  "chosen_route": {
+    "route_id": "ROUTE-C1-X+C1-Y",
+    "mode": "ITEM",
+    "unit_ids": [
+      "C1-X",
+      "C1-Y"
+    ],
+    "batch_id": null
+  },
+  "execution": {
+    "customer_id": "C1",
+    "route_id": "ROUTE-C1-X+C1-Y",
+    "mode": "ITEM",
+    "batch_id": null,
+    "horizon_cell": 0,
+    "total_due": 7.0,
+    "total_paid": 7.0,
+    "ending_free_cash": 3.0,
+    "ending_held_cash": 0.0,
+    "all_paid": true,
+    "open_shortfall_amount": 0,
+    "arrears_open": [],
+    "pending_open": [],
+    "shortfalls": [],
+    "payments": {
+      "O-C1-1": {
+        "obligation_id": "O-C1-1",
+        "due_cell": 0,
+        "amount_due": 7.0,
+        "amount_paid": 7.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 0,
+            "amount": 7.0,
+            "order_ref": "ROUTE-C1-X+C1-Y",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 0,
+        "late": false,
+        "shortfall_id": null,
+        "balance": 0.0
+      }
+    },
+    "orders": {
+      "C1-X": {
+        "order_id": "ORD-C1-X",
+        "route_id": "ROUTE-C1-X+C1-Y",
+        "unit_id": "C1-X",
+        "unit_kind": "SINGLE",
+        "title": "X 一单位",
+        "leg_ids": [
+          "C1-X"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-X": "OLD-RX-C1-X-0001"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C1-X-0001 到账 6"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      },
+      "C1-Y": {
+        "order_id": "ORD-C1-Y",
+        "route_id": "ROUTE-C1-X+C1-Y",
+        "unit_id": "C1-Y",
+        "unit_kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-Y": "OLD-RX-C1-Y-0002"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C1-Y-0002 到账 4"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    },
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 6.0,
+        "free_balance": 6.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-C1-X",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 10.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-C1-Y",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0003",
+        "cell": 0,
+        "kind": "APPLY",
+        "amount": 7.0,
+        "free_balance": 3.0,
+        "held_balance": 0.0,
+        "ref": "O-C1-1",
+        "note": "冲减付款单 O-C1-1（第 0 格截止 7）"
+      }
+    ],
+    "gaps": [],
+    "timeline": [
+      {
+        "cell": 0,
+        "phase": "cell_start",
+        "detail": "第 0 格开始"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_delivered",
+        "detail": "C1-X 全部腿交付"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_written_off",
+        "detail": "C1-X 已退出核销"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_delivered",
+        "detail": "C1-Y 全部腿交付"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_written_off",
+        "detail": "C1-Y 已退出核销"
+      },
+      {
+        "cell": 0,
+        "phase": "cell_end",
+        "detail": "可用现金 3，冻结/在途批次款 0"
+      }
+    ]
+  },
+  "residuals": [],
+  "residual_trace": {
+    "residuals": [],
+    "exit_orders": [
+      {
+        "order_id": "ORD-C1-X",
+        "route_id": "ROUTE-C1-X+C1-Y",
+        "unit_id": "C1-X",
+        "unit_kind": "SINGLE",
+        "title": "X 一单位",
+        "leg_ids": [
+          "C1-X"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-X": "OLD-RX-C1-X-0001"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C1-X-0001 到账 6"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      },
+      {
+        "order_id": "ORD-C1-Y",
+        "route_id": "ROUTE-C1-X+C1-Y",
+        "unit_id": "C1-Y",
+        "unit_kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-Y": "OLD-RX-C1-Y-0002"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C1-Y-0002 到账 4"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C1-1": {
+        "obligation_id": "O-C1-1",
+        "due_cell": 0,
+        "amount_due": 7.0,
+        "amount_paid": 7.0,
+        "status": "PAID",
+        "allocations": [
+          {
+            "cell": 0,
+            "amount": 7.0,
+            "order_ref": "ROUTE-C1-X+C1-Y",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": 0,
+        "late": false,
+        "shortfall_id": null,
+        "balance": 0.0
+      }
+    },
+    "shortfalls": [],
+    "receipt_gaps": [],
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 6.0,
+        "free_balance": 6.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-C1-X",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 10.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-C1-Y",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0003",
+        "cell": 0,
+        "kind": "APPLY",
+        "amount": 7.0,
+        "free_balance": 3.0,
+        "held_balance": 0.0,
+        "ref": "O-C1-1",
+        "note": "冲减付款单 O-C1-1（第 0 格截止 7）"
+      }
+    ],
+    "original_order_trace": {
+      "note": "所有退出单、回执号、付款单与欠款/待确认记录均带稳定 id，可按 route_id/order_id/obligation_id/receipt_no 原单回查。",
+      "route_id": "ROUTE-C1-X+C1-Y",
+      "batch_id": null,
+      "obligation_ids": [
+        "O-C1-1"
+      ],
+      "receipt_numbers": [
+        "OLD-RX-C1-X-0001",
+        "OLD-RX-C1-Y-0002"
+      ]
+    }
+  },
+  "explanations": [
+    "估值口径：请求 VR-c1_liability_7 使用同一场景快照（批准压力表 PP-APPROVED-2026-12；更正 CORR-LIAB-C1-7；复核覆盖 0 条价格、0 条质押），组合内互抵腿已净额化，未把分开估值的最好净回款相加。",
+    "纯估值最小清单为 ['C1-X', 'C1-Y']，估值净覆盖 10 vs 目标 7（动 2 条腿）。",
+    "托管行 CUST-OLD（原托管结算柜（切换前））独立核验后，本轮选定路线 ROUTE-C1-X+C1-Y（ITEM）：X 一单位、Y 一单位；择优次序为估值覆盖足额 → 托管实到账付清 → 缺口最小 → 少动仓位。",
+    "结算结果：目标款 7 已由真实到账账款冲减付清（付款发生格：[0]）；期末账面可用现金 3。"
+  ],
+  "headline": "来源文件把已批准负债 O-C1-1 由 6 更正为 7 后，X 单腿（6）不足，清单扩为 X+Y（10）。",
+  "recovery": null
+}
