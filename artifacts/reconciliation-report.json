@@ -1,0 +1,575 @@
+{
+  "title": "纸面策略盘后评议软件 · 授课演练",
+  "rule_answer": "不会。第二次押中形成的首过领案凭据按当时封存版本和资本前缀固定；之后失手只改变期末资本，不能抹掉观察窗口内第二拍的首次越线与占席。",
+  "textbook_cases": [
+    {
+      "name": "HHM",
+      "prediction_directions": [
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "market_prices": [
+        100,
+        102,
+        105,
+        104
+      ],
+      "window": [
+        1,
+        3
+      ],
+      "capital_prefix": [
+        "1",
+        "3/2",
+        "9/4",
+        "9/8"
+      ],
+      "first_cross_beat": 2,
+      "case": {
+        "case_id": "CASE-TEXT-HHM-B02-R001",
+        "trial_id": "TRIAL-HHM",
+        "registration_no": 1,
+        "seat_id": "SEAT-TEXT",
+        "duty_officer": "教材值班人",
+        "assigned_beat": 2,
+        "alpha": "1/2",
+        "threshold": "2",
+        "capital_at_cross": "9/4",
+        "evidence_route": "SIGNED_RECEIPT_PREFIX",
+        "evidence_ref": "7043c6a3065f19eb730ac3a67a0040af58be6c240b6577d06be7e7f66dd5ef60",
+        "allocation_manifest_hash": "3e735ca57a8ba9b5e0a0005502849fb4fb1040c0a0a843ebcc966f7282027f49",
+        "assigned_at": "2026-12-01T16:35:00+00:00",
+        "status": "ACTIVE"
+      },
+      "receipt_chain_valid": true,
+      "verification_errors": [],
+      "next_day_audit_signature_valid": true,
+      "seat_occupied_by": "TRIAL-HHM"
+    },
+    {
+      "name": "HMH",
+      "prediction_directions": [
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "market_prices": [
+        100,
+        102,
+        101,
+        103
+      ],
+      "window": [
+        1,
+        3
+      ],
+      "capital_prefix": [
+        "1",
+        "3/2",
+        "3/4",
+        "9/8"
+      ],
+      "first_cross_beat": null,
+      "case": null,
+      "receipt_chain_valid": true,
+      "verification_errors": [],
+      "next_day_audit_signature_valid": true,
+      "seat_occupied_by": null
+    },
+    {
+      "name": "HHM-WINDOW-B3-ONLY",
+      "prediction_directions": [
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "market_prices": [
+        100,
+        102,
+        105,
+        104
+      ],
+      "window": [
+        3,
+        3
+      ],
+      "capital_prefix": [
+        "1",
+        "3/2",
+        "9/4",
+        "9/8"
+      ],
+      "first_cross_beat": 2,
+      "case": null,
+      "receipt_chain_valid": true,
+      "verification_errors": [],
+      "next_day_audit_signature_valid": true,
+      "seat_occupied_by": null
+    }
+  ],
+  "same_beat_tie_drill": {
+    "session_id": "DRILL-TIE-B2",
+    "registration_order_opening_list": [
+      2,
+      1
+    ],
+    "two_sheets": {
+      "SHEET-REG-001": {
+        "registration_no": 1,
+        "prediction_sequence": [
+          "UP",
+          "UP",
+          "DOWN"
+        ],
+        "capital_prefix": [
+          "1",
+          "3/2",
+          "9/4",
+          "27/8"
+        ],
+        "first_cross_beat": 2,
+        "signed_route_case": {
+          "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+          "trial_id": "SHEET-REG-001",
+          "registration_no": 1,
+          "seat_id": "SEAT-ONE",
+          "duty_officer": "值班人·林审",
+          "assigned_beat": 2,
+          "alpha": "1/2",
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "evidence_route": "SIGNED_RECEIPT_PREFIX",
+          "evidence_ref": "2f4bb9e6d874706294a14b86c683a5e89798d9e23345dbbfa82bf4c2a0c3df03",
+          "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+          "assigned_at": "2026-12-01T16:35:00+00:00",
+          "status": "ACTIVE"
+        },
+        "package_route_case": {
+          "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+          "trial_id": "SHEET-REG-001",
+          "registration_no": 1,
+          "seat_id": "SEAT-ONE",
+          "duty_officer": "值班人·林审",
+          "assigned_beat": 2,
+          "alpha": "1/2",
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "evidence_route": "COMPLETE_PACKAGE",
+          "evidence_ref": "e946e3147c3c1a5ca9dbc37c01fdf21fc24630384d355d279b7deea3ca9d6aa9",
+          "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+          "assigned_at": "2026-12-01T16:35:00+00:00",
+          "status": "ACTIVE"
+        },
+        "signed_chain_valid": true,
+        "package_replay_valid_before_cold": true
+      },
+      "SHEET-REG-002": {
+        "registration_no": 2,
+        "prediction_sequence": [
+          "UP",
+          "UP",
+          "UP"
+        ],
+        "capital_prefix": [
+          "1",
+          "3/2",
+          "9/4",
+          "9/8"
+        ],
+        "first_cross_beat": 2,
+        "signed_overflow": {
+          "overflow_id": "OVERFLOW-0001",
+          "trial_id": "SHEET-REG-002",
+          "registration_no": 2,
+          "seat_id": "SEAT-ONE",
+          "beat": 2,
+          "first_cross_beat": 2,
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "reason": "Seat SEAT-ONE already occupied by case CASE-DRILL-TIE-B2-B02-R001 at beat 2",
+          "recorded_at": "2026-12-01T16:35:00+00:00"
+        },
+        "package_overflow": {
+          "overflow_id": "OVERFLOW-0001",
+          "trial_id": "SHEET-REG-002",
+          "registration_no": 2,
+          "seat_id": "SEAT-ONE",
+          "beat": 2,
+          "first_cross_beat": 2,
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "reason": "Seat SEAT-ONE already occupied by case CASE-DRILL-TIE-B2-B02-R001 at beat 2",
+          "recorded_at": "2026-12-01T16:35:00+00:00"
+        },
+        "package_replay_valid_before_cold": true
+      }
+    },
+    "beat_allocation": [
+      {
+        "beat": 1,
+        "assigned": [],
+        "overflow": []
+      },
+      {
+        "beat": 2,
+        "assigned": [
+          {
+            "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+            "trial_id": "SHEET-REG-001",
+            "registration_no": 1,
+            "seat_id": "SEAT-ONE",
+            "duty_officer": "值班人·林审",
+            "assigned_beat": 2,
+            "alpha": "1/2",
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "evidence_route": "SIGNED_RECEIPT_PREFIX",
+            "evidence_ref": "2f4bb9e6d874706294a14b86c683a5e89798d9e23345dbbfa82bf4c2a0c3df03",
+            "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+            "assigned_at": "2026-12-01T16:35:00+00:00",
+            "status": "ACTIVE"
+          }
+        ],
+        "overflow": [
+          {
+            "overflow_id": "OVERFLOW-0001",
+            "trial_id": "SHEET-REG-002",
+            "registration_no": 2,
+            "seat_id": "SEAT-ONE",
+            "beat": 2,
+            "first_cross_beat": 2,
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "reason": "Seat SEAT-ONE already occupied by case CASE-DRILL-TIE-B2-B02-R001 at beat 2",
+            "recorded_at": "2026-12-01T16:35:00+00:00"
+          }
+        ]
+      },
+      {
+        "beat": 3,
+        "assigned": [],
+        "overflow": []
+      }
+    ],
+    "historical_query": {
+      "receipt_id": "HIST-RECEIPT-REG001-B2",
+      "prefix_through_beat": 2,
+      "prefix_capital_at_beat2": "9/4",
+      "beat2_timing": {
+        "receipt_id": "HIST-RECEIPT-REG001-B2",
+        "trial_id": "SHEET-REG-001",
+        "beat": 2,
+        "classification": "EFFECTIVE",
+        "reason": "Exactly one on-time sealed version",
+        "market_published_at": "2026-12-01T16:30:00+00:00",
+        "result_revealed_at": "2026-12-01T16:30:00+00:00",
+        "prediction_arrived_at": "2026-12-01T08:49:48+00:00",
+        "prediction_sealed_at": "2026-12-01T08:50:00+00:00",
+        "effective_seal_id": "TIE-SHEET-REG-001-PRED-B2",
+        "late_seal_ids": [],
+        "ambiguous_seal_ids": []
+      },
+      "first_crossing_threshold_2": {
+        "receipt_id": "HIST-RECEIPT-REG001-B2",
+        "trial_id": "SHEET-REG-001",
+        "threshold": "2",
+        "first_cross_beat": 2,
+        "crossing_receipt_id": "RCPT-SHEET-REG-001-B02",
+        "capital_at_cross": "9/4",
+        "certified_through_beat": 2
+      }
+    },
+    "cold_storage_drill": {
+      "batch_id": "BATCH-TIE-MARKET-001",
+      "signed_prefix_still_verifies_after_cold": true,
+      "signed_prefix_errors_after_cold": [],
+      "package_replay_while_cold_ok": false,
+      "package_replay_cold_errors": [
+        "package beat 1 PKG-SHEET-REG-001-B01: Market batch BATCH-TIE-MARKET-001 is in cold storage; retrieve it before replaying TIE-P1 from the original closing file"
+      ],
+      "bare_closing_numbers_blocked": "Bare closing prices cannot be used for post-review: the dated/editioned source version, sealed prediction, signatures and ordered package chain must all be verified (or the cold batch must be retrieved).",
+      "package_replay_after_retrieval_ok": true,
+      "package_replay_after_retrieval_errors": [],
+      "recovered_final_capital": "27/8"
+    },
+    "late_and_reallocation": {
+      "loser_late_signed": {
+        "decision": "REJECTED_SEAT_FULL",
+        "existing_case_id": null,
+        "detail": "Trial reached threshold at beat 2 but seat SEAT-ONE was already occupied; overflow evidence retained. 掉线后晚到复核"
+      },
+      "winner_late_signed": {
+        "decision": "EXISTING_CASE_PRESERVED",
+        "existing_case_id": "CASE-DRILL-TIE-B2-B02-R001",
+        "detail": "Late/post-review request cannot rewrite case CASE-DRILL-TIE-B2-B02-R001 assigned at beat 2. 请求补充期末说明"
+      },
+      "loser_late_package": {
+        "decision": "REJECTED_SEAT_FULL",
+        "detail": "Trial reached threshold at beat 2 but seat SEAT-ONE was already occupied; overflow evidence retained. package route late request"
+      },
+      "post_open_reallocation_blocked": "Allocations were sealed before opening; a later alpha, window or duty officer cannot modify an old review case"
+    },
+    "next_day_audit": {
+      "audit_date": "2026-12-03",
+      "signed_manifest_signature_valid": true,
+      "package_manifest_signature_valid": true,
+      "seats": [
+        {
+          "seat_id": "SEAT-ONE",
+          "duty_officer": "值班人·林审",
+          "capacity": 1,
+          "occupied_by_case": "CASE-DRILL-TIE-B2-B02-R001",
+          "occupied_by_trial": "SHEET-REG-001",
+          "assigned_beat": 2,
+          "manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80"
+        }
+      ]
+    },
+    "reconciliation": {
+      "session_id": "DRILL-TIE-B2",
+      "audit_date": "2026-12-03",
+      "manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+      "manifest_signature_valid": true,
+      "seat_decision_signatures_valid": true,
+      "seat_decision_errors": [],
+      "reconciled": true,
+      "trial_count": 2,
+      "awarded_case_count_signed_route": 1,
+      "awarded_case_count_package_route": 1,
+      "overflow_count_signed_route": 1,
+      "overflow_count_package_route": 1,
+      "late_review_attempts_signed": [
+        {
+          "attempt_id": "LATE-0001",
+          "trial_id": "SHEET-REG-002",
+          "decision": "REJECTED_SEAT_FULL",
+          "existing_case_id": null,
+          "detail": "Trial reached threshold at beat 2 but seat SEAT-ONE was already occupied; overflow evidence retained. 掉线后晚到复核",
+          "requested_at": "2026-12-03T09:05:00+00:00"
+        },
+        {
+          "attempt_id": "LATE-0002",
+          "trial_id": "SHEET-REG-001",
+          "decision": "EXISTING_CASE_PRESERVED",
+          "existing_case_id": "CASE-DRILL-TIE-B2-B02-R001",
+          "detail": "Late/post-review request cannot rewrite case CASE-DRILL-TIE-B2-B02-R001 assigned at beat 2. 请求补充期末说明",
+          "requested_at": "2026-12-03T09:05:00+00:00"
+        }
+      ],
+      "late_review_attempts_package": [
+        {
+          "attempt_id": "LATE-0001",
+          "trial_id": "SHEET-REG-002",
+          "decision": "REJECTED_SEAT_FULL",
+          "existing_case_id": null,
+          "detail": "Trial reached threshold at beat 2 but seat SEAT-ONE was already occupied; overflow evidence retained. package route late request",
+          "requested_at": "2026-12-03T09:05:00+00:00"
+        }
+      ],
+      "seats": [
+        {
+          "seat_id": "SEAT-ONE",
+          "duty_officer": "值班人·林审",
+          "capacity": 1,
+          "signed_route_case": {
+            "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+            "trial_id": "SHEET-REG-001",
+            "registration_no": 1,
+            "seat_id": "SEAT-ONE",
+            "duty_officer": "值班人·林审",
+            "assigned_beat": 2,
+            "alpha": "1/2",
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "evidence_route": "SIGNED_RECEIPT_PREFIX",
+            "evidence_ref": "2f4bb9e6d874706294a14b86c683a5e89798d9e23345dbbfa82bf4c2a0c3df03",
+            "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+            "assigned_at": "2026-12-01T16:35:00+00:00",
+            "status": "ACTIVE"
+          },
+          "package_route_case": {
+            "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+            "trial_id": "SHEET-REG-001",
+            "registration_no": 1,
+            "seat_id": "SEAT-ONE",
+            "duty_officer": "值班人·林审",
+            "assigned_beat": 2,
+            "alpha": "1/2",
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "evidence_route": "COMPLETE_PACKAGE",
+            "evidence_ref": "e946e3147c3c1a5ca9dbc37c01fdf21fc24630384d355d279b7deea3ca9d6aa9",
+            "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+            "assigned_at": "2026-12-01T16:35:00+00:00",
+            "status": "ACTIVE"
+          },
+          "reconciled": true
+        }
+      ],
+      "trials": [
+        {
+          "trial_id": "SHEET-REG-002",
+          "registration_no": 2,
+          "alpha": "1/2",
+          "threshold": "2",
+          "observation_window": [
+            1,
+            3
+          ],
+          "duty_officer": "值班人·林审",
+          "seat_id": "SEAT-ONE",
+          "first_cross_beat_signed_route": 2,
+          "final_capital_signed_route": "9/8",
+          "final_capital_package_route": "9/8",
+          "signed_route_case": null,
+          "package_route_case": null,
+          "verification_errors_signed": [],
+          "verification_errors_package": [],
+          "checks": {
+            "signed_prefix_signature_chain": true,
+            "complete_package_signature_replay": true,
+            "final_capital_matches_both_routes": true,
+            "seat_assignment_matches_both_routes": true,
+            "original_allocation_hash_preserved": true
+          },
+          "ok": true
+        },
+        {
+          "trial_id": "SHEET-REG-001",
+          "registration_no": 1,
+          "alpha": "1/2",
+          "threshold": "2",
+          "observation_window": [
+            1,
+            3
+          ],
+          "duty_officer": "值班人·林审",
+          "seat_id": "SEAT-ONE",
+          "first_cross_beat_signed_route": 2,
+          "final_capital_signed_route": "27/8",
+          "final_capital_package_route": "27/8",
+          "signed_route_case": {
+            "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+            "trial_id": "SHEET-REG-001",
+            "registration_no": 1,
+            "seat_id": "SEAT-ONE",
+            "duty_officer": "值班人·林审",
+            "assigned_beat": 2,
+            "alpha": "1/2",
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "evidence_route": "SIGNED_RECEIPT_PREFIX",
+            "evidence_ref": "2f4bb9e6d874706294a14b86c683a5e89798d9e23345dbbfa82bf4c2a0c3df03",
+            "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+            "assigned_at": "2026-12-01T16:35:00+00:00",
+            "status": "ACTIVE"
+          },
+          "package_route_case": {
+            "case_id": "CASE-DRILL-TIE-B2-B02-R001",
+            "trial_id": "SHEET-REG-001",
+            "registration_no": 1,
+            "seat_id": "SEAT-ONE",
+            "duty_officer": "值班人·林审",
+            "assigned_beat": 2,
+            "alpha": "1/2",
+            "threshold": "2",
+            "capital_at_cross": "9/4",
+            "evidence_route": "COMPLETE_PACKAGE",
+            "evidence_ref": "e946e3147c3c1a5ca9dbc37c01fdf21fc24630384d355d279b7deea3ca9d6aa9",
+            "allocation_manifest_hash": "4a998100e055bf76ab4c396325a8d234c39e381a086b90670b2bd6612f38ca80",
+            "assigned_at": "2026-12-01T16:35:00+00:00",
+            "status": "ACTIVE"
+          },
+          "verification_errors_signed": [],
+          "verification_errors_package": [],
+          "checks": {
+            "signed_prefix_signature_chain": true,
+            "complete_package_signature_replay": true,
+            "final_capital_matches_both_routes": true,
+            "seat_assignment_matches_both_routes": true,
+            "original_allocation_hash_preserved": true
+          },
+          "ok": true
+        }
+      ],
+      "signed_overflow": [
+        {
+          "overflow_id": "OVERFLOW-0001",
+          "trial_id": "SHEET-REG-002",
+          "registration_no": 2,
+          "seat_id": "SEAT-ONE",
+          "beat": 2,
+          "first_cross_beat": 2,
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "reason": "Seat SEAT-ONE already occupied by case CASE-DRILL-TIE-B2-B02-R001 at beat 2",
+          "recorded_at": "2026-12-01T16:35:00+00:00"
+        }
+      ],
+      "package_overflow": [
+        {
+          "overflow_id": "OVERFLOW-0001",
+          "trial_id": "SHEET-REG-002",
+          "registration_no": 2,
+          "seat_id": "SEAT-ONE",
+          "beat": 2,
+          "first_cross_beat": 2,
+          "threshold": "2",
+          "capital_at_cross": "9/4",
+          "reason": "Seat SEAT-ONE already occupied by case CASE-DRILL-TIE-B2-B02-R001 at beat 2",
+          "recorded_at": "2026-12-01T16:35:00+00:00"
+        }
+      ]
+    }
+  },
+  "anomaly_drill": {
+    "classifications": {
+      "1": "EFFECTIVE",
+      "2": "DUPLICATE_AMBIGUOUS",
+      "3": "MISSING",
+      "4": "LATE"
+    },
+    "capital_prefix": [
+      "1",
+      "3/2",
+      "3/2",
+      "3/2",
+      "3/2"
+    ],
+    "receipt_statuses": [
+      "HIT",
+      "DUPLICATE_AMBIGUOUS",
+      "MISSING_PREDICTION",
+      "LATE_PREDICTION"
+    ],
+    "chain_valid": true,
+    "anomalies": [
+      {
+        "anomaly_id": "ANOM-0001",
+        "beat": 2,
+        "kind": "DUPLICATE_AMBIGUOUS",
+        "seal_ids": [
+          "EDGE-DUP-B2-A",
+          "EDGE-DUP-B2-B"
+        ],
+        "message": "Multiple on-time duplicate seals have no unique latest sealed version; effective version cannot be determined"
+      },
+      {
+        "anomaly_id": "ANOM-0002",
+        "beat": 4,
+        "kind": "LATE",
+        "seal_ids": [
+          "EDGE-LATE-B4"
+        ],
+        "message": "Prediction EDGE-LATE-B4 was sealed at 2026-12-03T16:40:00+00:00 after result reveal at 2026-12-03T16:30:00+00:00; excluded from scoring"
+      }
+    ],
+    "receipt_beats": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}
