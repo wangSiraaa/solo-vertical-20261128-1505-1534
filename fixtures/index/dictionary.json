@@ -1,0 +1,37 @@
+{
+  "layout": "u8 type, u8 payload bytes, then u32 big endian fields; nonmatching lengths remain unresolved",
+  "versions": [
+    {
+      "from": [
+        0,
+        0
+      ],
+      "types": {
+        "1": [
+          "owner",
+          "expires",
+          "shared_visits"
+        ]
+      }
+    },
+    {
+      "from": [
+        11,
+        2
+      ],
+      "types": {
+        "1": [
+          "owner",
+          "expires",
+          "single",
+          "extensions"
+        ],
+        "2": [
+          "owner",
+          "count",
+          "new_expiry"
+        ]
+      }
+    }
+  ]
+}

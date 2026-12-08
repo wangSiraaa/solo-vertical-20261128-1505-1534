@@ -1,0 +1,14 @@
+{
+  "mobile_service": "portable vouchers or raw event segment",
+  "portable_bytes_per_entitlement": 6,
+  "raw_segment_prices": [
+    14,
+    18,
+    14
+  ],
+  "quota_units": 46,
+  "both_encodings_charged_separately": true,
+  "late_dictionary_for": "R/v2",
+  "source_offline_after_export": true,
+  "normal_entitlements": 2
+}

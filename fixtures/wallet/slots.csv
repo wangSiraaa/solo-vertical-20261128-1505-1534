@@ -1,0 +1,5 @@
+day,machine,start,end,room
+6,M1,9,11,A
+7,M1,9,10,A
+8,M2,12,14,B
+10,M2,9,11,B
