@@ -1,0 +1,128 @@
+{
+  "document_type": "member_self_recomputation",
+  "cycle_id": "COURSE-2026-W49",
+  "member_id": "B",
+  "display_name": "乙",
+  "registered_weight": "1",
+  "cycle_cap_total": "14",
+  "cycle_cap_used_by_issued_calls": "10",
+  "cycle_cap_remaining": "4",
+  "cap_note": "Every issued call counts against the cap immediately, even if unpaid.",
+  "prepay_recomputation": {
+    "initial_balance": "4",
+    "topups": [
+      {
+        "document_id": "TOPUP-20261201-B",
+        "date": "2026-12-01",
+        "amount": "2",
+        "source": "第一次违约后成员补足预付层（课程演练凭证）",
+        "balance_after": "2"
+      }
+    ],
+    "event_deductions": [
+      {
+        "event_id": "EVT-001",
+        "event_document": "events/EVT-001.signed.json",
+        "balance_before": "4",
+        "consumed": "4",
+        "balance_after": "0",
+        "allocation_rule": "consumed_total * member_balance / sum_survivor_balances"
+      },
+      {
+        "event_id": "EVT-002",
+        "event_document": "events/EVT-002.signed.json",
+        "balance_before": "2",
+        "consumed": "2",
+        "balance_after": "0",
+        "allocation_rule": "consumed_total * member_balance / sum_survivor_balances"
+      }
+    ],
+    "deducted_total": "6",
+    "topped_total": "2",
+    "recomputed_balance": "0",
+    "current_ledger_balance": "0",
+    "matches_ledger": true
+  },
+  "calls": [
+    {
+      "call_id": "CALL-001-B",
+      "event_id": "EVT-001",
+      "issued_at": "2026-12-01T09:30:00+08:00",
+      "due_at": "2026-12-01T17:00:00+08:00",
+      "call_amount": "5",
+      "allocation_trace": {
+        "member_id": "B",
+        "weight": "1",
+        "cap_remaining_before": "14",
+        "allocated_amount": "5",
+        "cap_remaining_after": "9",
+        "cap_binding": false
+      },
+      "paid_confirmed": "5",
+      "in_transit": "0",
+      "issued_but_unpaid": "0",
+      "status": "paid",
+      "appropriations": [
+        {
+          "appropriation_id": "APR-20261201-B-001",
+          "amount": "5",
+          "status": "arrived",
+          "created_at": "2026-12-01T14:10:00+08:00",
+          "arrived_at": "2026-12-01T14:10:00+08:00",
+          "manifest_id": "MF-TREASURY-B-20261201"
+        }
+      ]
+    },
+    {
+      "call_id": "CALL-002-B",
+      "event_id": "EVT-002",
+      "issued_at": "2026-12-02T09:00:00+08:00",
+      "due_at": "2026-12-02T17:00:00+08:00",
+      "call_amount": "5",
+      "allocation_trace": {
+        "member_id": "B",
+        "weight": "1",
+        "cap_remaining_before": "9",
+        "allocated_amount": "5",
+        "cap_remaining_after": "4",
+        "cap_binding": false
+      },
+      "paid_confirmed": "5",
+      "in_transit": "0",
+      "issued_but_unpaid": "0",
+      "status": "paid",
+      "appropriations": [
+        {
+          "appropriation_id": "APR-20261202-B-001",
+          "amount": "3",
+          "status": "arrived",
+          "created_at": "2026-12-02T10:20:00+08:00",
+          "arrived_at": "2026-12-02T10:20:00+08:00",
+          "manifest_id": "MF-TREASURY-B-20261202"
+        },
+        {
+          "appropriation_id": "APR-20261203-B-001",
+          "amount": "2",
+          "status": "arrived",
+          "created_at": "2026-12-03T10:05:00+08:00",
+          "arrived_at": "2026-12-03T10:05:00+08:00",
+          "manifest_id": "MF-TREASURY-B-20261203"
+        }
+      ]
+    }
+  ],
+  "call_summary": {
+    "issued_total": "10",
+    "confirmed_paid_total": "10",
+    "issued_but_unpaid_total": "0",
+    "cap_used_equals_issued_total": true
+  },
+  "recompute_instruction": "Member can verify each prepay deduction from the signed event allocation and each call from its capped weight round; payments are proved only by imported signed treasury receipts with matching appropriation ids.",
+  "signature": {
+    "alg": "HMAC-SHA256",
+    "signer": "CLEARING-HOUSE-LOCAL-MEMBER-RECOMPUTE",
+    "key_id": "clearing-drill-hmac",
+    "canonical_sha256": "4ad0f45ea1383df9190d09f42a55b109bedd7ae9ad85b0e3cd119cb067326f53",
+    "hmac_sha256": "96972cf28343e073c8da67d763bb964f4661568b9f3d99eace960faf34f21d6c"
+  }
+}

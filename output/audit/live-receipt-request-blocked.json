@@ -1,0 +1,10 @@
+{
+  "cabinet_id": "TREASURY-A",
+  "member_id": "A",
+  "date": "2026-12-02",
+  "request_route": "clearing_house_daily_receipt_request",
+  "error": "TREASURY-A cannot answer receipt request at close; a previously delivered signed daily manifest remains usable",
+  "delivered_manifest_before_disconnect": "MF-TREASURY-A-20261202",
+  "same_day_reconciliation": "use_imported_signed_manifest",
+  "rule": "live request waits for cabinet response; delivered manifest remains valid"
+}

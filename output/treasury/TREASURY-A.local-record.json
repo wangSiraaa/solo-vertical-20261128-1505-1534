@@ -1,0 +1,68 @@
+{
+  "cabinet_id": "TREASURY-A",
+  "member_id": "A",
+  "display_name": "甲独立金库",
+  "cash_on_hand": "2",
+  "active_lock_total": "0",
+  "available_cash": "2",
+  "online": false,
+  "locks": [],
+  "appropriations": {
+    "APR-20261201-A-001": {
+      "appropriation_id": "APR-20261201-A-001",
+      "cabinet_id": "TREASURY-A",
+      "member_id": "A",
+      "call_id": "CALL-001-A",
+      "event_id": "EVT-001",
+      "amount": "5",
+      "created_at": "2026-12-01T14:05:00+08:00",
+      "payment_date": "2026-12-01",
+      "status": "arrived",
+      "order_sequence": 1,
+      "arrived_at": "2026-12-01T14:05:00+08:00"
+    },
+    "APR-20261202-A-001": {
+      "appropriation_id": "APR-20261202-A-001",
+      "cabinet_id": "TREASURY-A",
+      "member_id": "A",
+      "call_id": "CALL-002-A",
+      "event_id": "EVT-002",
+      "amount": "3",
+      "created_at": "2026-12-02T10:15:00+08:00",
+      "payment_date": "2026-12-02",
+      "status": "arrived",
+      "order_sequence": 1,
+      "arrived_at": "2026-12-02T10:15:00+08:00"
+    }
+  },
+  "receipts": [
+    {
+      "receipt_id": "RCP-APR-20261201-A-001",
+      "appropriation_id": "APR-20261201-A-001",
+      "cabinet_id": "TREASURY-A",
+      "member_id": "A",
+      "call_id": "CALL-001-A",
+      "event_id": "EVT-001",
+      "amount": "5",
+      "status": "arrived",
+      "receipt_time": "2026-12-01T14:05:00+08:00",
+      "arrival_date": "2026-12-01",
+      "report_date": "2026-12-01",
+      "source": "treasury_local_receipt"
+    },
+    {
+      "receipt_id": "RCP-APR-20261202-A-001",
+      "appropriation_id": "APR-20261202-A-001",
+      "cabinet_id": "TREASURY-A",
+      "member_id": "A",
+      "call_id": "CALL-002-A",
+      "event_id": "EVT-002",
+      "amount": "3",
+      "status": "arrived",
+      "receipt_time": "2026-12-02T10:15:00+08:00",
+      "arrival_date": "2026-12-02",
+      "report_date": "2026-12-02",
+      "source": "treasury_local_receipt"
+    }
+  ]
+}
