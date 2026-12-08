@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forced-exit-orchestrator"
+version = "1.0.0"
+description = "强制退仓编排模拟：压力估值、托管结算、批次/逐项承诺与剩余头寸回查"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+forced-exit = "forced_exit.cli:main"
+
+[tool.setuptools]
+packages = ["forced_exit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

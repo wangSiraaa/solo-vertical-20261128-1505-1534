@@ -1,0 +1,9 @@
+{
+  "source_file": "liability_correction_20261202.json",
+  "issued_by": "付款义务来源方（来源文件）",
+  "issued_at": "2026-12-02T09:20:00+08:00",
+  "corrections": [
+    {"obligation_id": "O-C1-1", "field": "amount", "approved_value": 6, "corrected_value": 7, "reason": "当班应付金额经来源文件更正为 7 元"}
+  ],
+  "integrity_note": "来源文件可对已经批准的负债数更正；原批准数保留在 obligations.json 与更正台账中，原单可回查。"
+}
