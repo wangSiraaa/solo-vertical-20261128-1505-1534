@@ -1,0 +1,750 @@
+{
+  "report_kind": "round",
+  "scenario_id": "c1_pledge_new_custodian",
+  "title": "恢复 X=6，换新托管柜后证明 X 早已质押不能释放：真实最多退 4，留 2 欠款",
+  "customer_id": "C1",
+  "customer_name": "当班凑 6 元客户",
+  "custodian_id": "CUST-NEW",
+  "custodian_name": "新托管结算柜（换托管行后）",
+  "mode": "ITEM",
+  "horizon_cell": 0,
+  "correction_ids": [],
+  "review_summary": {
+    "price_overrides": [],
+    "pledge_records": []
+  },
+  "snapshot": [
+    {
+      "instrument": "SYN-X",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 X"
+    },
+    {
+      "instrument": "SYN-Y",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 Y"
+    },
+    {
+      "instrument": "SYN-P",
+      "net_unit": 3.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 P"
+    },
+    {
+      "instrument": "SYN-Q",
+      "net_unit": 5.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 Q"
+    },
+    {
+      "instrument": "SYN-A",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 A"
+    },
+    {
+      "instrument": "SYN-B",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 B"
+    },
+    {
+      "instrument": "SYN-Z",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "互抵合成券 Z（多/空同券）"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "O-C1-1",
+      "customer_id": "C1",
+      "title": "当班截止需凑足 6 元",
+      "amount": 6.0,
+      "due_cell": 0,
+      "deferrable": false,
+      "source": "approved-payment-order",
+      "corrected_from": null,
+      "correction_id": null
+    }
+  ],
+  "valuation_request": {
+    "request_id": "VR-c1_pledge_new_custodian",
+    "customer_id": "C1",
+    "customer_name": "当班凑 6 元客户",
+    "custodian_id": "CUST-NEW",
+    "custodian_name": "新托管结算柜（换托管行后）",
+    "correction_ids": [],
+    "review_summary": {
+      "price_overrides": [],
+      "pledge_records": []
+    },
+    "snapshot": [
+      {
+        "instrument": "SYN-X",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 X"
+      },
+      {
+        "instrument": "SYN-Y",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 Y"
+      },
+      {
+        "instrument": "SYN-P",
+        "net_unit": 3.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 P"
+      },
+      {
+        "instrument": "SYN-Q",
+        "net_unit": 5.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 Q"
+      },
+      {
+        "instrument": "SYN-A",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 A"
+      },
+      {
+        "instrument": "SYN-B",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 B"
+      },
+      {
+        "instrument": "SYN-Z",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "互抵合成券 Z（多/空同券）"
+      }
+    ],
+    "obligations": [
+      {
+        "obligation_id": "O-C1-1",
+        "customer_id": "C1",
+        "title": "当班截止需凑足 6 元",
+        "amount": 6.0,
+        "due_cell": 0,
+        "deferrable": false,
+        "source": "approved-payment-order",
+        "corrected_from": null,
+        "correction_id": null
+      }
+    ],
+    "units": [
+      {
+        "unit_id": "C1-X",
+        "kind": "SINGLE",
+        "title": "X 一单位",
+        "leg_ids": [
+          "C1-X"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C1-X",
+          "unit_kind": "SINGLE",
+          "title": "X 一单位",
+          "leg_ids": [
+            "C1-X"
+          ],
+          "splittable": true,
+          "net_valued": 6.0,
+          "legs": [
+            {
+              "leg_id": "C1-X",
+              "instrument": "SYN-X",
+              "name": "X 一单位",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 6.0,
+              "signed_cash": 6.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 6.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      },
+      {
+        "unit_id": "C1-Y",
+        "kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "",
+        "valuation": {
+          "unit_id": "C1-Y",
+          "unit_kind": "SINGLE",
+          "title": "Y 一单位",
+          "leg_ids": [
+            "C1-Y"
+          ],
+          "splittable": true,
+          "net_valued": 4.0,
+          "legs": [
+            {
+              "leg_id": "C1-Y",
+              "instrument": "SYN-Y",
+              "name": "Y 一单位",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 4.0,
+              "signed_cash": 4.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 4.0,
+          "offsetting": false,
+          "netting_note": ""
+        }
+      }
+    ],
+    "custody_views": {
+      "C1-X": {
+        "unit_id": "C1-X",
+        "blocked": true,
+        "blocked_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+        "completable_cell": null,
+        "window_realizable": 0,
+        "missing_legs": [],
+        "legs": {
+          "C1-X": {
+            "leg_id": "C1-X",
+            "releasable": false,
+            "blocking_pledge_id": "PL-C1-X-001",
+            "blocking_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+            "current_window_receipt": 0,
+            "confirmed_path": [],
+            "missing_receipt": null
+          }
+        }
+      },
+      "C1-Y": {
+        "unit_id": "C1-Y",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 4.0,
+        "missing_legs": [],
+        "legs": {
+          "C1-Y": {
+            "leg_id": "C1-Y",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 4.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 4.0,
+                "receipt_no": "NEW-RX-C1-Y-9002",
+                "receipt_id": "RCPT-NEW-C1-Y"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    },
+    "buckets": {
+      "IMMEDIATE": [
+        "C1-Y"
+      ],
+      "NEXT_WINDOW": [],
+      "LOCKED_COMBO": [],
+      "BLOCKED": [
+        "C1-X"
+      ]
+    },
+    "window_class": {
+      "C1-X": "BLOCKED",
+      "C1-Y": "IMMEDIATE"
+    },
+    "valuation_plan": {
+      "route_id": "ROUTE-C1-X",
+      "unit_ids": [
+        "C1-X"
+      ],
+      "valuation_cover": 6.0,
+      "target_total": 6.0,
+      "move_leg_count": 1,
+      "note": "仅按批准/更正后压力表在同一场景净额计算的最小清单；未施加托管凭据硬约束。"
+    }
+  },
+  "route_evaluations": [
+    {
+      "route": {
+        "route_id": "ROUTE-C1-Y",
+        "mode": "ITEM",
+        "unit_ids": [
+          "C1-Y"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 4.0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 1,
+      "all_paid": false,
+      "total_paid": 4.0,
+      "open_shortfall_amount": 2.0,
+      "payment_status": {
+        "O-C1-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        2.0,
+        1,
+        1,
+        "ROUTE-C1-Y"
+      ],
+      "rank": 1
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-EMPTY",
+        "mode": "ITEM",
+        "unit_ids": [],
+        "batch_id": null
+      },
+      "valuation_cover": 0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 0,
+      "all_paid": false,
+      "total_paid": 0.0,
+      "open_shortfall_amount": 6.0,
+      "payment_status": {
+        "O-C1-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        6.0,
+        0,
+        0,
+        "ROUTE-EMPTY"
+      ],
+      "rank": 2
+    }
+  ],
+  "chosen_route": {
+    "route_id": "ROUTE-C1-Y",
+    "mode": "ITEM",
+    "unit_ids": [
+      "C1-Y"
+    ],
+    "batch_id": null
+  },
+  "execution": {
+    "customer_id": "C1",
+    "route_id": "ROUTE-C1-Y",
+    "mode": "ITEM",
+    "batch_id": null,
+    "horizon_cell": 0,
+    "total_due": 6.0,
+    "total_paid": 4.0,
+    "ending_free_cash": 0.0,
+    "ending_held_cash": 0.0,
+    "all_paid": false,
+    "open_shortfall_amount": 2.0,
+    "arrears_open": [
+      {
+        "shortfall_id": "SF-001-O-C1-1",
+        "obligation_id": "O-C1-1",
+        "customer_id": "C1",
+        "amount": 2.0,
+        "kind": "ARREARS",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。",
+        "route_id": "ROUTE-C1-Y",
+        "commitment": "按所选路线 ROUTE-C1-Y 承诺记录欠款，原单可回查",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。"
+          }
+        ]
+      }
+    ],
+    "pending_open": [],
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C1-1",
+        "obligation_id": "O-C1-1",
+        "customer_id": "C1",
+        "amount": 2.0,
+        "kind": "ARREARS",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。",
+        "route_id": "ROUTE-C1-Y",
+        "commitment": "按所选路线 ROUTE-C1-Y 承诺记录欠款，原单可回查",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C1-1": {
+        "obligation_id": "O-C1-1",
+        "due_cell": 0,
+        "amount_due": 6.0,
+        "amount_paid": 4.0,
+        "status": "ARREARS",
+        "allocations": [
+          {
+            "cell": 0,
+            "amount": 4.0,
+            "order_ref": "ROUTE-C1-Y",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": null,
+        "late": false,
+        "shortfall_id": "SF-001-O-C1-1",
+        "balance": 2.0
+      }
+    },
+    "orders": {
+      "C1-Y": {
+        "order_id": "ORD-C1-Y",
+        "route_id": "ROUTE-C1-Y",
+        "unit_id": "C1-Y",
+        "unit_kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-Y": "NEW-RX-C1-Y-9002"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 NEW-RX-C1-Y-9002 到账 4"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    },
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 4.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-NEW-C1-Y",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 0,
+        "kind": "APPLY",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 0.0,
+        "ref": "O-C1-1",
+        "note": "冲减付款单 O-C1-1（第 0 格截止 6）"
+      }
+    ],
+    "gaps": [],
+    "timeline": [
+      {
+        "cell": 0,
+        "phase": "cell_start",
+        "detail": "第 0 格开始"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_delivered",
+        "detail": "C1-Y 全部腿交付"
+      },
+      {
+        "cell": 0,
+        "phase": "unit_written_off",
+        "detail": "C1-Y 已退出核销"
+      },
+      {
+        "cell": 0,
+        "phase": "shortfall_recorded",
+        "detail": "SF-001-O-C1-1 ARREARS 2：付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。"
+      },
+      {
+        "cell": 0,
+        "phase": "cell_end",
+        "detail": "可用现金 0，冻结/在途批次款 0"
+      }
+    ]
+  },
+  "residuals": [
+    {
+      "leg_id": "C1-X",
+      "name": "X 一单位",
+      "instrument": "SYN-X",
+      "quantity": 1.0,
+      "side": "LONG",
+      "unit_id": "C1-X",
+      "unit_kind": "SINGLE",
+      "pressure_unit_net": 6.0,
+      "price_source": "APPROVED",
+      "stressed_exposure": 6.0,
+      "signed_stressed_cash": 6.0,
+      "reason_code": "PLEDGED_BLOCKED",
+      "reason": "托管柜硬约束：质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。；压力表估值 6 仍在（来源 APPROVED），但账户可用凭据/质押状态使本窗不能释放，不能作为退出腿，保留为尾部头寸并挂质押/凭据记录回查。",
+      "linked": {
+        "unit_id": "C1-X",
+        "pledge_id": "PL-C1-X-001",
+        "pledgee": "质押权人 PLD-2026-0441"
+      },
+      "custody": {
+        "unit_id": "C1-X",
+        "blocked": true,
+        "blocked_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+        "completable_cell": null,
+        "window_realizable": 0,
+        "missing_legs": [],
+        "legs": {
+          "C1-X": {
+            "leg_id": "C1-X",
+            "releasable": false,
+            "blocking_pledge_id": "PL-C1-X-001",
+            "blocking_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+            "current_window_receipt": 0,
+            "confirmed_path": [],
+            "missing_receipt": null
+          }
+        }
+      }
+    }
+  ],
+  "residual_trace": {
+    "residuals": [
+      {
+        "leg_id": "C1-X",
+        "name": "X 一单位",
+        "instrument": "SYN-X",
+        "quantity": 1.0,
+        "side": "LONG",
+        "unit_id": "C1-X",
+        "unit_kind": "SINGLE",
+        "pressure_unit_net": 6.0,
+        "price_source": "APPROVED",
+        "stressed_exposure": 6.0,
+        "signed_stressed_cash": 6.0,
+        "reason_code": "PLEDGED_BLOCKED",
+        "reason": "托管柜硬约束：质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。；压力表估值 6 仍在（来源 APPROVED），但账户可用凭据/质押状态使本窗不能释放，不能作为退出腿，保留为尾部头寸并挂质押/凭据记录回查。",
+        "linked": {
+          "unit_id": "C1-X",
+          "pledge_id": "PL-C1-X-001",
+          "pledgee": "质押权人 PLD-2026-0441"
+        },
+        "custody": {
+          "unit_id": "C1-X",
+          "blocked": true,
+          "blocked_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+          "completable_cell": null,
+          "window_realizable": 0,
+          "missing_legs": [],
+          "legs": {
+            "C1-X": {
+              "leg_id": "C1-X",
+              "releasable": false,
+              "blocking_pledge_id": "PL-C1-X-001",
+              "blocking_reason": "质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。",
+              "current_window_receipt": 0,
+              "confirmed_path": [],
+              "missing_receipt": null
+            }
+          }
+        }
+      }
+    ],
+    "exit_orders": [
+      {
+        "order_id": "ORD-C1-Y",
+        "route_id": "ROUTE-C1-Y",
+        "unit_id": "C1-Y",
+        "unit_kind": "SINGLE",
+        "title": "Y 一单位",
+        "leg_ids": [
+          "C1-Y"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WRITTEN_OFF",
+        "created_cell": 0,
+        "delivered_cell": 0,
+        "written_off_cell": 0,
+        "receipt_refs": {
+          "C1-Y": "NEW-RX-C1-Y-9002"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 NEW-RX-C1-Y-9002 到账 4"
+          },
+          {
+            "cell": 0,
+            "kind": "delivered",
+            "detail": "全部腿独立回执齐备，交割完成"
+          },
+          {
+            "cell": 0,
+            "kind": "written_off",
+            "detail": "退出仓位已核销记账，原单可回查"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C1-1": {
+        "obligation_id": "O-C1-1",
+        "due_cell": 0,
+        "amount_due": 6.0,
+        "amount_paid": 4.0,
+        "status": "ARREARS",
+        "allocations": [
+          {
+            "cell": 0,
+            "amount": 4.0,
+            "order_ref": "ROUTE-C1-Y",
+            "note": "实落账款冲减本轮目标"
+          }
+        ],
+        "paid_cell": null,
+        "late": false,
+        "shortfall_id": "SF-001-O-C1-1",
+        "balance": 2.0
+      }
+    },
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C1-1",
+        "obligation_id": "O-C1-1",
+        "customer_id": "C1",
+        "amount": 2.0,
+        "kind": "ARREARS",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。",
+        "route_id": "ROUTE-C1-Y",
+        "commitment": "按所选路线 ROUTE-C1-Y 承诺记录欠款，原单可回查",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。"
+          }
+        ]
+      }
+    ],
+    "receipt_gaps": [],
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 4.0,
+        "free_balance": 4.0,
+        "held_balance": 0.0,
+        "ref": "RCPT-NEW-C1-Y",
+        "note": "交割回款真正走到账页，计入可用现金"
+      },
+      {
+        "entry_id": "LE-0002",
+        "cell": 0,
+        "kind": "APPLY",
+        "amount": 4.0,
+        "free_balance": 0.0,
+        "held_balance": 0.0,
+        "ref": "O-C1-1",
+        "note": "冲减付款单 O-C1-1（第 0 格截止 6）"
+      }
+    ],
+    "original_order_trace": {
+      "note": "所有退出单、回执号、付款单与欠款/待确认记录均带稳定 id，可按 route_id/order_id/obligation_id/receipt_no 原单回查。",
+      "route_id": "ROUTE-C1-Y",
+      "batch_id": null,
+      "obligation_ids": [
+        "O-C1-1"
+      ],
+      "receipt_numbers": [
+        "NEW-RX-C1-Y-9002"
+      ]
+    }
+  },
+  "explanations": [
+    "估值口径：请求 VR-c1_pledge_new_custodian 使用同一场景快照（批准压力表 PP-APPROVED-2026-12；更正 无；复核覆盖 0 条价格、0 条质押），组合内互抵腿已净额化，未把分开估值的最好净回款相加。",
+    "纯估值最小清单为 ['C1-X']，估值净覆盖 6 vs 目标 6（动 1 条腿）。",
+    "托管行 CUST-NEW（新托管结算柜（换托管行后））独立核验后，本轮选定路线 ROUTE-C1-Y（ITEM）：Y 一单位；择优次序为估值覆盖足额 → 托管实到账付清 → 缺口最小 → 少动仓位。",
+    "结算结果：目标 6，实付 4，未结清缺口 2（欠款/待确认台账见 execution.shortfalls）。",
+    "尾部/缺口留痕：付款单 O-C1-1 已过第 0 格截止，实落账款不足，真实欠款 2。（记录 SF-001-O-C1-1，状态 OPEN，原路线 ROUTE-C1-Y 可回查）。",
+    "保留尾部头寸 C1-X（PLEDGED_BLOCKED，压力风险敞口 6）：托管柜硬约束：质押冻结 PL-C1-X-001（质押权人 PLD-2026-0441，自 2026-05-11）：客户的 X 早已质押且不能释放；压力表仍为 6，但托管柜核验本窗 X 可释放回款为 0。；压力表估值 6 仍在（来源 APPROVED），但账户可用凭据/质押状态使本窗不能释放，不能作为退出腿，保留为尾部头寸并挂质押/凭据记录回查。"
+  ],
+  "headline": "同一份压力模型未改，强制退出清单变化的直接原因在托管柜侧：新托管行凭据显示 X 早已质押、不能释放，估值清单中的 X 被托管硬约束剔除，实际只能退 Y（真实 4），6 元目标留下 2 元欠款，X 作为质押尾部留档。",
+  "recovery": null
+}

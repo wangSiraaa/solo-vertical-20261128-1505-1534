@@ -1,0 +1,2 @@
+# 本项目仅使用 Python 标准库（json/dataclasses/http.server/unittest 等），无第三方依赖。
+# Python >= 3.10

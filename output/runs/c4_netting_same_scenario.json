@@ -1,0 +1,609 @@
+{
+  "report_kind": "round",
+  "scenario_id": "c4_netting_same_scenario",
+  "title": "同场景互抵腿估值：Z 多空各一，同一压力表下净回款为 0，不得把分开估值的最好净回款相加",
+  "customer_id": "C4",
+  "customer_name": "同场景互抵组合客户",
+  "custodian_id": "CUST-OLD",
+  "custodian_name": "原托管结算柜（切换前）",
+  "mode": "ITEM",
+  "horizon_cell": 0,
+  "correction_ids": [],
+  "review_summary": {
+    "price_overrides": [],
+    "pledge_records": []
+  },
+  "snapshot": [
+    {
+      "instrument": "SYN-X",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 X"
+    },
+    {
+      "instrument": "SYN-Y",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 Y"
+    },
+    {
+      "instrument": "SYN-P",
+      "net_unit": 3.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 P"
+    },
+    {
+      "instrument": "SYN-Q",
+      "net_unit": 5.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 Q"
+    },
+    {
+      "instrument": "SYN-A",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 A"
+    },
+    {
+      "instrument": "SYN-B",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 B"
+    },
+    {
+      "instrument": "SYN-Z",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "互抵合成券 Z（多/空同券）"
+    }
+  ],
+  "obligations": [],
+  "valuation_request": {
+    "request_id": "VR-c4_netting_same_scenario",
+    "customer_id": "C4",
+    "customer_name": "同场景互抵组合客户",
+    "custodian_id": "CUST-OLD",
+    "custodian_name": "原托管结算柜（切换前）",
+    "correction_ids": [],
+    "review_summary": {
+      "price_overrides": [],
+      "pledge_records": []
+    },
+    "snapshot": [
+      {
+        "instrument": "SYN-X",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 X"
+      },
+      {
+        "instrument": "SYN-Y",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 Y"
+      },
+      {
+        "instrument": "SYN-P",
+        "net_unit": 3.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 P"
+      },
+      {
+        "instrument": "SYN-Q",
+        "net_unit": 5.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 Q"
+      },
+      {
+        "instrument": "SYN-A",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 A"
+      },
+      {
+        "instrument": "SYN-B",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 B"
+      },
+      {
+        "instrument": "SYN-Z",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "互抵合成券 Z（多/空同券）"
+      }
+    ],
+    "obligations": [],
+    "units": [
+      {
+        "unit_id": "SPREAD-C4",
+        "kind": "COMBO",
+        "title": "同场景互抵的合成价差组合（估值单元）",
+        "leg_ids": [
+          "C4-ZL",
+          "C4-ZS"
+        ],
+        "splittable": true,
+        "atomic": false,
+        "source": "BOOK",
+        "contract_id": "CTR-SPREAD-Z",
+        "valuation": {
+          "unit_id": "SPREAD-C4",
+          "unit_kind": "COMBO",
+          "title": "同场景互抵的合成价差组合（估值单元）",
+          "leg_ids": [
+            "C4-ZL",
+            "C4-ZS"
+          ],
+          "splittable": true,
+          "net_valued": 0.0,
+          "legs": [
+            {
+              "leg_id": "C4-ZL",
+              "instrument": "SYN-Z",
+              "name": "Z 多头一单位",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 6.0,
+              "signed_cash": 6.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            },
+            {
+              "leg_id": "C4-ZS",
+              "instrument": "SYN-Z",
+              "name": "Z 空头一单位（平仓为现金流出）",
+              "quantity": 1.0,
+              "side": "SHORT",
+              "unit_net": 6.0,
+              "signed_cash": -6.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 12.0,
+          "offsetting": true,
+          "netting_note": "同一快照内带符号净额化：0；若把各腿分开取最好净回款再按绝对值相加会得到 12（错误口径，禁止用于覆盖判断）。"
+        }
+      }
+    ],
+    "custody_views": {
+      "SPREAD-C4": {
+        "unit_id": "SPREAD-C4",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 12.0,
+        "missing_legs": [],
+        "legs": {
+          "C4-ZL": {
+            "leg_id": "C4-ZL",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZL-0201",
+                "receipt_id": "RCPT-C4-ZL"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C4-ZS": {
+            "leg_id": "C4-ZS",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZS-0202",
+                "receipt_id": "RCPT-C4-ZS"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    },
+    "buckets": {
+      "IMMEDIATE": [
+        "SPREAD-C4"
+      ],
+      "NEXT_WINDOW": [],
+      "LOCKED_COMBO": [],
+      "BLOCKED": []
+    },
+    "window_class": {
+      "SPREAD-C4": "IMMEDIATE"
+    },
+    "valuation_plan": {
+      "route_id": "ROUTE-EMPTY",
+      "unit_ids": [],
+      "valuation_cover": 0,
+      "target_total": 0,
+      "move_leg_count": 0,
+      "note": "仅按批准/更正后压力表在同一场景净额计算的最小清单；未施加托管凭据硬约束。"
+    }
+  },
+  "route_evaluations": [
+    {
+      "route": {
+        "route_id": "ROUTE-EMPTY",
+        "mode": "ITEM",
+        "unit_ids": [],
+        "batch_id": null
+      },
+      "valuation_cover": 0,
+      "target_total": 0,
+      "valuation_feasible": true,
+      "move_leg_count": 0,
+      "all_paid": true,
+      "total_paid": 0,
+      "open_shortfall_amount": 0,
+      "payment_status": {},
+      "rank_key": [
+        0,
+        0,
+        0.0,
+        0,
+        0,
+        "ROUTE-EMPTY"
+      ],
+      "rank": 1
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-SPREAD-C4",
+        "mode": "ITEM",
+        "unit_ids": [
+          "SPREAD-C4"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 0.0,
+      "target_total": 0,
+      "valuation_feasible": true,
+      "move_leg_count": 2,
+      "all_paid": true,
+      "total_paid": 0,
+      "open_shortfall_amount": 0,
+      "payment_status": {},
+      "rank_key": [
+        0,
+        0,
+        0.0,
+        2,
+        1,
+        "ROUTE-SPREAD-C4"
+      ],
+      "rank": 2
+    }
+  ],
+  "chosen_route": {
+    "route_id": "ROUTE-EMPTY",
+    "mode": "ITEM",
+    "unit_ids": [],
+    "batch_id": null
+  },
+  "execution": {
+    "customer_id": "C4",
+    "route_id": "ROUTE-EMPTY",
+    "mode": "ITEM",
+    "batch_id": null,
+    "horizon_cell": 0,
+    "total_due": 0,
+    "total_paid": 0,
+    "ending_free_cash": 0.0,
+    "ending_held_cash": 0.0,
+    "all_paid": true,
+    "open_shortfall_amount": 0,
+    "arrears_open": [],
+    "pending_open": [],
+    "shortfalls": [],
+    "payments": {},
+    "orders": {},
+    "ledger": [],
+    "gaps": [],
+    "timeline": [
+      {
+        "cell": 0,
+        "phase": "cell_start",
+        "detail": "第 0 格开始"
+      },
+      {
+        "cell": 0,
+        "phase": "receipt_outside_route",
+        "detail": "腿 C4-ZL 的回执 OLD-RX-C4-ZL-0201 不属于路线 ROUTE-EMPTY，不冲减本轮"
+      },
+      {
+        "cell": 0,
+        "phase": "receipt_outside_route",
+        "detail": "腿 C4-ZS 的回执 OLD-RX-C4-ZS-0202 不属于路线 ROUTE-EMPTY，不冲减本轮"
+      },
+      {
+        "cell": 0,
+        "phase": "cell_end",
+        "detail": "可用现金 0，冻结/在途批次款 0"
+      }
+    ]
+  },
+  "residuals": [
+    {
+      "leg_id": "C4-ZL",
+      "name": "Z 多头一单位",
+      "instrument": "SYN-Z",
+      "quantity": 1.0,
+      "side": "LONG",
+      "unit_id": "SPREAD-C4",
+      "unit_kind": "COMBO",
+      "pressure_unit_net": 6.0,
+      "price_source": "APPROVED",
+      "stressed_exposure": 6.0,
+      "signed_stressed_cash": 6.0,
+      "reason_code": "VALUATION_ONLY",
+      "reason": "本场景为估值/净额化演示，无付款目标与执行路线，仓簿头寸全部留档回查。",
+      "linked": {},
+      "custody": {
+        "unit_id": "SPREAD-C4",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 12.0,
+        "missing_legs": [],
+        "legs": {
+          "C4-ZL": {
+            "leg_id": "C4-ZL",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZL-0201",
+                "receipt_id": "RCPT-C4-ZL"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C4-ZS": {
+            "leg_id": "C4-ZS",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZS-0202",
+                "receipt_id": "RCPT-C4-ZS"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    },
+    {
+      "leg_id": "C4-ZS",
+      "name": "Z 空头一单位（平仓为现金流出）",
+      "instrument": "SYN-Z",
+      "quantity": 1.0,
+      "side": "SHORT",
+      "unit_id": "SPREAD-C4",
+      "unit_kind": "COMBO",
+      "pressure_unit_net": 6.0,
+      "price_source": "APPROVED",
+      "stressed_exposure": 6.0,
+      "signed_stressed_cash": -6.0,
+      "reason_code": "VALUATION_ONLY",
+      "reason": "本场景为估值/净额化演示，无付款目标与执行路线，仓簿头寸全部留档回查。",
+      "linked": {},
+      "custody": {
+        "unit_id": "SPREAD-C4",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": 0,
+        "window_realizable": 12.0,
+        "missing_legs": [],
+        "legs": {
+          "C4-ZL": {
+            "leg_id": "C4-ZL",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZL-0201",
+                "receipt_id": "RCPT-C4-ZL"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C4-ZS": {
+            "leg_id": "C4-ZS",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 6.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 6.0,
+                "receipt_no": "OLD-RX-C4-ZS-0202",
+                "receipt_id": "RCPT-C4-ZS"
+              }
+            ],
+            "missing_receipt": null
+          }
+        }
+      }
+    }
+  ],
+  "residual_trace": {
+    "residuals": [
+      {
+        "leg_id": "C4-ZL",
+        "name": "Z 多头一单位",
+        "instrument": "SYN-Z",
+        "quantity": 1.0,
+        "side": "LONG",
+        "unit_id": "SPREAD-C4",
+        "unit_kind": "COMBO",
+        "pressure_unit_net": 6.0,
+        "price_source": "APPROVED",
+        "stressed_exposure": 6.0,
+        "signed_stressed_cash": 6.0,
+        "reason_code": "VALUATION_ONLY",
+        "reason": "本场景为估值/净额化演示，无付款目标与执行路线，仓簿头寸全部留档回查。",
+        "linked": {},
+        "custody": {
+          "unit_id": "SPREAD-C4",
+          "blocked": false,
+          "blocked_reason": "",
+          "completable_cell": 0,
+          "window_realizable": 12.0,
+          "missing_legs": [],
+          "legs": {
+            "C4-ZL": {
+              "leg_id": "C4-ZL",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 6.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 6.0,
+                  "receipt_no": "OLD-RX-C4-ZL-0201",
+                  "receipt_id": "RCPT-C4-ZL"
+                }
+              ],
+              "missing_receipt": null
+            },
+            "C4-ZS": {
+              "leg_id": "C4-ZS",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 6.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 6.0,
+                  "receipt_no": "OLD-RX-C4-ZS-0202",
+                  "receipt_id": "RCPT-C4-ZS"
+                }
+              ],
+              "missing_receipt": null
+            }
+          }
+        }
+      },
+      {
+        "leg_id": "C4-ZS",
+        "name": "Z 空头一单位（平仓为现金流出）",
+        "instrument": "SYN-Z",
+        "quantity": 1.0,
+        "side": "SHORT",
+        "unit_id": "SPREAD-C4",
+        "unit_kind": "COMBO",
+        "pressure_unit_net": 6.0,
+        "price_source": "APPROVED",
+        "stressed_exposure": 6.0,
+        "signed_stressed_cash": -6.0,
+        "reason_code": "VALUATION_ONLY",
+        "reason": "本场景为估值/净额化演示，无付款目标与执行路线，仓簿头寸全部留档回查。",
+        "linked": {},
+        "custody": {
+          "unit_id": "SPREAD-C4",
+          "blocked": false,
+          "blocked_reason": "",
+          "completable_cell": 0,
+          "window_realizable": 12.0,
+          "missing_legs": [],
+          "legs": {
+            "C4-ZL": {
+              "leg_id": "C4-ZL",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 6.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 6.0,
+                  "receipt_no": "OLD-RX-C4-ZL-0201",
+                  "receipt_id": "RCPT-C4-ZL"
+                }
+              ],
+              "missing_receipt": null
+            },
+            "C4-ZS": {
+              "leg_id": "C4-ZS",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 6.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 6.0,
+                  "receipt_no": "OLD-RX-C4-ZS-0202",
+                  "receipt_id": "RCPT-C4-ZS"
+                }
+              ],
+              "missing_receipt": null
+            }
+          }
+        }
+      }
+    ],
+    "exit_orders": [],
+    "payments": {},
+    "shortfalls": [],
+    "receipt_gaps": [],
+    "ledger": [],
+    "original_order_trace": {
+      "note": "所有退出单、回执号、付款单与欠款/待确认记录均带稳定 id，可按 route_id/order_id/obligation_id/receipt_no 原单回查。",
+      "route_id": "ROUTE-EMPTY",
+      "batch_id": null,
+      "obligation_ids": [],
+      "receipt_numbers": []
+    }
+  },
+  "explanations": [
+    "估值口径：请求 VR-c4_netting_same_scenario 使用同一场景快照（批准压力表 PP-APPROVED-2026-12；更正 无；复核覆盖 0 条价格、0 条质押），组合内互抵腿已净额化，未把分开估值的最好净回款相加。",
+    "纯估值最小清单为 空，估值净覆盖 0 vs 目标 0（动 0 条腿）。",
+    "托管行 CUST-OLD（原托管结算柜（切换前））独立核验后，本轮选定路线 ROUTE-EMPTY（ITEM）：不动仓；择优次序为估值覆盖足额 → 托管实到账付清 → 缺口最小 → 少动仓位。",
+    "结算结果：目标款 0 已由真实到账账款冲减付清（付款发生格：[]）；期末账面可用现金 0。",
+    "净额化提示：同场景互抵的合成价差组合（估值单元）：同一快照内带符号净额化：0；若把各腿分开取最好净回款再按绝对值相加会得到 12（错误口径，禁止用于覆盖判断）。"
+  ],
+  "headline": "同场景下 Z 多空各一的互抵组合净回款为 0（而非绝对值相加的 12）；复核改价后两腿仍在同一快照重估、净额不变。",
+  "recovery": null
+}

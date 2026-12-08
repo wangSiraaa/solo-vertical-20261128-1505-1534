@@ -1,0 +1,893 @@
+{
+  "report_kind": "round",
+  "scenario_id": "c2_pair_missing_receipt",
+  "title": "新客户两腿成对归还：独立到账回执缺一边，不得记全额已办",
+  "customer_id": "C2",
+  "customer_name": "新客户（成对归还合同）",
+  "custodian_id": "CUST-OLD",
+  "custodian_name": "原托管结算柜（切换前）",
+  "mode": "ITEM",
+  "horizon_cell": 0,
+  "correction_ids": [],
+  "review_summary": {
+    "price_overrides": [],
+    "pledge_records": []
+  },
+  "snapshot": [
+    {
+      "instrument": "SYN-X",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 X"
+    },
+    {
+      "instrument": "SYN-Y",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "合成头寸 Y"
+    },
+    {
+      "instrument": "SYN-P",
+      "net_unit": 3.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 P"
+    },
+    {
+      "instrument": "SYN-Q",
+      "net_unit": 5.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "成对归还腿 Q"
+    },
+    {
+      "instrument": "SYN-A",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 A"
+    },
+    {
+      "instrument": "SYN-B",
+      "net_unit": 4.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "时序独立腿 B"
+    },
+    {
+      "instrument": "SYN-Z",
+      "net_unit": 6.0,
+      "source": "APPROVED",
+      "source_id": "PP-APPROVED-2026-12",
+      "note": "互抵合成券 Z（多/空同券）"
+    }
+  ],
+  "obligations": [
+    {
+      "obligation_id": "O-C2-1",
+      "customer_id": "C2",
+      "title": "成对归还客户当班义务 6 元",
+      "amount": 6.0,
+      "due_cell": 0,
+      "deferrable": false,
+      "source": "approved-payment-order",
+      "corrected_from": null,
+      "correction_id": null
+    }
+  ],
+  "valuation_request": {
+    "request_id": "VR-c2_pair_missing_receipt",
+    "customer_id": "C2",
+    "customer_name": "新客户（成对归还合同）",
+    "custodian_id": "CUST-OLD",
+    "custodian_name": "原托管结算柜（切换前）",
+    "correction_ids": [],
+    "review_summary": {
+      "price_overrides": [],
+      "pledge_records": []
+    },
+    "snapshot": [
+      {
+        "instrument": "SYN-X",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 X"
+      },
+      {
+        "instrument": "SYN-Y",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "合成头寸 Y"
+      },
+      {
+        "instrument": "SYN-P",
+        "net_unit": 3.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 P"
+      },
+      {
+        "instrument": "SYN-Q",
+        "net_unit": 5.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "成对归还腿 Q"
+      },
+      {
+        "instrument": "SYN-A",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 A"
+      },
+      {
+        "instrument": "SYN-B",
+        "net_unit": 4.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "时序独立腿 B"
+      },
+      {
+        "instrument": "SYN-Z",
+        "net_unit": 6.0,
+        "source": "APPROVED",
+        "source_id": "PP-APPROVED-2026-12",
+        "note": "互抵合成券 Z（多/空同券）"
+      }
+    ],
+    "obligations": [
+      {
+        "obligation_id": "O-C2-1",
+        "customer_id": "C2",
+        "title": "成对归还客户当班义务 6 元",
+        "amount": 6.0,
+        "due_cell": 0,
+        "deferrable": false,
+        "source": "approved-payment-order",
+        "corrected_from": null,
+        "correction_id": null
+      }
+    ],
+    "units": [
+      {
+        "unit_id": "PAIR-C2",
+        "kind": "COMBO",
+        "title": "需要成对归还的两腿合同",
+        "leg_ids": [
+          "C2-P",
+          "C2-Q"
+        ],
+        "splittable": false,
+        "atomic": true,
+        "source": "BOOK",
+        "contract_id": "CTR-RET-PAIR-C2",
+        "valuation": {
+          "unit_id": "PAIR-C2",
+          "unit_kind": "COMBO",
+          "title": "需要成对归还的两腿合同",
+          "leg_ids": [
+            "C2-P",
+            "C2-Q"
+          ],
+          "splittable": false,
+          "net_valued": 8.0,
+          "legs": [
+            {
+              "leg_id": "C2-P",
+              "instrument": "SYN-P",
+              "name": "成对腿 P",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 3.0,
+              "signed_cash": 3.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            },
+            {
+              "leg_id": "C2-Q",
+              "instrument": "SYN-Q",
+              "name": "成对腿 Q",
+              "quantity": 1.0,
+              "side": "LONG",
+              "unit_net": 5.0,
+              "signed_cash": 5.0,
+              "price_source": "APPROVED",
+              "price_source_id": "PP-APPROVED-2026-12"
+            }
+          ],
+          "gross_abs_sum": 8.0,
+          "offsetting": false,
+          "netting_note": "合同不可拆组合，按整体一个估值单元出清，净回款 8 不得拆成单腿推荐。"
+        }
+      }
+    ],
+    "custody_views": {
+      "PAIR-C2": {
+        "unit_id": "PAIR-C2",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": null,
+        "window_realizable": 0.0,
+        "missing_legs": [
+          "C2-Q"
+        ],
+        "legs": {
+          "C2-P": {
+            "leg_id": "C2-P",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 3.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 3.0,
+                "receipt_no": "OLD-RX-C2-P-0101",
+                "receipt_id": "RCPT-C2-P"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C2-Q": {
+            "leg_id": "C2-Q",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 0,
+            "confirmed_path": [],
+            "missing_receipt": {
+              "receipt_id": "RCPT-C2-Q-GAP",
+              "leg_id": "C2-Q",
+              "cell": 0,
+              "amount": 5.0,
+              "state": "MISSING",
+              "receipt_no": null,
+              "expected_receipt_no": "OLD-RX-C2-Q-0102",
+              "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账",
+              "injected": false
+            }
+          }
+        }
+      }
+    },
+    "buckets": {
+      "IMMEDIATE": [],
+      "NEXT_WINDOW": [],
+      "LOCKED_COMBO": [
+        "PAIR-C2"
+      ],
+      "BLOCKED": []
+    },
+    "window_class": {
+      "PAIR-C2": "LOCKED_COMBO"
+    },
+    "valuation_plan": {
+      "route_id": "ROUTE-PAIR-C2",
+      "unit_ids": [
+        "PAIR-C2"
+      ],
+      "valuation_cover": 8.0,
+      "target_total": 6.0,
+      "move_leg_count": 2,
+      "note": "仅按批准/更正后压力表在同一场景净额计算的最小清单；未施加托管凭据硬约束。"
+    }
+  },
+  "route_evaluations": [
+    {
+      "route": {
+        "route_id": "ROUTE-PAIR-C2",
+        "mode": "ITEM",
+        "unit_ids": [
+          "PAIR-C2"
+        ],
+        "batch_id": null
+      },
+      "valuation_cover": 8.0,
+      "target_total": 6.0,
+      "valuation_feasible": true,
+      "move_leg_count": 2,
+      "all_paid": false,
+      "total_paid": 0.0,
+      "open_shortfall_amount": 6.0,
+      "payment_status": {
+        "O-C2-1": "PENDING"
+      },
+      "rank_key": [
+        0,
+        1,
+        6.0,
+        2,
+        1,
+        "ROUTE-PAIR-C2"
+      ],
+      "rank": 1
+    },
+    {
+      "route": {
+        "route_id": "ROUTE-EMPTY",
+        "mode": "ITEM",
+        "unit_ids": [],
+        "batch_id": null
+      },
+      "valuation_cover": 0,
+      "target_total": 6.0,
+      "valuation_feasible": false,
+      "move_leg_count": 0,
+      "all_paid": false,
+      "total_paid": 0.0,
+      "open_shortfall_amount": 6.0,
+      "payment_status": {
+        "O-C2-1": "ARREARS"
+      },
+      "rank_key": [
+        1,
+        1,
+        6.0,
+        0,
+        0,
+        "ROUTE-EMPTY"
+      ],
+      "rank": 2
+    }
+  ],
+  "chosen_route": {
+    "route_id": "ROUTE-PAIR-C2",
+    "mode": "ITEM",
+    "unit_ids": [
+      "PAIR-C2"
+    ],
+    "batch_id": null
+  },
+  "execution": {
+    "customer_id": "C2",
+    "route_id": "ROUTE-PAIR-C2",
+    "mode": "ITEM",
+    "batch_id": null,
+    "horizon_cell": 0,
+    "total_due": 6.0,
+    "total_paid": 0.0,
+    "ending_free_cash": 0.0,
+    "ending_held_cash": 3.0,
+    "all_paid": false,
+    "open_shortfall_amount": 6.0,
+    "arrears_open": [],
+    "pending_open": [
+      {
+        "shortfall_id": "SF-001-O-C2-1",
+        "obligation_id": "O-C2-1",
+        "customer_id": "C2",
+        "amount": 6.0,
+        "kind": "PENDING",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。",
+        "route_id": "ROUTE-PAIR-C2",
+        "commitment": "按路线 ROUTE-PAIR-C2 的合同承诺：缺边回执确认并组合齐腿后核销",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。"
+          }
+        ]
+      }
+    ],
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C2-1",
+        "obligation_id": "O-C2-1",
+        "customer_id": "C2",
+        "amount": 6.0,
+        "kind": "PENDING",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。",
+        "route_id": "ROUTE-PAIR-C2",
+        "commitment": "按路线 ROUTE-PAIR-C2 的合同承诺：缺边回执确认并组合齐腿后核销",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C2-1": {
+        "obligation_id": "O-C2-1",
+        "due_cell": 0,
+        "amount_due": 6.0,
+        "amount_paid": 0.0,
+        "status": "PENDING",
+        "allocations": [],
+        "paid_cell": null,
+        "late": false,
+        "shortfall_id": "SF-001-O-C2-1",
+        "balance": 6.0
+      }
+    },
+    "orders": {
+      "PAIR-C2": {
+        "order_id": "ORD-PAIR-C2",
+        "route_id": "ROUTE-PAIR-C2",
+        "unit_id": "PAIR-C2",
+        "unit_kind": "COMBO",
+        "title": "需要成对归还的两腿合同",
+        "leg_ids": [
+          "C2-P",
+          "C2-Q"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WAITING_RECEIPT",
+        "created_cell": 0,
+        "delivered_cell": null,
+        "written_off_cell": null,
+        "receipt_refs": {
+          "C2-P": "OLD-RX-C2-P-0101"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C2-P-0101 到账 3"
+          },
+          {
+            "cell": 0,
+            "kind": "receipt_missing",
+            "detail": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"
+          }
+        ]
+      }
+    },
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 3.0,
+        "free_balance": 0.0,
+        "held_balance": 3.0,
+        "ref": "RCPT-C2-P",
+        "note": "交割回款已走到账页；不可拆组合两腿齐核销前冻结（不释放）"
+      }
+    ],
+    "gaps": [
+      {
+        "gap_id": "GAP-001",
+        "leg_id": "C2-Q",
+        "unit_id": "PAIR-C2",
+        "expected_cell": 0,
+        "detail": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"
+      }
+    ],
+    "timeline": [
+      {
+        "cell": 0,
+        "phase": "cell_start",
+        "detail": "第 0 格开始"
+      },
+      {
+        "cell": 0,
+        "phase": "receipt_gap",
+        "detail": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"
+      },
+      {
+        "cell": 0,
+        "phase": "shortfall_recorded",
+        "detail": "SF-001-O-C2-1 PENDING 6：付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。"
+      },
+      {
+        "cell": 0,
+        "phase": "cell_end",
+        "detail": "可用现金 0，冻结/在途批次款 3"
+      }
+    ]
+  },
+  "residuals": [
+    {
+      "leg_id": "C2-P",
+      "name": "成对腿 P",
+      "instrument": "SYN-P",
+      "quantity": 1.0,
+      "side": "LONG",
+      "unit_id": "PAIR-C2",
+      "unit_kind": "COMBO",
+      "pressure_unit_net": 3.0,
+      "price_source": "APPROVED",
+      "stressed_exposure": 3.0,
+      "signed_stressed_cash": 3.0,
+      "reason_code": "COMBO_WAITING_OTHER_LEG",
+      "reason": "合同不可拆组合 PAIR-C2 须两腿齐；本腿回执已到，但缺 C2-Q，不能把组合拆成单腿退出。",
+      "linked": {
+        "order_id": "ORD-PAIR-C2",
+        "unit_id": "PAIR-C2",
+        "gap_ids": [
+          "GAP-001"
+        ]
+      },
+      "custody": {
+        "unit_id": "PAIR-C2",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": null,
+        "window_realizable": 0.0,
+        "missing_legs": [
+          "C2-Q"
+        ],
+        "legs": {
+          "C2-P": {
+            "leg_id": "C2-P",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 3.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 3.0,
+                "receipt_no": "OLD-RX-C2-P-0101",
+                "receipt_id": "RCPT-C2-P"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C2-Q": {
+            "leg_id": "C2-Q",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 0,
+            "confirmed_path": [],
+            "missing_receipt": {
+              "receipt_id": "RCPT-C2-Q-GAP",
+              "leg_id": "C2-Q",
+              "cell": 0,
+              "amount": 5.0,
+              "state": "MISSING",
+              "receipt_no": null,
+              "expected_receipt_no": "OLD-RX-C2-Q-0102",
+              "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账",
+              "injected": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "leg_id": "C2-Q",
+      "name": "成对腿 Q",
+      "instrument": "SYN-Q",
+      "quantity": 1.0,
+      "side": "LONG",
+      "unit_id": "PAIR-C2",
+      "unit_kind": "COMBO",
+      "pressure_unit_net": 5.0,
+      "price_source": "APPROVED",
+      "stressed_exposure": 5.0,
+      "signed_stressed_cash": 5.0,
+      "reason_code": "RECEIPT_MISSING",
+      "reason": "不可拆组合 PAIR-C2 的本腿独立到账回执缺失（None）；缺一边不得记全额已办。",
+      "linked": {
+        "order_id": "ORD-PAIR-C2",
+        "unit_id": "PAIR-C2",
+        "gap_ids": [
+          "GAP-001"
+        ]
+      },
+      "custody": {
+        "unit_id": "PAIR-C2",
+        "blocked": false,
+        "blocked_reason": "",
+        "completable_cell": null,
+        "window_realizable": 0.0,
+        "missing_legs": [
+          "C2-Q"
+        ],
+        "legs": {
+          "C2-P": {
+            "leg_id": "C2-P",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 3.0,
+            "confirmed_path": [
+              {
+                "cell": 0,
+                "amount": 3.0,
+                "receipt_no": "OLD-RX-C2-P-0101",
+                "receipt_id": "RCPT-C2-P"
+              }
+            ],
+            "missing_receipt": null
+          },
+          "C2-Q": {
+            "leg_id": "C2-Q",
+            "releasable": true,
+            "blocking_pledge_id": null,
+            "blocking_reason": "",
+            "current_window_receipt": 0,
+            "confirmed_path": [],
+            "missing_receipt": {
+              "receipt_id": "RCPT-C2-Q-GAP",
+              "leg_id": "C2-Q",
+              "cell": 0,
+              "amount": 5.0,
+              "state": "MISSING",
+              "receipt_no": null,
+              "expected_receipt_no": "OLD-RX-C2-Q-0102",
+              "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账",
+              "injected": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "residual_trace": {
+    "residuals": [
+      {
+        "leg_id": "C2-P",
+        "name": "成对腿 P",
+        "instrument": "SYN-P",
+        "quantity": 1.0,
+        "side": "LONG",
+        "unit_id": "PAIR-C2",
+        "unit_kind": "COMBO",
+        "pressure_unit_net": 3.0,
+        "price_source": "APPROVED",
+        "stressed_exposure": 3.0,
+        "signed_stressed_cash": 3.0,
+        "reason_code": "COMBO_WAITING_OTHER_LEG",
+        "reason": "合同不可拆组合 PAIR-C2 须两腿齐；本腿回执已到，但缺 C2-Q，不能把组合拆成单腿退出。",
+        "linked": {
+          "order_id": "ORD-PAIR-C2",
+          "unit_id": "PAIR-C2",
+          "gap_ids": [
+            "GAP-001"
+          ]
+        },
+        "custody": {
+          "unit_id": "PAIR-C2",
+          "blocked": false,
+          "blocked_reason": "",
+          "completable_cell": null,
+          "window_realizable": 0.0,
+          "missing_legs": [
+            "C2-Q"
+          ],
+          "legs": {
+            "C2-P": {
+              "leg_id": "C2-P",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 3.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 3.0,
+                  "receipt_no": "OLD-RX-C2-P-0101",
+                  "receipt_id": "RCPT-C2-P"
+                }
+              ],
+              "missing_receipt": null
+            },
+            "C2-Q": {
+              "leg_id": "C2-Q",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 0,
+              "confirmed_path": [],
+              "missing_receipt": {
+                "receipt_id": "RCPT-C2-Q-GAP",
+                "leg_id": "C2-Q",
+                "cell": 0,
+                "amount": 5.0,
+                "state": "MISSING",
+                "receipt_no": null,
+                "expected_receipt_no": "OLD-RX-C2-Q-0102",
+                "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账",
+                "injected": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "leg_id": "C2-Q",
+        "name": "成对腿 Q",
+        "instrument": "SYN-Q",
+        "quantity": 1.0,
+        "side": "LONG",
+        "unit_id": "PAIR-C2",
+        "unit_kind": "COMBO",
+        "pressure_unit_net": 5.0,
+        "price_source": "APPROVED",
+        "stressed_exposure": 5.0,
+        "signed_stressed_cash": 5.0,
+        "reason_code": "RECEIPT_MISSING",
+        "reason": "不可拆组合 PAIR-C2 的本腿独立到账回执缺失（None）；缺一边不得记全额已办。",
+        "linked": {
+          "order_id": "ORD-PAIR-C2",
+          "unit_id": "PAIR-C2",
+          "gap_ids": [
+            "GAP-001"
+          ]
+        },
+        "custody": {
+          "unit_id": "PAIR-C2",
+          "blocked": false,
+          "blocked_reason": "",
+          "completable_cell": null,
+          "window_realizable": 0.0,
+          "missing_legs": [
+            "C2-Q"
+          ],
+          "legs": {
+            "C2-P": {
+              "leg_id": "C2-P",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 3.0,
+              "confirmed_path": [
+                {
+                  "cell": 0,
+                  "amount": 3.0,
+                  "receipt_no": "OLD-RX-C2-P-0101",
+                  "receipt_id": "RCPT-C2-P"
+                }
+              ],
+              "missing_receipt": null
+            },
+            "C2-Q": {
+              "leg_id": "C2-Q",
+              "releasable": true,
+              "blocking_pledge_id": null,
+              "blocking_reason": "",
+              "current_window_receipt": 0,
+              "confirmed_path": [],
+              "missing_receipt": {
+                "receipt_id": "RCPT-C2-Q-GAP",
+                "leg_id": "C2-Q",
+                "cell": 0,
+                "amount": 5.0,
+                "state": "MISSING",
+                "receipt_no": null,
+                "expected_receipt_no": "OLD-RX-C2-Q-0102",
+                "note": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账",
+                "injected": false
+              }
+            }
+          }
+        }
+      }
+    ],
+    "exit_orders": [
+      {
+        "order_id": "ORD-PAIR-C2",
+        "route_id": "ROUTE-PAIR-C2",
+        "unit_id": "PAIR-C2",
+        "unit_kind": "COMBO",
+        "title": "需要成对归还的两腿合同",
+        "leg_ids": [
+          "C2-P",
+          "C2-Q"
+        ],
+        "mode": "ITEM",
+        "batch_id": null,
+        "status": "WAITING_RECEIPT",
+        "created_cell": 0,
+        "delivered_cell": null,
+        "written_off_cell": null,
+        "receipt_refs": {
+          "C2-P": "OLD-RX-C2-P-0101"
+        },
+        "events": [
+          {
+            "cell": 0,
+            "kind": "receipt_posted",
+            "detail": "独立回执 OLD-RX-C2-P-0101 到账 3"
+          },
+          {
+            "cell": 0,
+            "kind": "receipt_missing",
+            "detail": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"
+          }
+        ]
+      }
+    ],
+    "payments": {
+      "O-C2-1": {
+        "obligation_id": "O-C2-1",
+        "due_cell": 0,
+        "amount_due": 6.0,
+        "amount_paid": 0.0,
+        "status": "PENDING",
+        "allocations": [],
+        "paid_cell": null,
+        "late": false,
+        "shortfall_id": "SF-001-O-C2-1",
+        "balance": 6.0
+      }
+    },
+    "shortfalls": [
+      {
+        "shortfall_id": "SF-001-O-C2-1",
+        "obligation_id": "O-C2-1",
+        "customer_id": "C2",
+        "amount": 6.0,
+        "kind": "PENDING",
+        "status": "OPEN",
+        "opened_cell": 0,
+        "expected_cure_cell": null,
+        "cured_cell": null,
+        "cured_amount": 0.0,
+        "reason": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。",
+        "route_id": "ROUTE-PAIR-C2",
+        "commitment": "按路线 ROUTE-PAIR-C2 的合同承诺：缺边回执确认并组合齐腿后核销",
+        "history": [
+          {
+            "cell": 0,
+            "detail": "付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。"
+          }
+        ]
+      }
+    ],
+    "receipt_gaps": [
+      {
+        "gap_id": "GAP-001",
+        "leg_id": "C2-Q",
+        "unit_id": "PAIR-C2",
+        "expected_cell": 0,
+        "detail": "成对腿 Q 应有独立到账回执但缺失，不得按全额已办记账"
+      }
+    ],
+    "ledger": [
+      {
+        "entry_id": "LE-0001",
+        "cell": 0,
+        "kind": "POST",
+        "amount": 3.0,
+        "free_balance": 0.0,
+        "held_balance": 3.0,
+        "ref": "RCPT-C2-P",
+        "note": "交割回款已走到账页；不可拆组合两腿齐核销前冻结（不释放）"
+      }
+    ],
+    "original_order_trace": {
+      "note": "所有退出单、回执号、付款单与欠款/待确认记录均带稳定 id，可按 route_id/order_id/obligation_id/receipt_no 原单回查。",
+      "route_id": "ROUTE-PAIR-C2",
+      "batch_id": null,
+      "obligation_ids": [
+        "O-C2-1"
+      ],
+      "receipt_numbers": [
+        "OLD-RX-C2-P-0101"
+      ]
+    }
+  },
+  "explanations": [
+    "估值口径：请求 VR-c2_pair_missing_receipt 使用同一场景快照（批准压力表 PP-APPROVED-2026-12；更正 无；复核覆盖 0 条价格、0 条质押），组合内互抵腿已净额化，未把分开估值的最好净回款相加。",
+    "纯估值最小清单为 ['PAIR-C2']，估值净覆盖 8 vs 目标 6（动 2 条腿）。",
+    "托管行 CUST-OLD（原托管结算柜（切换前））独立核验后，本轮选定路线 ROUTE-PAIR-C2（ITEM）：需要成对归还的两腿合同；择优次序为估值覆盖足额 → 托管实到账付清 → 缺口最小 → 少动仓位。",
+    "结算结果：目标 6，实付 0，未结清缺口 6（欠款/待确认台账见 execution.shortfalls）。",
+    "尾部/缺口留痕：付款单 O-C2-1 第 0 格截止仍缺 6；所选成对组合存在独立到账回执缺失，待回执确认，不得记全额已办。（记录 SF-001-O-C2-1，状态 OPEN，原路线 ROUTE-PAIR-C2 可回查）。",
+    "保留尾部头寸 C2-P（COMBO_WAITING_OTHER_LEG，压力风险敞口 3）：合同不可拆组合 PAIR-C2 须两腿齐；本腿回执已到，但缺 C2-Q，不能把组合拆成单腿退出。",
+    "保留尾部头寸 C2-Q（RECEIPT_MISSING，压力风险敞口 5）：不可拆组合 PAIR-C2 的本腿独立到账回执缺失（None）；缺一边不得记全额已办。",
+    "纪律：需要成对归还的两腿合同（合同 CTR-RET-PAIR-C2）为不可拆组合，按整体一个单元出清，未推荐任何单腿。"
+  ],
+  "headline": "成对归还组合缺一边独立到账回执：组合保持 WAITING，不得记全额已办，6 元义务记待确认。",
+  "recovery": null
+}
